@@ -5,8 +5,7 @@
   <p>No scraped data yet. Run the scraper first.</p>
 {% else %}
   <p>{{ n_listings }} OpenRent listings on {{ latest }} · {{ n_days }} day(s) of data since {{ first }}.</p>
-  <canvas id="trendChart" height="220"></canvas>
-
+  <canvas id="trendChart" height="220" data-chart='{{ chart | tojson }}'></canvas>
   <table>
     <tr><td><strong>Area</strong></td><td><strong>Listings</strong></td>
         <td><strong>Median rent</strong></td><td><strong>Change since {{ first }}</strong></td></tr>
@@ -22,7 +21,8 @@
 
   <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
   <script>
-    const chartData = {{ chart | tojson }};
+    const canvas = document.getElementById("trendChart");
+    const chartData = JSON.parse(canvas.dataset.chart);
     new Chart(document.getElementById("trendChart"), {
       type: "line",
       data: { labels: chartData.labels,

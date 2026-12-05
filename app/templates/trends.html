@@ -1,0 +1,34 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Neighbourhood rent trends</h2>
+{% if not rows %}
+  <p>No scraped data yet. Run the scraper first.</p>
+{% else %}
+  <p>{{ n_listings }} OpenRent listings on {{ latest }} · {{ n_days }} day(s) of data since {{ first }}.</p>
+  <canvas id="trendChart" height="220"></canvas>
+
+  <table>
+    <tr><td><strong>Area</strong></td><td><strong>Listings</strong></td>
+        <td><strong>Median rent</strong></td><td><strong>Change since {{ first }}</strong></td></tr>
+    {% for r in rows %}
+    <tr><td>{{ r.area }}{% if r.low_sample %} *{% endif %}</td><td>{{ r.listings }}</td>
+        <td>{{ r.median }}</td><td>{{ r.change }}</td></tr>
+    {% endfor %}
+  </table>
+  <p style="font-size: 0.9em; color: #666;">
+    * Fewer than {{ min_listings }} listings, so the median is unreliable.
+    Median is used so a few luxury lets don't distort the figure.
+  </p>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script>
+    const chartData = {{ chart | tojson }};
+    new Chart(document.getElementById("trendChart"), {
+      type: "line",
+      data: { labels: chartData.labels,
+              datasets: chartData.series.map(s => ({ label: s.area, data: s.values, spanGaps: true })) },
+      options: { plugins: { title: { display: true, text: "Median monthly rent by postcode area (£)" } } }
+    });
+  </script>
+{% endif %}
+{% endblock %}

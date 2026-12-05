@@ -1,6 +1,7 @@
 import os
 from functools import wraps
 
+import pandas as pd
 import requests
 from flask import Flask, render_template, request, redirect, url_for, session, flash
 from werkzeug.security import generate_password_hash, check_password_hash
@@ -19,6 +20,9 @@ FAIR_BAND = 15         # about the median % error (16.5%)
 CLEAR_BAND = 30        # about the 75th percentile % error (28.9%)
 HIGH_END_LIMIT = 4500  # model under-predicts expensive properties above this
 LOW_END_LIMIT = 659    # lowest rent in the training data
+SCRAPED_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)),
+                            "..", "data", "scraped", "all_listings.csv")
+MIN_LISTINGS = 5       # areas with fewer listings than this are marked unreliable
 
 
 def login_required(view):
@@ -176,6 +180,47 @@ def predict():
         fair_band=FAIR_BAND,
     )
 
+
+
+@app.route("/trends")
+@login_required
+def trends():
+    if not os.path.exists(SCRAPED_PATH):
+        return render_template("trends.html", rows=[], chart=None)
+
+    df = pd.read_csv(SCRAPED_PATH)
+    df = df[df["postcode_area"] != "Unknown"]
+    dates = sorted(df["scraped_date"].unique())
+    first, latest = dates[0], dates[-1]
+
+    # Median rent for each postcode area on each scrape date
+    medians = df.groupby(["postcode_area", "scraped_date"])["rent"].median().unstack()
+    latest_counts = df[df["scraped_date"] == latest].groupby("postcode_area").size()
+
+    rows = []
+    for area, count in latest_counts.items():
+        latest_val = medians.loc[area, latest]
+        first_val = medians.loc[area].get(first)
+        if first == latest or pd.isna(first_val):
+            change = "–"
+        else:
+            change = f"{(latest_val - first_val) / first_val * 100:+.1f}%"
+        rows.append({"area": area, "listings": int(count),
+                     "median": f"£{latest_val:,.0f}", "change": change,
+                     "low_sample": count < MIN_LISTINGS})
+    rows.sort(key=lambda r: r["listings"], reverse=True)
+
+    # Line chart for the 6 areas with the most listings
+    top_areas = [r["area"] for r in rows if not r["low_sample"]][:6]
+    chart = {"labels": [str(d) for d in dates],
+             "series": [{"area": a,
+                         "values": [None if pd.isna(medians.loc[a].get(d))
+                                    else round(float(medians.loc[a].get(d))) for d in dates]}
+                        for a in top_areas]}
+
+    return render_template("trends.html", rows=rows, chart=chart, first=first, latest=latest,
+                           n_days=len(dates), n_listings=int((df["scraped_date"] == latest).sum()),
+                           min_listings=MIN_LISTINGS)
 
 if __name__ == "__main__":
     app.run(port=5000, debug=True)

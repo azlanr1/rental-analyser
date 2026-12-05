@@ -27,8 +27,12 @@
 <body>
   <header>
     <strong>Rental Market Analyser</strong>
-    {% if session.get('user') %}
-      <span>Logged in as {{ session['user'] }} | <a href="{{ url_for('logout') }}">Log out</a></span>
+        {% if session.get('user') %}
+      <span>
+        <a href="{{ url_for('predict') }}">Check rent</a> |
+        <a href="{{ url_for('trends') }}">Trends</a> |
+        {{ session['user'] }} (<a href="{{ url_for('logout') }}">Log out</a>)
+      </span>
     {% endif %}
   </header>
   <main>

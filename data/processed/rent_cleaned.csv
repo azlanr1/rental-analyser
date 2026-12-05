@@ -1,0 +1,2966 @@
+subdistrict_code,rent,let_type,furnish_type,bedrooms,bathrooms,avg_distance_to_nearest_station,nearest_station_count,postcode_area,property_group
+UB9,1200,Long term,Unfurnished,1.0,1.0,2.1,3,UB,Flat
+SW1V,1983,Long term,"Furnished or unfurnished, landlord is flexible",1.0,1.0,0.4,3,SW,Flat
+N7,1800,Long term,Unfurnished,1.0,1.0,0.5,3,N,Flat
+Unknown,1650,Long term,Unfurnished,2.0,1.0,1.6,3,Unknown,Flat
+HA3,2700,Long term,Unfurnished,3.0,2.0,0.4,3,HA,House
+W1T,3500,Long term,Furnished,2.0,1.0,0.2,3,W,Flat
+SW6,4000,Long term,Furnished,2.0,2.0,0.6,3,SW,Flat
+Unknown,2253,Long term,Furnished,0.0,1.0,0.3,3,Unknown,Studio
+SE11,2990,Long term,"Furnished or unfurnished, landlord is flexible",1.0,1.0,0.5,3,SE,Flat
+W11,2700,Long term,Furnished,2.0,1.0,0.3,3,W,Flat
+SE11,3467,Long term,Furnished,2.0,2.0,0.4,3,SE,Flat
+NW6,4333,Long term,Unfurnished,4.0,2.0,0.3,3,NW,Flat
+Unknown,3500,Long term,Furnished,2.0,2.0,0.6,3,Unknown,Flat
+W1H,2817,Long term,Furnished,2.0,1.0,0.3,3,W,Flat
+N22,3000,Long term,Unfurnished,4.0,2.0,0.8,3,N,Flat
+WC2E,6067,Short term,Unknown,2.0,2.0,0.2,3,WC,Flat
+WC2E,4984,Long term,Furnished,2.0,2.0,0.2,3,WC,Flat
+W12,1250,Long term,Furnished,0.0,1.0,0.2,3,W,Studio
+TW15,930,Long term,Furnished,1.0,1.0,1.2,3,TW,Shared
+W1F,6500,Short term,Unknown,2.0,2.0,0.3,3,W,Flat
+WC2E,6067,Short term,Unknown,2.0,1.0,0.2,3,WC,Flat
+SW10,8233,Short term,Unknown,2.0,2.0,0.6,3,SW,Flat
+NW10,1746,Long term,Unknown,1.0,1.0,0.6,3,NW,Flat
+SW10,4312,Long term,Furnished,2.0,2.0,0.6,3,SW,Flat
+N7,2150,Long term,"Furnished or unfurnished, landlord is flexible",1.0,1.0,0.3,3,N,Flat
+SW3,3294,Long term,Furnished,2.0,1.0,0.4,3,SW,Flat
+SW3,2579,Long term,Furnished,0.0,1.0,0.4,3,SW,Studio
+NW6,2578,Long term,Unknown,2.0,1.0,0.3,3,NW,Flat
+W2,2708,Long term,Unknown,1.0,1.0,0.3,3,W,Flat
+W8,4225,Long term,Unknown,2.0,2.0,0.4,3,W,Flat
+SW10,3497,Long term,Unknown,3.0,1.0,0.7,3,SW,Flat
+N1,3100,Short term,Furnished,1.0,1.0,0.5,3,N,Flat
+N8,1000,Long term,Furnished,1.0,1.0,0.4,3,N,Shared
+W6,2150,Long term,Furnished,1.0,1.0,0.2,3,W,Flat
+NW9,1750,Long term,Unfurnished,1.0,1.0,0.8,3,NW,Flat
+SW15,2950,Long term,Part furnished,2.0,2.0,0.3,3,SW,Flat
+SW11,4680,Long term,Furnished,2.0,2.0,0.4,3,SW,Flat
+SW8,3142,Long term,Furnished,1.0,1.0,0.6,3,SW,Flat
+W2,2817,Long term,Furnished,1.0,1.0,0.3,3,W,Flat
+W14,3879,Short term,Unknown,1.0,1.0,0.4,3,W,Flat
+N2,2175,Long term,Part furnished,2.0,1.0,0.9,3,N,Flat
+N2,3900,Short term,Unknown,2.0,1.0,0.9,3,N,Flat
+SW11,6873,Long term,Furnished,3.0,2.0,0.4,3,SW,Flat
+SW11,4290,Long term,Furnished,2.0,2.0,0.4,3,SW,Flat
+NW3,3250,Long term,Furnished,2.0,2.0,0.3,3,NW,Flat
+W1G,2535,Long term,Unknown,1.0,1.0,0.4,3,W,Flat
+W1H,2297,Long term,Unknown,1.0,1.0,0.3,3,W,Flat
+W1H,2427,Long term,Unknown,1.0,1.0,0.3,3,W,Flat
+NW8,2492,Long term,Unknown,1.0,1.0,0.4,3,NW,Flat
+N7,1668,Long term,Furnished,1.0,1.0,0.5,3,N,Flat
+SW1W,7150,Long term,Furnished,3.0,2.0,0.4,3,SW,Flat
+SE1,3463,Long term,Part furnished,2.0,2.0,0.3,3,SE,Flat
+EN5,2700,Short term,Unknown,1.0,1.0,0.6,3,Other,Flat
+EN5,1700,Long term,Unfurnished,1.0,1.0,0.6,3,Other,Flat
+W1H,5200,Long term,Unfurnished,3.0,3.0,0.3,3,W,Flat
+W1H,3502,Long term,Part furnished,3.0,1.0,0.3,3,W,Flat
+SW1Y,1950,Long term,Furnished,0.0,1.0,0.3,3,SW,Studio
+SE1,3640,Long term,Furnished,2.0,2.0,0.3,3,SE,Flat
+UB2,1550,Long term,Furnished,1.0,1.0,1.2,3,UB,Flat
+W9,3033,Long term,"Furnished or unfurnished, landlord is flexible",2.0,2.0,0.4,3,W,Flat
+SW10,4117,Long term,Furnished,2.0,2.0,0.5,3,SW,Flat
+W9,3250,Long term,Furnished,2.0,2.0,0.4,3,W,Flat
+W7,3700,Long term,Unfurnished,3.0,1.0,0.6,3,W,House
+NW10,2300,Short term,Unknown,2.0,1.0,0.5,3,NW,Flat
+Unknown,2197,Long term,Unknown,2.0,1.0,0.5,3,Unknown,Flat
+SW1,2403,Long term,Furnished,1.0,1.0,0.5,3,SW,Flat
+W4,8502,Long term,"Furnished or unfurnished, landlord is flexible",4.0,3.0,0.5,3,W,House
+Unknown,3250,Long term,Furnished,2.0,2.0,0.4,3,Unknown,Flat
+Unknown,3597,Long term,Furnished,2.0,2.0,0.5,3,Unknown,Flat
+SW1,3135,Long term,Furnished,1.0,1.0,0.5,3,SW,Flat
+NW2,1523,Long term,Furnished,0.0,1.0,0.5,3,NW,Studio
+NW2,1472,Long term,Furnished,0.0,1.0,0.5,3,NW,Studio
+NW2,1460,Long term,Furnished,0.0,1.0,0.5,3,NW,Studio
+SW1,3135,Long term,Furnished,2.0,1.0,0.4,3,SW,Flat
+SW11,2200,Long term,Part furnished,1.0,1.0,0.2,3,SW,Flat
+Unknown,2595,Long term,Unfurnished,3.0,2.0,0.5,3,Unknown,Flat
+SW7,2350,Long term,Furnished,1.0,1.0,0.3,3,SW,Flat
+HA9,3500,Long term,Part furnished,6.0,3.0,0.5,3,HA,House
+Unknown,3358,Long term,"Furnished or unfurnished, landlord is flexible",2.0,2.0,0.4,3,Unknown,Flat
+UB2,1900,Long term,"Furnished or unfurnished, landlord is flexible",2.0,2.0,1.2,3,UB,Flat
+W9,2000,Long term,Part furnished,1.0,1.0,0.4,3,W,Flat
+SW1V,5308,Long term,Furnished,3.0,2.0,0.4,3,SW,Flat
+Unknown,4312,Long term,Furnished,2.0,2.0,0.6,3,Unknown,Flat
+Unknown,3497,Long term,Furnished,1.0,1.0,0.4,3,Unknown,Flat
+N4,3380,Long term,Furnished,2.0,1.0,0.4,3,N,Flat
+Unknown,5200,Long term,Unknown,5.0,3.0,0.3,3,Unknown,Flat
+SE1,2200,Long term,Furnished,2.0,1.0,0.3,3,SE,Flat
+N8,2200,Long term,Unfurnished,2.0,1.0,0.8,3,N,Flat
+EC21,2025,Long term,Furnished,1.0,1.0,0.3,3,EC,Flat
+SE1,1950,Long term,Furnished,2.0,1.0,0.2,3,SE,Flat
+Unknown,4000,Long term,Part furnished,4.0,1.0,0.2,3,Unknown,House
+NW8,2850,Long term,"Furnished or unfurnished, landlord is flexible",2.0,1.0,0.4,3,NW,Flat
+EC2A,2200,Long term,Unfurnished,1.0,1.0,0.3,3,EC,Flat
+Unknown,10833,Long term,Unknown,5.0,4.0,0.4,3,Unknown,House
+N17,1900,Long term,Unfurnished,1.0,1.0,0.4,3,N,Flat
+SW11,4225,Long term,Furnished,2.0,2.0,0.2,3,SW,Flat
+SW6,2700,Long term,Furnished,1.0,1.0,0.4,3,SW,Flat
+TW1,2950,Long term,Unfurnished,3.0,2.0,0.6,3,TW,House
+Unknown,2499,Long term,Furnished,2.0,1.0,0.3,3,Unknown,Flat
+Unknown,2899,Long term,Furnished,1.0,1.0,0.5,3,Unknown,Flat
+SW6,5300,Long term,Unfurnished,3.0,2.0,0.5,3,SW,Flat
+NW8,2200,Long term,Furnished,1.0,1.0,0.6,3,NW,Flat
+Unknown,2300,Long term,Furnished,3.0,1.0,0.4,3,Unknown,Flat
+Unknown,1700,Long term,Unfurnished,1.0,1.0,0.6,3,Unknown,Flat
+Unknown,2900,Long term,Unknown,3.0,2.0,0.5,3,Unknown,House
+Unknown,1900,Long term,Furnished,4.0,1.0,1.5,3,Unknown,House
+Unknown,4996,Short term,Furnished,2.0,1.0,0.3,3,Unknown,Flat
+Unknown,4000,Long term,Furnished,2.0,2.0,0.1,3,Unknown,Flat
+N4,1500,Long term,Furnished,1.0,20.0,0.4,3,N,Shared
+AL1,1149,Long term,"Furnished or unfurnished, landlord is flexible",0.0,1.0,1.2,3,Other,Studio
+N14,1378,Long term,Furnished,1.0,1.0,0.7,3,N,Flat
+Unknown,1400,Long term,Unknown,1.0,1.0,0.4,3,Unknown,Flat
+N18,1350,Long term,"Furnished or unfurnished, landlord is flexible",0.0,1.0,0.9,3,N,Studio
+N11,2200,Long term,Unfurnished,3.0,2.0,0.4,3,N,Flat
+TW3,1400,Long term,Furnished,0.0,1.0,0.6,3,TW,Studio
+N5,1712,Long term,Unknown,1.0,1.0,0.6,3,N,Flat
+SW1A,3467,Long term,Furnished,1.0,1.0,0.2,3,SW,Flat
+WD19,2700,Long term,Unfurnished,4.0,2.0,1.0,3,WD,House
+E8,1600,Long term,"Furnished or unfurnished, landlord is flexible",1.0,1.0,0.4,3,E,Flat
+SL3,1500,Long term,Unfurnished,1.0,1.0,1.3,3,SL,Flat
+Unknown,4140,Long term,Furnished,1.0,1.0,0.3,3,Unknown,Flat
+NW2,1395,Long term,Furnished,1.0,1.0,0.9,3,NW,Flat
+N8,1475,Long term,Unfurnished,0.0,1.0,0.5,3,N,Studio
+Unknown,1750,Long term,Unfurnished,1.0,1.0,0.7,3,Unknown,Flat
+NW2,3500,Long term,Unfurnished,3.0,2.0,0.4,3,NW,Flat
+SW11,4750,Long term,Part furnished,4.0,2.0,0.6,3,SW,House
+W4,2500,Long term,"Furnished or unfurnished, landlord is flexible",3.0,1.0,0.5,3,W,Flat
+Unknown,1972,Long term,Furnished,1.0,1.0,0.4,3,Unknown,Flat
+Unknown,2700,Long term,Furnished,1.0,1.0,0.5,3,Unknown,Flat
+Unknown,2999,Long term,Unfurnished,2.0,2.0,0.3,3,Unknown,Flat
+SW3,2450,Long term,Furnished,1.0,1.0,0.8,3,SW,Flat
+TW15,930,Long term,Furnished,1.0,1.0,1.2,3,TW,Shared
+SW6,3033,Long term,"Furnished or unfurnished, landlord is flexible",2.0,2.0,0.5,3,SW,Flat
+Unknown,1185,Long term,Furnished,1.0,1.0,1.4,3,Unknown,Flat
+N10,2300,Long term,Part furnished,2.0,1.0,1.1,3,N,Flat
+Unknown,1200,Long term,Furnished,1.0,1.0,1.8,3,Unknown,Flat
+Unknown,3150,Long term,"Furnished or unfurnished, landlord is flexible",2.0,1.0,0.2,3,Unknown,Flat
+WC1B,8000,Long term,Furnished,3.0,3.0,0.3,3,WC,Flat
+Unknown,2200,Long term,"Furnished or unfurnished, landlord is flexible",2.0,1.0,0.6,3,Unknown,Flat
+N6,2799,Long term,Unfurnished,2.0,2.0,0.7,3,N,House
+Unknown,1675,Long term,Unfurnished,2.0,2.0,0.7,3,Unknown,Flat
+E5,1650,Long term,Unfurnished,1.0,1.0,0.5,3,E,Flat
+UB7,1450,Long term,Furnished,1.0,1.0,1.4,3,UB,Flat
+SW11,8880,Long term,"Furnished or unfurnished, landlord is flexible",3.0,3.0,0.2,3,SW,Flat
+EC2A,2201,Long term,Unfurnished,1.0,1.0,0.3,3,EC,Flat
+NW1,2500,Long term,Part furnished,2.0,1.0,0.4,3,NW,Flat
+SW7,5499,Long term,Unfurnished,3.0,2.0,0.4,3,SW,Flat
+SW6,7000,Long term,Unfurnished,5.0,4.0,0.4,3,SW,House
+UB1,1450,Long term,Furnished,1.0,1.0,1.3,3,UB,Flat
+N1,4465,Long term,"Furnished or unfurnished, landlord is flexible",2.0,2.0,0.7,3,N,Flat
+AL9,2350,Long term,Unfurnished,3.0,2.0,1.5,3,Other,Flat
+EC3N,4500,Long term,Unfurnished,2.0,2.0,0.2,3,EC,Flat
+HA0,2500,Long term,"Furnished or unfurnished, landlord is flexible",2.0,2.0,0.6,3,HA,Flat
+SL9,4990,Long term,Unfurnished,5.0,3.0,1.8,3,SL,House
+SW11,4247,Long term,Furnished,2.0,2.0,0.4,3,SW,Flat
+EN4,3500,Long term,Unfurnished,3.0,3.0,0.9,3,Other,Flat
+WD3,2500,Short term,Unfurnished,3.0,2.0,1.1,3,WD,House
+Unknown,2000,Long term,Furnished,2.0,1.0,0.5,3,Unknown,Flat
+SW5,2652,Long term,Furnished,1.0,1.0,0.4,3,SW,Flat
+SW12,3000,Long term,Part furnished,2.0,1.0,0.4,3,SW,Flat
+NW8,2300,Long term,Furnished,1.0,1.0,0.5,3,NW,Flat
+Unknown,2535,Long term,Unfurnished,4.0,1.0,0.8,3,Unknown,House
+SE1,4117,Long term,Furnished,1.0,1.0,0.3,3,SE,Flat
+KT2,3790,Long term,Unfurnished,3.0,2.0,0.7,3,Other,House
+W11,2650,Long term,Part furnished,1.0,1.0,0.4,3,W,Flat
+SW7,3000,Long term,Part furnished,1.0,1.0,0.4,3,SW,Flat
+SW11,3683,Long term,Furnished,1.0,1.0,0.4,3,SW,Flat
+Unknown,4000,Long term,Unknown,2.0,2.0,0.3,3,Unknown,Flat
+WD18,930,Long term,Furnished,1.0,1.0,0.9,3,WD,Shared
+NW3,3878,Long term,Unknown,3.0,2.0,0.4,3,NW,Flat
+Unknown,1350,Long term,Unfurnished,2.0,1.0,0.7,3,Unknown,Flat
+W6,2015,Long term,Furnished,1.0,1.0,0.2,3,W,Flat
+SL2,4500,Long term,"Furnished or unfurnished, landlord is flexible",5.0,3.0,3.0,3,SL,House
+SW1P,4745,Long term,Furnished,2.0,2.0,0.3,3,SW,Flat
+NW1,7000,Long term,Furnished,3.0,2.0,0.2,3,NW,Flat
+N7,2950,Long term,"Furnished or unfurnished, landlord is flexible",3.0,1.0,0.5,3,N,Flat
+SW8,6500,Long term,Furnished,3.0,2.0,0.3,3,SW,Flat
+W4,1798,Long term,Unknown,1.0,1.0,0.4,3,W,Flat
+Unknown,2000,Long term,Unknown,2.0,2.0,0.7,3,Unknown,Flat
+Unknown,4500,Long term,Furnished,2.0,1.0,0.3,3,Unknown,Flat
+Unknown,1176,Long term,Furnished,0.0,1.0,1.1,3,Unknown,Studio
+Unknown,1800,Long term,Unfurnished,2.0,1.0,0.6,3,Unknown,Flat
+SW1P,4550,Long term,Furnished,2.0,2.0,0.3,3,SW,Flat
+Unknown,1230,Long term,Furnished,0.0,1.0,1.2,3,Unknown,Studio
+SE17,1842,Long term,Furnished,1.0,1.0,0.4,3,SE,Flat
+Unknown,2999,Long term,Furnished,2.0,1.0,0.4,3,Unknown,Flat
+EN4,2300,Long term,Unknown,2.0,1.0,0.6,3,Other,House
+SW6,2817,Long term,Furnished,1.0,1.0,0.4,3,SW,Flat
+W12,3800,Long term,Furnished,2.0,2.0,0.2,3,W,Flat
+N8,2300,Long term,Unfurnished,2.0,2.0,0.5,3,N,Flat
+N12,1900,Long term,Furnished,2.0,1.0,0.9,3,N,Flat
+Unknown,2800,Long term,Unknown,3.0,1.0,1.1,3,Unknown,House
+Unknown,1220,Long term,Furnished,0.0,1.0,1.2,3,Unknown,Studio
+Unknown,2851,Long term,Part furnished,2.0,1.0,0.3,3,Unknown,Flat
+E1,2920,Long term,Part furnished,1.0,1.0,0.3,3,E,Flat
+TW18,1650,Long term,Unknown,2.0,1.0,1.4,3,TW,House
+SW1W,4199,Long term,"Furnished or unfurnished, landlord is flexible",2.0,2.0,0.5,3,SW,Flat
+W10,2600,Long term,Unfurnished,2.0,2.0,0.6,3,W,Flat
+EN6,1495,Long term,Furnished,2.0,1.0,2.0,3,Other,House
+UB6,1782,Long term,Furnished,1.0,1.0,0.6,3,UB,Flat
+TW8,3250,Long term,Unfurnished,3.0,3.0,0.6,3,TW,Flat
+NW3,1950,Long term,Part furnished,1.0,1.0,0.2,3,NW,Flat
+UB5,1695,Long term,Unfurnished,2.0,1.0,1.7,3,UB,Flat
+KT1,1750,Long term,Unfurnished,1.0,1.0,0.5,3,Other,Flat
+SW8,3235,Long term,Furnished,1.0,1.0,0.3,3,SW,Flat
+Unknown,5499,Long term,Part furnished,2.0,2.0,0.3,3,Unknown,Flat
+UB6,2317,Long term,Unfurnished,2.0,2.0,0.6,3,UB,Flat
+SW8,3399,Long term,Furnished,2.0,2.0,0.3,3,SW,Flat
+N13,1900,Long term,Unfurnished,2.0,1.0,0.6,3,N,Flat
+Unknown,3500,Long term,Unfurnished,4.0,2.0,1.6,3,Unknown,House
+Unknown,2700,Long term,Furnished,1.0,1.0,0.8,3,Unknown,Flat
+UB8,1176,Long term,Furnished,0.0,1.0,1.2,3,UB,Studio
+W5,1500,Long term,Furnished,0.0,1.0,0.4,3,W,Studio
+E1,3300,Long term,Part furnished,2.0,2.0,0.3,3,E,Flat
+NW1,2300,Long term,Furnished,1.0,1.0,0.4,3,NW,Flat
+SW1X,9512,Long term,Furnished,2.0,2.0,0.4,3,SW,Flat
+SW3,3445,Long term,Unknown,1.0,1.0,0.4,3,SW,Flat
+NW10,1925,Long term,Part furnished,2.0,2.0,0.6,3,NW,Flat
+E5,1850,Long term,Part furnished,1.0,1.0,0.7,3,E,Flat
+TW3,1600,Long term,Furnished,1.0,1.0,0.5,3,TW,Flat
+SL1,1450,Long term,Unfurnished,1.0,1.0,1.5,3,SL,Flat
+UB3,1750,Long term,"Furnished or unfurnished, landlord is flexible",1.0,1.0,1.4,3,UB,Flat
+SW8,3499,Long term,Furnished,2.0,2.0,0.3,3,SW,Flat
+W3,3500,Long term,Unfurnished,4.0,2.0,0.4,3,W,House
+NW2,2250,Long term,Furnished,2.0,1.0,0.5,3,NW,Flat
+N7,2000,Long term,Unknown,1.0,1.0,0.6,3,N,Flat
+Unknown,1395,Long term,Unknown,0.0,1.0,0.5,3,Unknown,Studio
+UB4,2400,Long term,Unknown,3.0,2.0,1.6,3,UB,House
+SW1P,2817,Long term,Furnished,2.0,1.0,0.4,3,SW,Flat
+TW15,2500,Long term,Unfurnished,3.0,1.0,1.3,3,TW,House
+Unknown,850,Long term,Unfurnished,1.0,1.0,0.8,3,Unknown,Flat
+N7,4000,Long term,Furnished,4.0,2.0,0.3,3,N,Flat
+NW2,2700,Long term,Unfurnished,2.0,1.0,0.3,3,NW,Flat
+HA8,2300,Long term,Unfurnished,3.0,2.0,0.7,3,HA,Flat
+NW4,1100,Long term,"Furnished or unfurnished, landlord is flexible",1.0,1.0,0.8,3,NW,Flat
+NW3,3650,Long term,Furnished,4.0,2.0,0.2,3,NW,Flat
+W2,2492,Long term,Furnished,1.0,1.0,0.3,3,W,Flat
+NW2,1582,Long term,Furnished,1.0,1.0,0.4,3,NW,Flat
+SW8,3649,Long term,Furnished,2.0,2.0,0.3,3,SW,Flat
+Unknown,2250,Long term,Unknown,3.0,2.0,1.0,3,Unknown,House
+SW6,3012,Long term,Furnished,2.0,2.0,0.6,3,SW,Flat
+W6,1700,Long term,Furnished,1.0,1.0,0.3,3,W,Flat
+HA2,2300,Long term,Part furnished,3.0,1.0,0.6,3,HA,House
+N19,1192,Long term,Furnished,0.0,1.0,0.5,3,N,Studio
+N7,2750,Long term,Furnished,2.0,2.0,0.5,3,N,Flat
+Unknown,2000,Long term,Furnished,2.0,1.0,1.3,3,Unknown,Flat
+W8,7367,Long term,"Furnished or unfurnished, landlord is flexible",2.0,2.0,0.3,3,W,Flat
+N15,1350,Long term,"Furnished or unfurnished, landlord is flexible",1.0,1.0,0.3,3,N,Flat
+SW6,3501,Long term,"Furnished or unfurnished, landlord is flexible",2.0,2.0,0.6,3,SW,Flat
+Unknown,2100,Long term,Furnished,3.0,1.0,0.7,3,Unknown,House
+Unknown,5482,Long term,Furnished,2.0,2.0,0.5,3,Unknown,House
+EC1M,2950,Long term,Furnished,2.0,2.0,0.3,3,EC,Flat
+N7,2500,Long term,Part furnished,2.0,1.0,0.6,3,N,Flat
+N7,1825,Long term,"Furnished or unfurnished, landlord is flexible",1.0,1.0,0.5,3,N,Flat
+NW5,2145,Long term,Part furnished,2.0,1.0,0.3,3,NW,Flat
+SE17,3467,Long term,Furnished,2.0,2.0,0.3,3,SE,Flat
+SW11,3012,Long term,"Furnished or unfurnished, landlord is flexible",1.0,1.0,0.4,3,SW,Flat
+W14,2100,Long term,Furnished,2.0,1.0,0.4,3,W,Flat
+Unknown,5090,Long term,Furnished,2.0,1.0,0.3,3,Unknown,Flat
+Unknown,1845,Long term,Furnished,1.0,1.0,0.5,3,Unknown,Flat
+EC2A,1775,Long term,Unfurnished,1.0,1.0,0.3,3,EC,Flat
+Unknown,5599,Long term,Furnished,2.0,2.0,0.3,3,Unknown,Flat
+SL3,1950,Long term,Furnished,4.0,2.0,1.4,3,SL,House
+N1,3800,Long term,Unfurnished,2.0,2.0,0.2,3,N,Flat
+NW1,4550,Long term,Furnished,3.0,2.0,0.3,3,NW,Flat
+W12,850,Long term,Furnished,1.0,2.0,0.4,3,W,Shared
+TW13,2000,Long term,Unfurnished,3.0,2.0,1.1,3,TW,House
+HA9,2450,Long term,Unfurnished,3.0,1.0,0.4,2,HA,House
+NW2,5975,Long term,Furnished,3.0,2.0,0.4,3,NW,Flat
+SW4,3250,Short term,Furnished,2.0,1.0,0.3,3,SW,Flat
+Unknown,6050,Long term,"Furnished or unfurnished, landlord is flexible",3.0,2.0,0.5,3,Unknown,Flat
+NW10,4996,Long term,Unknown,4.0,2.0,0.5,3,NW,House
+Unknown,5480,Long term,Furnished,2.0,2.0,0.5,3,Unknown,Flat
+EC3N,4498,Long term,"Furnished or unfurnished, landlord is flexible",2.0,2.0,0.2,3,EC,Flat
+SW11,4000,Long term,Furnished,2.0,2.0,0.4,3,SW,Flat
+SW5,3298,Long term,Furnished,2.0,1.0,0.3,3,SW,Flat
+Unknown,1700,Long term,Unfurnished,1.0,1.0,0.5,3,Unknown,Flat
+N3,1900,Long term,Part furnished,2.0,1.0,0.5,3,N,Flat
+N7,1550,Long term,Part furnished,1.0,1.0,0.5,3,N,Flat
+UB8,1195,Long term,Furnished,0.0,1.0,1.2,3,UB,Studio
+W5,1875,Long term,Furnished,0.0,1.0,0.4,3,W,Studio
+Unknown,3900,Long term,Furnished,2.0,2.0,0.2,3,Unknown,Flat
+SE1,2600,Long term,Furnished,2.0,2.0,0.1,3,SE,Flat
+UB8,1900,Long term,"Furnished or unfurnished, landlord is flexible",4.0,1.0,1.5,3,UB,House
+SW18,3650,Long term,Furnished,4.0,2.0,0.6,3,SW,House
+Unknown,1700,Long term,Unfurnished,2.0,1.0,1.5,3,Unknown,Flat
+NW2,4000,Long term,Furnished,4.0,2.0,0.7,3,NW,Flat
+NW3,3432,Long term,"Furnished or unfurnished, landlord is flexible",1.0,1.0,0.7,3,NW,Flat
+SW7,8450,Long term,Unfurnished,3.0,2.0,0.4,3,SW,Flat
+EC3N,4500,Long term,Furnished,2.0,2.0,0.2,3,EC,Flat
+NW1,5633,Long term,"Furnished or unfurnished, landlord is flexible",0.0,1.0,0.3,3,NW,Studio
+Unknown,4500,Long term,"Furnished or unfurnished, landlord is flexible",2.0,2.0,0.2,3,Unknown,Flat
+WC2N,1842,Long term,"Furnished or unfurnished, landlord is flexible",1.0,1.0,0.2,3,WC,Flat
+UB4,1700,Long term,"Furnished or unfurnished, landlord is flexible",4.0,2.0,1.8,3,UB,House
+Unknown,1650,Long term,Furnished,0.0,1.0,0.5,3,Unknown,Studio
+NW10,1050,Long term,Furnished,0.0,1.0,0.3,3,NW,Studio
+UB3,2700,Long term,"Furnished or unfurnished, landlord is flexible",4.0,1.0,1.5,3,UB,House
+NW8,7410,Long term,Furnished,5.0,3.0,0.5,3,NW,Flat
+NW1,3467,Long term,Unknown,3.0,1.0,0.3,3,NW,Flat
+Unknown,8558,Long term,Unknown,4.0,4.0,0.5,3,Unknown,Flat
+W5,4700,Long term,Unknown,3.0,2.0,0.6,3,W,Flat
+Unknown,1450,Long term,Furnished,1.0,1.0,0.8,3,Unknown,Flat
+UB3,2000,Long term,"Furnished or unfurnished, landlord is flexible",3.0,1.0,1.9,3,UB,House
+Unknown,1625,Long term,Furnished,0.0,1.0,0.6,3,Unknown,Studio
+Unknown,2470,Long term,Furnished,0.0,1.0,0.3,3,Unknown,Studio
+NW3,3000,Long term,Part furnished,2.0,1.0,0.4,3,NW,Flat
+EC2Y,3750,Long term,Furnished,2.0,2.0,0.2,3,EC,Flat
+E2,2000,Long term,Furnished,1.0,1.0,0.4,3,E,Flat
+N7,1750,Long term,Unfurnished,1.0,1.0,0.5,3,N,Flat
+W2,2383,Long term,Furnished,1.0,1.0,0.2,3,W,Flat
+UB10,1700,Long term,"Furnished or unfurnished, landlord is flexible",2.0,1.0,1.4,3,UB,Flat
+UB8,1550,Long term,"Furnished or unfurnished, landlord is flexible",2.0,1.0,1.5,3,UB,Flat
+NW8,10010,Long term,Furnished,4.0,3.0,0.5,3,NW,Flat
+UB7,1600,Long term,"Furnished or unfurnished, landlord is flexible",2.0,1.0,1.3,3,UB,Flat
+SE1,3700,Long term,Furnished,2.0,2.0,0.3,3,SE,Flat
+Unknown,1950,Long term,Unfurnished,3.0,1.0,1.4,3,Unknown,House
+N7,2500,Long term,Unfurnished,2.0,1.0,0.3,3,N,Flat
+Unknown,3445,Long term,Furnished,3.0,2.0,0.3,3,Unknown,Flat
+SW4,1993,Long term,Furnished,2.0,1.0,0.7,3,SW,Flat
+N7,1750,Long term,Unfurnished,1.0,1.0,0.5,3,N,Flat
+WD25,1175,Long term,Furnished,1.0,1.0,0.9,3,WD,Flat
+SL3,1950,Long term,Unfurnished,3.0,1.0,1.4,3,SL,House
+SW11,2149,Long term,Furnished,1.0,1.0,0.7,3,SW,Flat
+TW10,2650,Long term,"Furnished or unfurnished, landlord is flexible",2.0,1.0,0.8,3,TW,Flat
+N7,2297,Long term,Unknown,1.0,1.0,0.5,3,N,Flat
+UB3,1200,Long term,"Furnished or unfurnished, landlord is flexible",1.0,1.0,1.6,3,UB,Flat
+Unknown,2578,Long term,Furnished,1.0,1.0,0.4,3,Unknown,Flat
+EC2A,3500,Long term,Part furnished,2.0,2.0,0.3,3,EC,Flat
+UB8,1200,Long term,"Furnished or unfurnished, landlord is flexible",1.0,1.0,1.8,3,UB,Flat
+N10,1400,Long term,Unfurnished,1.0,1.0,0.9,3,N,Flat
+WC2B,2300,Long term,Furnished,1.0,1.0,0.2,3,WC,Flat
+UB3,1100,Long term,"Furnished or unfurnished, landlord is flexible",1.0,1.0,1.9,3,UB,Flat
+Unknown,2058,Long term,Furnished,1.0,1.0,0.3,3,Unknown,Flat
+NW3,3792,Long term,"Furnished or unfurnished, landlord is flexible",3.0,2.0,0.3,3,NW,Flat
+E8,2700,Long term,Part furnished,3.0,1.0,0.3,3,E,Flat
+W4,2300,Long term,Unfurnished,2.0,1.0,0.5,3,W,Flat
+UB10,1000,Long term,"Furnished or unfurnished, landlord is flexible",0.0,1.0,0.8,3,UB,Studio
+SW6,4200,Long term,Unknown,2.0,2.0,0.4,3,SW,Flat
+WC2R,4767,Long term,Part furnished,1.0,1.0,0.3,3,WC,Flat
+NW6,1300,Long term,Unknown,0.0,1.0,0.2,3,NW,Studio
+EN2,1600,Long term,Unfurnished,2.0,1.0,0.8,3,Other,Flat
+NW6,1400,Short term,Furnished,0.0,1.0,0.2,3,NW,Studio
+Unknown,7150,Long term,Furnished,2.0,2.0,0.3,3,Unknown,Flat
+NW6,1500,Short term,Furnished,0.0,1.0,0.2,3,NW,Studio
+WC2H,2700,Long term,Part furnished,1.0,1.0,0.1,3,WC,Flat
+SW11,3250,Long term,Furnished,2.0,2.0,0.3,3,SW,Flat
+HA8,1650,Long term,Unfurnished,2.0,1.0,0.6,3,HA,Flat
+Unknown,2817,Long term,Furnished,1.0,1.0,0.3,3,Unknown,Flat
+W1F,9997,Long term,Unfurnished,4.0,4.0,0.2,3,W,House
+Unknown,3000,Long term,Part furnished,4.0,1.0,1.0,3,Unknown,House
+WC2H,3467,Long term,Furnished,1.0,1.0,0.2,3,WC,Flat
+NW9,2100,Long term,Furnished,2.0,2.0,0.7,3,NW,Flat
+UB3,750,Long term,"Furnished or unfurnished, landlord is flexible",0.0,1.0,1.9,3,UB,Studio
+NW1,4498,Long term,Unknown,4.0,2.0,0.3,3,NW,Flat
+SW8,4000,Long term,Furnished,2.0,2.0,0.2,3,SW,Flat
+Unknown,2375,Long term,Unknown,1.0,1.0,0.6,3,Unknown,Flat
+NW1,4498,Long term,Unknown,4.0,2.0,0.3,3,NW,Flat
+SW11,2750,Long term,Furnished,3.0,1.0,0.7,3,SW,Flat
+NW6,1200,Short term,Furnished,0.0,1.0,0.2,3,NW,Studio
+SW11,1895,Long term,Furnished,1.0,1.0,0.7,3,SW,Flat
+Unknown,4333,Long term,Unknown,2.0,2.0,0.5,3,Unknown,Flat
+Unknown,3999,Long term,"Furnished or unfurnished, landlord is flexible",3.0,3.0,0.2,3,Unknown,Flat
+Unknown,3195,Long term,Unknown,4.0,2.0,0.7,3,Unknown,House
+Unknown,3350,Long term,"Furnished or unfurnished, landlord is flexible",3.0,3.0,0.9,3,Unknown,Flat
+Unknown,3501,Long term,Furnished,2.0,2.0,0.6,3,Unknown,Flat
+Unknown,3298,Long term,Unknown,2.0,2.0,0.3,3,Unknown,Flat
+Unknown,2817,Long term,"Furnished or unfurnished, landlord is flexible",1.0,1.0,0.3,3,Unknown,Flat
+SW1P,2747,Long term,"Furnished or unfurnished, landlord is flexible",2.0,2.0,0.4,3,SW,Flat
+SL2,2700,Long term,Unfurnished,4.0,2.0,3.2,3,SL,House
+Unknown,2496,Long term,Furnished,1.0,1.0,0.7,3,Unknown,Flat
+Unknown,3467,Long term,Part furnished,1.0,1.0,0.4,3,Unknown,Flat
+TW3,2200,Long term,Furnished,3.0,1.0,0.6,3,TW,House
+Unknown,2750,Long term,"Furnished or unfurnished, landlord is flexible",2.0,2.0,0.9,3,Unknown,Flat
+N1,7615,Long term,"Furnished or unfurnished, landlord is flexible",3.0,3.0,0.6,3,N,Flat
+NW11,2350,Long term,Unfurnished,2.0,1.0,0.7,3,NW,Flat
+SE1,2400,Long term,Unfurnished,1.0,1.0,0.6,3,SE,Flat
+Unknown,1950,Long term,Furnished,3.0,2.0,1.1,3,Unknown,House
+SW6,3077,Long term,Furnished,2.0,2.0,0.6,3,SW,Flat
+W8,2492,Long term,Furnished,1.0,1.0,0.3,3,W,Flat
+Unknown,4199,Long term,Furnished,2.0,2.0,0.5,3,Unknown,Flat
+W13,1196,Long term,Furnished,0.0,1.0,0.5,3,W,Studio
+SE1,2097,Long term,Furnished,2.0,2.0,0.1,3,SE,Flat
+N14,1950,Long term,"Furnished or unfurnished, landlord is flexible",2.0,1.0,0.7,3,N,Flat
+N21,2200,Long term,Unfurnished,3.0,1.0,0.9,3,N,House
+Unknown,1350,Long term,Unfurnished,1.0,1.0,1.3,3,Unknown,Flat
+UB6,2977,Long term,Unfurnished,3.0,2.0,0.6,3,UB,Flat
+NW1,3900,Long term,"Furnished or unfurnished, landlord is flexible",3.0,1.0,0.2,3,NW,Flat
+NW1,3770,Long term,Furnished,3.0,1.0,0.8,3,NW,Flat
+Iver,2800,Long term,Unfurnished,4.0,2.0,1.1,3,Unknown,House
+Unknown,2200,Long term,Part furnished,2.0,2.0,0.7,3,Unknown,Flat
+SW4,1668,Long term,Furnished,1.0,1.0,0.4,3,SW,Flat
+NW3,2100,Long term,Furnished,1.0,1.0,0.4,3,NW,Flat
+Unknown,2800,Long term,Unfurnished,4.0,2.0,0.8,3,Unknown,Flat
+NW1,2250,Long term,Furnished,1.0,1.0,0.4,3,NW,Flat
+W2,2500,Long term,Unfurnished,1.0,1.0,0.3,3,W,Flat
+N7,1798,Long term,Unknown,1.0,1.0,0.5,3,N,Flat
+NW7,2800,Long term,"Furnished or unfurnished, landlord is flexible",3.0,2.0,1.2,3,NW,House
+SE1,4500,Long term,Furnished,2.0,2.0,0.2,3,SE,Flat
+Unknown,3500,Long term,Part furnished,6.0,3.0,0.5,3,Unknown,House
+AL1,950,Long term,Part furnished,1.0,1.0,1.3,3,Other,Shared
+W11,1200,Long term,Furnished,0.0,1.0,0.3,3,W,Studio
+N11,3800,Long term,Furnished,2.0,2.0,0.7,3,N,Flat
+NW9,1850,Long term,Unfurnished,1.0,1.0,0.7,3,NW,Flat
+W12,3500,Short term,Unknown,2.0,1.0,0.5,3,W,Flat
+NW1,3250,Long term,Furnished,2.0,1.0,0.4,3,NW,Flat
+N1,1820,Long term,Furnished,1.0,1.0,0.1,3,N,Flat
+NW9,2500,Long term,Unfurnished,2.0,2.0,0.7,3,NW,Flat
+NW9,1900,Long term,Unfurnished,1.0,1.0,0.8,3,NW,Flat
+Unknown,5300,Long term,Furnished,3.0,2.0,0.5,3,Unknown,Flat
+SW7,4009,Long term,Furnished,3.0,2.0,0.4,3,SW,Flat
+SW1V,3250,Long term,Furnished,2.0,2.0,0.4,3,SW,Flat
+HA9,2600,Long term,Furnished,2.0,2.0,0.5,3,HA,Flat
+W14,2340,Long term,Furnished,1.0,1.0,0.3,3,W,Flat
+N17,2600,Long term,Unfurnished,2.0,2.0,0.5,3,N,Flat
+W12,1350,Long term,Part furnished,0.0,1.0,0.2,3,W,Studio
+W6,2300,Long term,Part furnished,2.0,1.0,0.4,3,W,Flat
+HA8,1600,Long term,Unfurnished,1.0,1.0,0.6,3,HA,Flat
+EN2,1650,Long term,Unfurnished,2.0,2.0,0.6,3,Other,Flat
+Unknown,2800,Long term,Furnished,3.0,2.0,0.8,3,Unknown,House
+W2,6067,Long term,Unfurnished,4.0,2.0,0.3,3,W,House
+Unknown,1595,Long term,Unknown,1.0,1.0,0.3,3,Unknown,Flat
+W14,3095,Long term,Furnished,2.0,2.0,0.3,3,W,Flat
+Unknown,900,Long term,Furnished,1.0,1.0,0.5,3,Unknown,Shared
+Unknown,995,Long term,Furnished,0.0,1.0,1.4,3,Unknown,Studio
+Unknown,4000,Long term,Unfurnished,4.0,2.0,0.8,3,Unknown,House
+TW8,1647,Long term,Part furnished,2.0,1.0,0.5,3,TW,Flat
+N19,2100,Long term,Furnished,3.0,1.0,0.6,3,N,Flat
+W1G,2210,Long term,"Furnished or unfurnished, landlord is flexible",1.0,1.0,0.2,3,W,Flat
+Unknown,1450,Long term,Part furnished,1.0,1.0,0.8,3,Unknown,Flat
+SW8,1500,Long term,Furnished,0.0,1.0,0.4,3,SW,Studio
+W2,2579,Long term,Furnished,1.0,1.0,0.3,3,W,Flat
+SE1,4333,Long term,Furnished,2.0,2.0,1.8,3,SE,Flat
+SW6,2700,Long term,Unfurnished,3.0,1.0,0.4,3,SW,Flat
+SW1W,6500,Short term,Furnished,2.0,2.0,0.5,3,SW,Flat
+NW8,6500,Long term,Furnished,2.0,2.0,0.4,3,NW,Flat
+Unknown,2000,Long term,Furnished,2.0,2.0,0.6,3,Unknown,Flat
+WD18,1495,Long term,Furnished,1.0,1.0,0.7,3,WD,Flat
+SW1W,2665,Long term,Furnished,1.0,1.0,0.6,3,SW,Flat
+Unknown,1600,Long term,Unfurnished,2.0,2.0,2.0,3,Unknown,Flat
+UB3,1740,Long term,Furnished,1.0,1.0,1.4,3,UB,Flat
+SW8,1400,Long term,Furnished,0.0,1.0,0.4,3,SW,Studio
+Unknown,4380,Long term,Furnished,2.0,2.0,0.5,3,Unknown,Flat
+NW9,1733,Long term,"Furnished or unfurnished, landlord is flexible",3.0,1.0,0.6,3,NW,House
+SW6,1500,Long term,Furnished,1.0,1.0,0.4,3,SW,Flat
+SW6,2449,Long term,Furnished,1.0,1.0,0.4,3,SW,Flat
+SE1,7421,Long term,Furnished,2.0,2.0,0.3,3,SE,Flat
+Unknown,2400,Long term,Unfurnished,5.0,2.0,2.1,3,Unknown,House
+SW8,1290,Long term,Furnished,0.0,1.0,0.4,3,SW,Studio
+EC1V,4000,Long term,Furnished,2.0,2.0,0.5,3,EC,Flat
+SW10,2492,Long term,Furnished,1.0,1.0,0.3,3,SW,Flat
+W5,3250,Long term,Unfurnished,2.0,1.0,0.6,3,W,House
+W3,2000,Long term,Furnished,1.0,1.0,0.5,3,W,Flat
+W3,2450,Long term,Unfurnished,2.0,2.0,0.6,3,W,Flat
+SW7,2150,Long term,Furnished,1.0,1.0,0.4,3,SW,Flat
+W3,1100,Long term,Unknown,0.0,1.0,0.4,3,W,Studio
+Unknown,2747,Long term,Furnished,2.0,1.0,0.3,3,Unknown,Flat
+W9,10833,Short term,Furnished,3.0,3.0,0.3,3,W,Flat
+NW6,2275,Long term,"Furnished or unfurnished, landlord is flexible",2.0,1.0,0.5,3,NW,Flat
+WD18,1060,Long term,Furnished,0.0,1.0,0.9,3,WD,Studio
+W3,2500,Long term,"Furnished or unfurnished, landlord is flexible",2.0,2.0,0.6,3,W,Flat
+Unknown,2350,Long term,Furnished,2.0,1.0,0.6,3,Unknown,Flat
+N19,1600,Long term,Furnished,0.0,1.0,0.3,3,N,Studio
+W1W,10400,Long term,Furnished,3.0,2.0,0.2,3,W,Flat
+NW4,1350,Long term,Furnished,1.0,1.0,0.8,3,NW,Flat
+NW4,1995,Long term,"Furnished or unfurnished, landlord is flexible",2.0,2.0,0.9,3,NW,Flat
+W12,1850,Long term,Furnished,2.0,1.0,0.2,3,W,Flat
+W13,2550,Long term,Unfurnished,3.0,2.0,0.5,3,W,Flat
+E8,3350,Long term,"Furnished or unfurnished, landlord is flexible",3.0,2.0,0.2,3,E,Flat
+W2,2492,Long term,Furnished,1.0,1.0,0.4,3,W,Flat
+SE1,5200,Long term,Unknown,2.0,2.0,0.5,3,SE,Flat
+SE1,3485,Long term,Furnished,1.0,1.0,0.2,3,SE,Flat
+Unknown,1800,Long term,"Furnished or unfurnished, landlord is flexible",1.0,1.0,0.5,3,Unknown,Flat
+NW6,2000,Long term,"Furnished or unfurnished, landlord is flexible",2.0,1.0,0.4,3,NW,Flat
+SE1,3958,Long term,Furnished,1.0,1.0,0.3,3,SE,Flat
+Unknown,2000,Long term,Furnished,2.0,1.0,0.5,3,Unknown,Flat
+Unknown,3098,Long term,Furnished,2.0,2.0,0.4,3,Unknown,Flat
+SW4,2500,Long term,Unfurnished,2.0,1.0,0.6,3,SW,Flat
+W4,9500,Long term,"Furnished or unfurnished, landlord is flexible",5.0,5.0,0.4,3,W,House
+SL1,1400,Long term,"Furnished or unfurnished, landlord is flexible",1.0,1.0,1.2,3,SL,Flat
+N3,1900,Long term,Part furnished,2.0,1.0,0.5,3,N,Flat
+SW8,2500,Long term,Furnished,1.0,1.0,0.3,3,SW,Flat
+N5,2500,Long term,Part furnished,2.0,1.0,0.6,3,N,Flat
+W2,3100,Long term,Furnished,1.0,1.0,0.3,3,W,Flat
+EC4,2500,Long term,Furnished,1.0,1.0,0.2,2,EC,Flat
+W6,1875,Long term,Unfurnished,1.0,1.0,0.3,3,W,Flat
+Unknown,2700,Long term,"Furnished or unfurnished, landlord is flexible",2.0,1.0,0.5,3,Unknown,Flat
+Unknown,1450,Long term,"Furnished or unfurnished, landlord is flexible",1.0,1.0,0.4,3,Unknown,Flat
+NW7,2500,Long term,Unfurnished,3.0,1.0,1.1,3,NW,House
+SL3,1250,Long term,Unfurnished,2.0,1.0,1.3,3,SL,Flat
+SW6,4800,Long term,Unfurnished,4.0,2.0,0.4,3,SW,House
+HA6,3500,Long term,Unfurnished,4.0,1.0,0.8,3,HA,House
+UB8,1230,Long term,Furnished,0.0,1.0,1.2,3,UB,Studio
+UB8,1220,Long term,Furnished,0.0,1.0,1.2,3,UB,Studio
+Unknown,5200,Long term,Furnished,3.0,2.0,0.3,3,Unknown,Flat
+Unknown,1895,Long term,Furnished,2.0,2.0,0.6,3,Unknown,Flat
+W2,5980,Long term,"Furnished or unfurnished, landlord is flexible",3.0,3.0,0.3,3,W,Flat
+WC2R,3250,Long term,Furnished,1.0,1.0,0.2,3,WC,Flat
+W10,10833,Long term,Unfurnished,4.0,3.0,0.5,3,W,House
+Unknown,2250,Long term,Unfurnished,3.0,1.0,0.6,3,Unknown,House
+NW8,3250,Long term,Furnished,2.0,2.0,0.6,3,NW,Flat
+W2,5620,Long term,"Furnished or unfurnished, landlord is flexible",2.0,2.0,0.3,3,W,Flat
+Unknown,4500,Long term,Part furnished,6.0,3.0,2.0,3,Unknown,House
+NW8,2492,Long term,Furnished,1.0,1.0,0.4,3,NW,Flat
+WC1X,4600,Long term,"Furnished or unfurnished, landlord is flexible",2.0,2.0,0.5,3,WC,Flat
+SW11,2688,Long term,Unfurnished,0.0,1.0,0.4,3,SW,Studio
+NW3,4498,Long term,Unfurnished,2.0,2.0,0.4,3,NW,Flat
+Unknown,2350,Long term,"Furnished or unfurnished, landlord is flexible",2.0,1.0,0.6,3,Unknown,Flat
+WC2N,5200,Short term,Furnished,1.0,1.0,0.2,3,WC,Flat
+W5,1350,Long term,Furnished,0.0,1.0,0.4,3,W,Studio
+NW3,2250,Long term,Furnished,1.0,1.0,0.3,3,NW,Flat
+W8,6500,Long term,Unfurnished,2.0,2.0,0.4,3,W,Flat
+HP6,1700,Long term,Unfurnished,2.0,1.0,1.4,3,Other,Flat
+HA2,1850,Long term,Unfurnished,2.0,1.0,0.7,3,HA,Flat
+NW10,1200,Long term,Furnished,1.0,1.0,0.7,3,NW,Shared
+Unknown,1750,Long term,Unfurnished,2.0,1.0,0.9,3,Unknown,Flat
+NW9,1500,Long term,"Furnished or unfurnished, landlord is flexible",1.0,1.0,0.7,3,NW,Flat
+SW11,2650,Long term,Furnished,1.0,1.0,0.2,3,SW,Flat
+SE1,2500,Long term,Furnished,1.0,1.0,0.3,3,SE,Flat
+E2,2500,Long term,Furnished,2.0,1.0,0.4,3,E,Flat
+N7,5000,Long term,Unfurnished,4.0,2.0,0.4,3,N,Flat
+N16,1725,Long term,Unfurnished,1.0,1.0,0.5,3,N,Flat
+N4,1450,Long term,Furnished,1.0,20.0,0.4,3,N,Shared
+W3,2100,Long term,"Furnished or unfurnished, landlord is flexible",1.0,1.0,0.6,3,W,Flat
+W9,2340,Long term,Furnished,1.0,1.0,0.4,3,W,Flat
+SE1,3098,Long term,Unknown,3.0,1.0,0.3,3,SE,Flat
+Unknown,3198,Long term,Furnished,1.0,1.0,0.5,3,Unknown,Flat
+Unknown,1595,Long term,Part furnished,1.0,1.0,0.4,3,Unknown,Flat
+Unknown,3450,Long term,Furnished,1.0,1.0,0.3,3,Unknown,Flat
+W2,5503,Long term,"Furnished or unfurnished, landlord is flexible",2.0,2.0,0.3,3,W,Flat
+N22,2643,Long term,"Furnished or unfurnished, landlord is flexible",4.0,2.0,0.4,3,N,Flat
+NW6,1387,Long term,"Furnished or unfurnished, landlord is flexible",0.0,1.0,0.2,3,NW,Studio
+SW8,2925,Long term,Furnished,1.0,1.0,0.4,3,SW,Flat
+SW15,1595,Long term,Furnished,0.0,1.0,0.3,3,SW,Studio
+SW5,1500,Long term,Furnished,1.0,1.0,0.3,3,SW,Flat
+W1H,5417,Long term,Furnished,3.0,2.0,0.2,3,W,Flat
+SW5,4000,Long term,Furnished,3.0,2.0,0.3,3,SW,Flat
+NW11,1250,Long term,Unknown,1.0,1.0,0.7,3,NW,Flat
+SW1W,6197,Long term,"Furnished or unfurnished, landlord is flexible",3.0,2.0,0.6,3,SW,Flat
+SW12,2297,Long term,Furnished,2.0,1.0,0.5,3,SW,Flat
+W3,2350,Long term,Furnished,1.0,1.0,0.5,3,W,Flat
+W12,1150,Long term,"Furnished or unfurnished, landlord is flexible",0.0,1.0,0.6,3,W,Studio
+SE1,2100,Long term,Furnished,2.0,1.0,0.3,3,SE,Flat
+TW12,2700,Long term,Unfurnished,3.0,3.0,1.1,3,TW,House
+Unknown,5000,Long term,Furnished,2.0,2.0,0.3,3,Unknown,Flat
+Unknown,2496,Long term,Unknown,2.0,1.0,0.5,3,Unknown,Flat
+SW11,8667,Long term,Furnished,3.0,3.0,0.9,3,SW,Flat
+NW6,1600,Long term,Furnished,1.0,1.0,0.4,3,NW,Flat
+W2,3354,Long term,"Furnished or unfurnished, landlord is flexible",1.0,1.0,0.3,3,W,Flat
+EC1V,2950,Long term,Furnished,1.0,1.0,0.4,3,EC,Flat
+SE1,3250,Long term,Furnished,3.0,2.0,0.2,3,SE,Flat
+UB6,1583,Long term,Furnished,0.0,1.0,0.6,3,UB,Studio
+Unknown,3000,Long term,Unfurnished,3.0,2.0,0.6,3,Unknown,Flat
+HA2,2750,Long term,"Furnished or unfurnished, landlord is flexible",2.0,2.0,0.7,3,HA,Flat
+WD19,1650,Long term,Unfurnished,2.0,1.0,0.7,3,WD,House
+SW13,3650,Long term,Unfurnished,2.0,2.0,0.7,3,SW,Flat
+SW1W,4199,Long term,"Furnished or unfurnished, landlord is flexible",2.0,2.0,0.6,3,SW,Flat
+Unknown,4732,Long term,Furnished,4.0,1.0,0.4,3,Unknown,Flat
+N1,2750,Long term,Part furnished,2.0,1.0,0.4,3,N,Flat
+Unknown,1998,Long term,Furnished,2.0,2.0,0.6,3,Unknown,Flat
+N1,5200,Long term,Unfurnished,2.0,2.0,0.4,3,N,Flat
+HA9,2095,Long term,Furnished,1.0,1.0,0.6,3,HA,Flat
+NW3,3900,Long term,Unknown,3.0,2.0,0.6,3,NW,Flat
+SW4,2500,Long term,Furnished,2.0,2.0,0.4,3,SW,Flat
+HA9,2275,Long term,Unknown,3.0,3.0,0.4,3,HA,Flat
+SW8,3120,Long term,Furnished,1.0,1.0,0.3,3,SW,Flat
+Unknown,4900,Long term,Unfurnished,2.0,2.0,0.3,3,Unknown,Flat
+SW5,2250,Long term,Furnished,1.0,1.0,0.3,3,SW,Flat
+Unknown,9533,Long term,Unknown,3.0,2.0,0.3,3,Unknown,Flat
+Unknown,2925,Long term,Unfurnished,1.0,1.0,0.4,3,Unknown,Flat
+HA9,3033,Long term,Unknown,4.0,4.0,0.4,3,HA,Flat
+NW3,2850,Long term,Unfurnished,2.0,1.0,0.5,3,NW,House
+W1K,2925,Long term,Furnished,1.0,1.0,0.3,3,W,Flat
+UB3,1900,Long term,Unfurnished,2.0,2.0,1.4,3,UB,Flat
+NW10,2200,Long term,Furnished,2.0,1.0,0.4,3,NW,Flat
+SW1P,3200,Long term,Furnished,1.0,1.0,0.3,3,SW,Flat
+W12,2817,Long term,"Furnished or unfurnished, landlord is flexible",2.0,1.0,0.6,3,W,Flat
+WD4,1150,Long term,Unfurnished,1.0,1.0,1.1,2,WD,Flat
+Unknown,1250,Long term,Unfurnished,1.0,1.0,0.6,3,Unknown,Flat
+KT1,2995,Long term,Furnished,2.0,2.0,0.6,3,Other,Flat
+NW3,2850,Long term,Unfurnished,2.0,2.0,0.5,3,NW,Flat
+Unknown,2799,Long term,Unknown,3.0,1.0,0.8,3,Unknown,House
+Unknown,1450,Long term,Furnished,1.0,1.0,0.5,3,Unknown,Flat
+N6,2150,Long term,Part furnished,1.0,1.0,0.6,3,N,Flat
+N7,2750,Long term,Furnished,2.0,1.0,0.3,3,N,Flat
+WC1X,3358,Long term,Furnished,2.0,1.0,0.2,3,WC,Flat
+NW11,3000,Long term,Unfurnished,3.0,1.0,0.8,3,NW,Flat
+SL3,1750,Long term,Unfurnished,2.0,1.0,1.5,3,SL,Flat
+NW10,1894,Long term,Unknown,2.0,1.0,0.5,3,NW,Flat
+WC1X,1300,Long term,"Furnished or unfurnished, landlord is flexible",0.0,1.0,0.3,3,WC,Studio
+SW6,5997,Long term,Furnished,3.0,3.0,0.6,3,SW,Flat
+Unknown,1000,Long term,Unknown,0.0,1.0,0.8,3,Unknown,Studio
+Unknown,5300,Long term,Furnished,3.0,2.0,0.5,3,Unknown,Flat
+Unknown,1275,Long term,Unfurnished,1.0,1.0,0.6,3,Unknown,Flat
+SW1P,5850,Long term,Part furnished,3.0,3.0,0.4,3,SW,Flat
+NW2,1400,Long term,Furnished,0.0,1.0,0.4,3,NW,Studio
+SW7,3683,Long term,Furnished,2.0,2.0,0.4,3,SW,Flat
+WC2,2232,Long term,Unfurnished,1.0,1.0,0.3,3,WC,Flat
+Unknown,3850,Long term,"Furnished or unfurnished, landlord is flexible",4.0,2.0,0.7,3,Unknown,House
+Unknown,1450,Long term,Furnished,2.0,2.0,1.3,3,Unknown,Flat
+SW1P,1800,Long term,Part furnished,1.0,1.0,0.4,3,SW,Flat
+Unknown,1300,Long term,Part furnished,1.0,1.0,1.0,3,Unknown,Flat
+KT2,4000,Long term,Unknown,2.0,2.0,0.5,3,Other,Flat
+W2,4800,Long term,Furnished,2.0,2.0,0.2,3,W,Flat
+N1,2600,Long term,Furnished,2.0,2.0,0.3,3,N,Flat
+Unknown,2375,Long term,Furnished,2.0,1.0,0.4,3,Unknown,Flat
+NW2,2000,Long term,Furnished,1.0,1.0,0.8,3,NW,Flat
+NW1,4350,Long term,Furnished,4.0,1.0,0.3,3,NW,Flat
+W2,2773,Long term,"Furnished or unfurnished, landlord is flexible",2.0,1.0,0.2,3,W,Flat
+N7,2817,Long term,Furnished,2.0,2.0,0.5,3,N,Flat
+HA9,1695,Long term,Furnished,0.0,1.0,0.6,3,HA,Studio
+Unknown,5000,Long term,Unknown,5.0,1.0,1.9,3,Unknown,House
+SW15,4000,Short term,Furnished,3.0,2.0,1.7,3,SW,House
+WC1N,3250,Long term,Furnished,2.0,1.0,0.3,3,WC,Flat
+SW19,3750,Short term,Furnished,2.0,1.0,0.9,3,SW,House
+NW11,2000,Long term,Unfurnished,3.0,1.0,1.1,3,NW,Flat
+SW19,3000,Short term,Furnished,2.0,1.0,0.7,3,SW,Flat
+WD3,1250,Long term,Furnished,1.0,1.0,1.0,3,WD,Flat
+Unknown,1300,Long term,Furnished,1.0,1.0,0.6,3,Unknown,Flat
+TW8,2350,Long term,Furnished,2.0,2.0,0.6,3,TW,Flat
+W3,800,Long term,Furnished,1.0,1.0,0.5,3,W,Shared
+Unknown,3225,Long term,Furnished,1.0,1.0,0.5,3,Unknown,Flat
+W12,2800,Long term,Part furnished,2.0,2.0,0.4,3,W,Flat
+N1,2102,Long term,Part furnished,2.0,1.0,0.4,3,N,Flat
+NW8,2747,Long term,Part furnished,2.0,2.0,0.6,3,NW,Flat
+SW7,2999,Long term,Furnished,2.0,1.0,0.4,3,SW,Flat
+N5,2000,Long term,Part furnished,1.0,1.0,0.3,3,N,Flat
+TW9,2300,Long term,Furnished,2.0,1.0,0.6,3,TW,Flat
+Unknown,3467,Long term,Furnished,2.0,2.0,0.2,3,Unknown,Flat
+Unknown,1995,Long term,Unfurnished,2.0,1.0,0.7,3,Unknown,Flat
+NW3,1750,Long term,Furnished,1.0,1.0,0.4,3,NW,Flat
+HA9,1995,Long term,Furnished,1.0,1.0,0.6,3,HA,Flat
+E2,3000,Long term,Unfurnished,2.0,1.0,0.4,3,E,Flat
+SW6,2050,Long term,Unfurnished,2.0,1.0,0.4,3,SW,Flat
+W14,6300,Long term,Furnished,3.0,3.0,0.3,3,W,Flat
+W4,2500,Long term,"Furnished or unfurnished, landlord is flexible",2.0,2.0,0.6,3,W,Flat
+Unknown,3445,Long term,Furnished,2.0,1.0,0.3,3,Unknown,Flat
+SW14,4500,Long term,Unfurnished,3.0,3.0,0.5,3,SW,Flat
+SW1W,5958,Long term,Furnished,2.0,2.0,0.4,3,SW,Flat
+SW11,1800,Long term,"Furnished or unfurnished, landlord is flexible",1.0,1.0,0.6,3,SW,Flat
+N7,2492,Long term,Unknown,2.0,2.0,0.5,3,N,Flat
+NW1,2700,Long term,Furnished,1.0,1.0,0.2,3,NW,Flat
+W14,2100,Long term,Unfurnished,2.0,1.0,0.3,3,W,Flat
+SW5,3965,Long term,Part furnished,2.0,2.0,0.4,3,SW,Flat
+N1,3450,Long term,Furnished,2.0,2.0,0.5,3,N,Flat
+NW2,1625,Long term,Part furnished,1.0,1.0,0.5,3,NW,Flat
+W3,1150,Long term,Unknown,1.0,1.0,0.5,3,W,Flat
+HA9,1895,Long term,Furnished,1.0,1.0,0.6,3,HA,Flat
+Unknown,1500,Long term,Unfurnished,1.0,1.0,0.8,3,Unknown,Flat
+SW18,1445,Long term,Furnished,0.0,1.0,0.5,3,SW,Studio
+HA9,2045,Long term,Furnished,1.0,1.0,0.6,3,HA,Flat
+SW3,4550,Long term,Furnished,2.0,1.0,2.1,3,SW,Flat
+Unknown,2600,Long term,Unknown,2.0,1.0,0.4,3,Unknown,Flat
+SW1V,5417,Long term,Unknown,4.0,1.0,0.4,3,SW,Flat
+Unknown,1995,Long term,Furnished,2.0,1.0,0.5,3,Unknown,Flat
+W2,4117,Short term,Furnished,1.0,1.0,0.4,3,W,Flat
+TW3,1500,Long term,Furnished,1.0,1.0,0.5,3,TW,Flat
+N12,2300,Long term,Unknown,3.0,2.0,0.6,3,N,Flat
+UB1,2200,Long term,Furnished,2.0,2.0,1.3,3,UB,Flat
+SW11,3000,Long term,Part furnished,2.0,2.0,0.4,3,SW,Flat
+W2,1245,Long term,Furnished,0.0,1.0,0.3,3,W,Studio
+WC1X,2995,Long term,Unfurnished,2.0,1.0,0.3,3,WC,Flat
+NW2,1300,Long term,Furnished,0.0,1.0,0.5,3,NW,Studio
+N15,3300,Long term,"Furnished or unfurnished, landlord is flexible",3.0,1.0,0.4,3,N,House
+Unknown,3000,Long term,Unfurnished,3.0,2.0,0.7,3,Unknown,Flat
+N6,3500,Long term,Furnished,2.0,1.0,0.6,3,N,Flat
+SL3,2100,Long term,Furnished,3.0,2.0,1.7,3,SL,House
+W14,2097,Long term,Furnished,2.0,1.0,0.3,3,W,Flat
+Unknown,1850,Long term,Unfurnished,2.0,2.0,1.6,3,Unknown,Flat
+N4,1675,Long term,Furnished,1.0,20.0,0.4,3,N,Shared
+W5,2500,Long term,"Furnished or unfurnished, landlord is flexible",2.0,2.0,0.3,3,W,Flat
+W1K,2817,Long term,Furnished,1.0,1.0,0.3,3,W,Flat
+TW10,2300,Long term,Unfurnished,2.0,1.0,0.7,3,TW,Flat
+N7,1450,Long term,"Furnished or unfurnished, landlord is flexible",0.0,1.0,0.4,3,N,Studio
+N21,1500,Long term,"Furnished or unfurnished, landlord is flexible",1.0,1.0,0.7,3,N,Flat
+HA9,1845,Long term,Furnished,1.0,1.0,0.6,3,HA,Flat
+KT2,4000,Long term,"Furnished or unfurnished, landlord is flexible",2.0,2.0,0.5,3,Other,Flat
+NW2,3800,Long term,Furnished,5.0,2.0,0.6,3,NW,Flat
+WC1X,2000,Long term,Furnished,1.0,1.0,0.5,3,WC,Flat
+N17,2300,Long term,Furnished,3.0,1.0,0.7,3,N,Flat
+SW10,6500,Long term,Furnished,2.0,2.0,0.6,3,SW,Flat
+EC1V,2200,Long term,Furnished,1.0,1.0,0.6,3,EC,Flat
+WC2A,6500,Long term,Furnished,2.0,2.0,0.3,3,WC,Flat
+TW5,2200,Long term,Unknown,3.0,2.0,0.7,3,TW,House
+Unknown,3748,Long term,Furnished,3.0,1.0,0.4,3,Unknown,Flat
+Unknown,2100,Long term,Furnished,2.0,1.0,0.7,3,Unknown,Flat
+Unknown,5000,Long term,Furnished,2.0,1.0,0.2,3,Unknown,Flat
+HA9,1950,Long term,Unknown,2.0,2.0,0.5,3,HA,Flat
+EC1V,3900,Long term,Furnished,2.0,2.0,0.5,3,EC,Flat
+EC1V,2375,Long term,Unfurnished,1.0,1.0,0.6,3,EC,Flat
+HA9,1984,Long term,"Furnished or unfurnished, landlord is flexible",1.0,1.0,0.4,3,HA,Flat
+W6,4312,Long term,Furnished,2.0,2.0,0.7,3,W,Flat
+W6,6153,Long term,Furnished,2.0,2.0,0.7,3,W,Flat
+W6,8428,Long term,Furnished,3.0,3.0,0.7,3,W,Flat
+EC2A,2200,Long term,Unfurnished,1.0,1.0,0.3,3,EC,Flat
+Unknown,3200,Long term,Unfurnished,4.0,2.0,0.8,3,Unknown,House
+Unknown,2100,Long term,Furnished,4.0,1.0,1.7,3,Unknown,House
+SW10,2058,Long term,Part furnished,1.0,1.0,0.5,3,SW,Flat
+Unknown,2100,Long term,Furnished,1.0,1.0,0.5,3,Unknown,Flat
+W13,880,Long term,Furnished,1.0,1.0,0.4,3,W,Shared
+TW9,1950,Long term,Furnished,1.0,1.0,0.6,3,TW,House
+W2,3120,Long term,Furnished,1.0,1.0,0.2,3,W,Flat
+Unknown,1150,Long term,Unfurnished,1.0,1.0,0.5,3,Unknown,Flat
+W9,1785,Long term,Furnished,1.0,1.0,0.4,3,W,Flat
+Unknown,2875,Long term,Furnished,3.0,2.0,0.6,3,Unknown,Flat
+W12,3200,Long term,"Furnished or unfurnished, landlord is flexible",2.0,2.0,0.4,3,W,Flat
+Unknown,1733,Long term,Unfurnished,1.0,1.0,0.3,3,Unknown,Flat
+Unknown,3730,Long term,Furnished,1.0,1.0,0.3,3,Unknown,Flat
+SW15,6250,Short term,Furnished,4.0,2.0,1.2,3,SW,House
+WD17,1295,Long term,Unfurnished,1.0,1.0,0.7,3,WD,Flat
+WD17,2400,Long term,Furnished,2.0,1.0,0.6,3,WD,Flat
+N1C,3350,Long term,Furnished,1.0,1.0,0.4,3,N,Flat
+UB1,725,Long term,Furnished,1.0,2.0,1.4,3,UB,Shared
+N19,725,Long term,Furnished,1.0,1.0,0.4,3,N,Shared
+NW1,1750,Short term,Furnished,1.0,1.0,0.3,3,NW,Flat
+EC1V,2747,Long term,"Furnished or unfurnished, landlord is flexible",1.0,1.0,0.5,3,EC,Flat
+WD25,1200,Long term,Unfurnished,1.0,1.0,1.3,3,WD,Flat
+AL10,1600,Long term,Part furnished,4.0,1.0,1.7,3,Other,House
+UB6,1096,Long term,"Furnished or unfurnished, landlord is flexible",0.0,1.0,0.6,3,UB,Studio
+Unknown,5500,Long term,"Furnished or unfurnished, landlord is flexible",2.0,2.0,0.4,3,Unknown,Flat
+Unknown,2643,Long term,Furnished,3.0,1.0,0.5,3,Unknown,Flat
+Unknown,4767,Long term,Furnished,1.0,1.0,0.4,3,Unknown,Flat
+Unknown,1600,Long term,Unfurnished,2.0,1.0,0.5,3,Unknown,Flat
+W1T,2817,Long term,Furnished,1.0,1.0,0.3,3,W,Flat
+NW8,2492,Long term,Furnished,1.0,1.0,0.4,3,NW,Flat
+SW3,3900,Long term,Furnished,2.0,1.0,0.4,3,SW,Flat
+Unknown,3410,Long term,Furnished,2.0,2.0,0.5,3,Unknown,Flat
+W6,3033,Long term,Unfurnished,1.0,1.0,0.4,3,W,Flat
+Unknown,2999,Long term,Unknown,2.0,1.0,0.4,3,Unknown,Flat
+W11,4333,Long term,Furnished,2.0,1.0,0.3,3,W,Flat
+SW11,5200,Long term,Furnished,2.0,2.0,0.4,3,SW,Flat
+N1,3000,Long term,"Furnished or unfurnished, landlord is flexible",2.0,1.0,0.4,3,N,Flat
+SW18,2771,Long term,"Furnished or unfurnished, landlord is flexible",2.0,2.0,0.7,3,SW,Flat
+SW6,2200,Long term,Furnished,1.0,1.0,0.6,3,SW,Flat
+SW3,6500,Long term,Furnished,2.0,2.0,0.5,3,SW,Flat
+Unknown,3150,Long term,Unfurnished,2.0,2.0,0.4,3,Unknown,Flat
+Unknown,1950,Long term,Furnished,1.0,1.0,0.7,3,Unknown,Flat
+SW8,5200,Long term,Furnished,2.0,2.0,0.3,3,SW,Flat
+Unknown,3250,Long term,Furnished,2.0,2.0,0.4,3,Unknown,Flat
+Unknown,3000,Long term,Unfurnished,3.0,2.0,0.3,3,Unknown,Flat
+SW14,1599,Long term,Unfurnished,1.0,1.0,0.6,3,SW,Flat
+Unknown,2197,Long term,Unknown,2.0,1.0,0.5,3,Unknown,Flat
+Unknown,1195,Long term,Unfurnished,2.0,1.0,3.1,3,Unknown,Flat
+WD25,1100,Long term,Unfurnished,0.0,1.0,1.3,3,WD,Studio
+SW6,3500,Long term,Furnished,2.0,2.0,0.5,3,SW,Flat
+SL1,1450,Long term,Furnished,1.0,1.0,1.5,3,SL,Flat
+Unknown,2150,Long term,Part furnished,2.0,1.0,0.7,3,Unknown,Flat
+Unknown,2817,Long term,Furnished,2.0,1.0,0.4,3,Unknown,Flat
+Unknown,4996,Long term,Furnished,3.0,3.0,0.4,3,Unknown,Flat
+HA0,2300,Long term,Unfurnished,3.0,1.0,0.5,3,HA,Flat
+Unknown,4602,Long term,Unknown,2.0,2.0,0.5,3,Unknown,Flat
+N7,1885,Long term,Furnished,1.0,1.0,0.2,3,N,Flat
+N1,2000,Long term,Unfurnished,1.0,1.0,0.4,3,N,Flat
+Unknown,2300,Long term,Unfurnished,3.0,2.0,1.0,3,Unknown,House
+SW1W,4330,Short term,Furnished,2.0,1.0,0.4,3,SW,Flat
+SW3,5417,Long term,Part furnished,2.0,1.0,0.7,3,SW,Flat
+HA1,2600,Long term,Furnished,3.0,1.0,0.5,3,HA,House
+SW7,4225,Long term,Unfurnished,1.0,1.0,0.4,3,SW,Flat
+Unknown,2249,Long term,Unknown,2.0,1.0,0.3,3,Unknown,Flat
+W8,5633,Long term,"Furnished or unfurnished, landlord is flexible",2.0,2.0,0.5,3,W,Flat
+W8,8667,Long term,"Furnished or unfurnished, landlord is flexible",2.0,2.0,0.5,3,W,Flat
+SW7,3000,Long term,Part furnished,2.0,1.0,0.4,3,SW,Flat
+SW10,3748,Long term,Furnished,3.0,2.0,0.6,3,SW,Flat
+TW10,5500,Long term,Unknown,2.0,2.0,0.7,3,TW,House
+N4,1750,Long term,Unknown,2.0,1.0,0.3,3,N,Flat
+TW9,3050,Long term,Furnished,2.0,2.0,0.5,3,TW,Flat
+HA1,2600,Long term,Part furnished,3.0,1.0,0.5,3,HA,Flat
+SW19,2000,Long term,Part furnished,2.0,1.0,0.6,3,SW,Flat
+NW4,1600,Long term,Unfurnished,2.0,1.0,0.8,3,NW,Flat
+N7,1595,Long term,"Furnished or unfurnished, landlord is flexible",1.0,1.0,0.6,3,N,Flat
+N22,1950,Long term,Unfurnished,2.0,1.0,0.7,3,N,Flat
+W1H,6500,Long term,Furnished,2.0,1.0,0.4,3,W,House
+W9,3250,Long term,Furnished,2.0,2.0,0.4,3,W,Flat
+Unknown,2999,Long term,Furnished,2.0,1.0,0.3,3,Unknown,Flat
+Unknown,950,Long term,Unknown,0.0,1.0,0.7,3,Unknown,Studio
+WC1R,4500,Long term,Unfurnished,2.0,1.0,0.3,3,WC,Flat
+Unknown,3250,Long term,Furnished,1.0,1.0,0.3,3,Unknown,Flat
+Unknown,7778,Long term,"Furnished or unfurnished, landlord is flexible",3.0,2.0,0.2,3,Unknown,Flat
+Unknown,2900,Long term,"Furnished or unfurnished, landlord is flexible",4.0,1.0,0.4,3,Unknown,House
+Unknown,1950,Long term,Furnished,2.0,1.0,0.7,3,Unknown,Flat
+EC1V,2375,Long term,Furnished,1.0,1.0,0.6,3,EC,Flat
+W1H,1998,Long term,Furnished,1.0,1.0,0.2,3,W,Flat
+Unknown,2752,Long term,Furnished,0.0,1.0,0.2,3,Unknown,Studio
+Unknown,2210,Long term,Furnished,2.0,2.0,0.8,3,Unknown,Flat
+Unknown,4990,Long term,Unfurnished,5.0,3.0,1.7,3,Unknown,House
+Unknown,2167,Long term,Furnished,0.0,1.0,0.2,3,Unknown,Studio
+N22,2643,Long term,"Furnished or unfurnished, landlord is flexible",4.0,2.0,0.4,3,N,Flat
+EN5,2750,Long term,Unfurnished,3.0,1.0,0.7,3,Other,House
+W12,9967,Long term,"Furnished or unfurnished, landlord is flexible",3.0,3.0,0.2,3,W,Flat
+NW3,3600,Long term,Unfurnished,3.0,2.0,0.4,3,NW,Flat
+SW11,2578,Long term,Furnished,1.0,1.0,0.4,3,SW,Flat
+SW1,3467,Long term,Furnished,2.0,2.0,0.5,3,SW,Flat
+Unknown,2200,Long term,Unknown,3.0,1.0,1.5,3,Unknown,House
+N8,2000,Long term,Unfurnished,2.0,1.0,0.5,3,N,Flat
+SW11,3033,Long term,Furnished,2.0,2.0,0.4,3,SW,Flat
+W2,4537,Long term,Furnished,2.0,1.0,0.2,3,W,Flat
+W1D,1582,Long term,Unknown,0.0,1.0,0.2,3,W,Studio
+W11,6000,Short term,Furnished,1.0,2.0,0.4,3,W,House
+W2.,5997,Long term,Furnished,3.0,3.0,0.2,3,W,Flat
+N17,2200,Long term,Furnished,1.0,1.0,0.4,3,N,Flat
+NW3,3467,Long term,Part furnished,2.0,1.0,0.3,3,NW,Flat
+Unknown,4500,Long term,Unfurnished,2.0,2.0,0.3,3,Unknown,Flat
+Unknown,2350,Long term,Furnished,3.0,2.0,1.0,3,Unknown,House
+Unknown,1450,Long term,Unknown,1.0,1.0,0.8,3,Unknown,Flat
+SW11,2349,Long term,Furnished,1.0,1.0,0.4,3,SW,Flat
+SW6,1975,Long term,Unfurnished,2.0,1.0,0.5,3,SW,Flat
+TW7,1795,Long term,Part furnished,2.0,1.0,0.5,3,TW,Flat
+EC2Y,2600,Long term,Furnished,1.0,1.0,0.3,3,EC,Flat
+Unknown,1600,Long term,Unfurnished,2.0,1.0,1.2,3,Unknown,Flat
+NW5,3200,Long term,Furnished,4.0,1.0,0.4,3,NW,House
+Unknown,1250,Long term,Unfurnished,2.0,1.0,1.3,3,Unknown,Flat
+HA9,3250,Long term,Furnished,3.0,3.0,0.4,3,HA,Flat
+NW1,2300,Long term,Part furnished,1.0,1.0,0.3,3,NW,Flat
+Unknown,2747,Long term,Furnished,1.0,1.0,0.4,3,Unknown,Flat
+SW10,3683,Long term,Furnished,2.0,2.0,0.5,3,SW,Flat
+SW1W,4984,Long term,Furnished,2.0,2.0,0.4,3,SW,Flat
+Unknown,3012,Long term,"Furnished or unfurnished, landlord is flexible",4.0,1.0,0.4,3,Unknown,Flat
+WD6,1700,Long term,Unknown,2.0,1.0,2.2,3,WD,House
+NW4,1750,Long term,Part furnished,2.0,1.0,0.9,3,NW,Flat
+SW10,2362,Long term,Furnished,1.0,1.0,0.5,3,SW,Flat
+UB6,2972,Long term,Furnished,3.0,2.0,0.6,3,UB,Flat
+Unknown,1898,Long term,Furnished,2.0,2.0,0.6,3,Unknown,Flat
+Unknown,1250,Long term,Furnished,1.0,1.0,0.4,3,Unknown,Flat
+SW1V,5000,Long term,Unfurnished,4.0,3.0,0.5,3,SW,House
+HA9,1625,Long term,Unknown,2.0,1.0,0.8,3,HA,Flat
+SW12,4500,Long term,"Furnished or unfurnished, landlord is flexible",2.0,2.0,0.4,3,SW,House
+N7,1600,Long term,Part furnished,1.0,1.0,0.6,3,N,Flat
+Unknown,3499,Long term,Furnished,5.0,2.0,0.7,3,Unknown,House
+W2,5980,Long term,Furnished,3.0,3.0,0.3,3,W,Flat
+SW10,3683,Long term,Unknown,2.0,2.0,0.5,3,SW,Flat
+N9,1400,Long term,Unfurnished,2.0,1.0,0.8,3,N,Flat
+NW1,1525,Long term,Furnished,1.0,1.0,0.3,3,NW,Flat
+SW1P,5490,Long term,Part furnished,3.0,3.0,0.4,3,SW,Flat
+Unknown,2250,Long term,Furnished,2.0,1.0,0.5,3,Unknown,House
+SW11,1495,Long term,Furnished,0.0,1.0,0.3,3,SW,Studio
+UB2,3115,Long term,Furnished,3.0,2.0,1.2,3,UB,Flat
+W1H,3500,Long term,Furnished,3.0,1.0,0.3,3,W,Flat
+N1,2495,Long term,Part furnished,2.0,1.0,0.5,3,N,Flat
+W12,7995,Long term,"Furnished or unfurnished, landlord is flexible",3.0,3.0,0.2,3,W,Flat
+EC2A,2145,Long term,Unfurnished,1.0,1.0,0.4,3,EC,Flat
+UB2,1740,Long term,Furnished,1.0,1.0,1.2,3,UB,Flat
+SE1,3590,Long term,"Furnished or unfurnished, landlord is flexible",1.0,1.0,0.3,3,SE,Flat
+N19,1600,Long term,"Furnished or unfurnished, landlord is flexible",1.0,1.0,0.3,3,N,Flat
+Unknown,1993,Long term,Unknown,1.0,1.0,0.3,3,Unknown,Flat
+N1,2167,Long term,Furnished,2.0,2.0,0.5,3,N,Flat
+UB2,2300,Long term,Furnished,2.0,2.0,1.2,3,UB,Flat
+Unknown,2400,Long term,Part furnished,2.0,1.0,0.4,3,Unknown,Flat
+UB2,2050,Long term,Unfurnished,2.0,2.0,1.2,3,UB,Flat
+Unknown,4030,Long term,Furnished,2.0,2.0,0.4,3,Unknown,Flat
+Unknown,1500,Long term,Furnished,2.0,1.0,0.9,3,Unknown,House
+SW1P,3200,Long term,Furnished,1.0,1.0,0.6,3,SW,Flat
+SW3,4333,Long term,Furnished,2.0,2.0,0.7,3,SW,Flat
+NW8,2150,Long term,Furnished,1.0,1.0,0.4,3,NW,Flat
+NW1,4600,Long term,Unknown,4.0,2.0,0.3,3,NW,Flat
+Unknown,1695,Long term,Furnished,2.0,2.0,1.2,3,Unknown,Flat
+W14,2500,Long term,Furnished,2.0,1.0,0.4,3,W,Flat
+W3,2000,Long term,Furnished,1.0,1.0,0.6,3,W,Flat
+E8,3500,Long term,Part furnished,2.0,1.0,0.4,3,E,Flat
+E8,5000,Short term,Unknown,2.0,1.0,0.4,3,E,Flat
+E8,2500,Long term,Furnished,2.0,1.0,0.4,3,E,Flat
+Unknown,2200,Long term,Furnished,2.0,1.0,0.5,3,Unknown,Flat
+NW5,3358,Long term,Unknown,3.0,1.0,0.3,3,NW,Flat
+SE1,2300,Long term,Furnished,2.0,1.0,0.3,3,SE,Flat
+Unknown,1300,Long term,Furnished,1.0,1.0,0.5,3,Unknown,Flat
+SW6,6000,Long term,Unfurnished,4.0,3.0,0.5,3,SW,Flat
+NW5,1585,Long term,Unfurnished,1.0,1.0,0.5,3,NW,Flat
+W6,3700,Long term,Furnished,2.0,2.0,0.5,3,W,Flat
+WC2B,2232,Long term,Unfurnished,1.0,1.0,0.3,3,WC,Flat
+NW8,3250,Long term,Part furnished,2.0,1.0,0.7,3,NW,Flat
+NW3,3878,Long term,Unfurnished,2.0,2.0,0.4,3,NW,House
+Unknown,900,Long term,Unfurnished,0.0,1.0,1.2,3,Unknown,Studio
+UB8,1450,Long term,Part furnished,1.0,1.0,1.2,3,UB,Flat
+W8,5893,Long term,Unfurnished,3.0,3.0,0.4,3,W,Flat
+W8,5893,Long term,Unfurnished,3.0,4.0,0.4,3,W,Flat
+Unknown,1400,Long term,Furnished,0.0,1.0,0.3,3,Unknown,Studio
+SW7,8212,Long term,Furnished,3.0,3.0,0.4,3,SW,Flat
+WC1X,1777,Long term,Furnished,1.0,1.0,0.4,3,WC,Flat
+SW6,4500,Short term,Unfurnished,3.0,2.0,0.6,3,SW,House
+Unknown,2500,Long term,Unknown,2.0,2.0,0.3,3,Unknown,Flat
+Unknown,1500,Long term,Furnished,2.0,2.0,1.1,3,Unknown,Flat
+SW5,1650,Long term,Furnished,0.0,1.0,0.3,3,SW,Studio
+HA1,2684,Long term,Furnished,2.0,2.0,0.5,3,HA,Flat
+SW6,6000,Long term,Furnished,3.0,3.0,0.5,3,SW,Flat
+SL1,2100,Long term,"Furnished or unfurnished, landlord is flexible",2.0,2.0,1.5,3,SL,Flat
+TW1,4750,Long term,Unfurnished,2.0,1.0,0.8,3,TW,Flat
+SW10,2999,Long term,Unfurnished,2.0,1.0,0.5,3,SW,Flat
+SW11,3142,Long term,Furnished,3.0,1.0,0.7,3,SW,House
+Unknown,3200,Long term,Furnished,2.0,2.0,0.4,3,Unknown,Flat
+Unknown,1775,Long term,Unfurnished,2.0,1.0,0.5,3,Unknown,Flat
+SW7,3250,Long term,Furnished,2.0,2.0,0.4,3,SW,Flat
+SW19,2250,Long term,Furnished,2.0,1.0,0.5,3,SW,Flat
+W3,2400,Long term,Furnished,2.0,2.0,0.5,3,W,Flat
+HA6,1600,Long term,Unfurnished,2.0,1.0,0.8,3,HA,Flat
+N3,1800,Long term,Furnished,2.0,1.0,0.8,3,N,Flat
+Unknown,900,Long term,Furnished,1.0,1.0,0.5,3,Unknown,Shared
+Unknown,2297,Long term,Unknown,2.0,2.0,0.4,3,Unknown,Flat
+SW5,4350,Long term,Furnished,2.0,2.0,0.3,3,SW,Flat
+W8,3000,Long term,Furnished,1.0,1.0,0.5,3,W,Flat
+SW1H,2795,Long term,Furnished,1.0,1.0,0.3,3,SW,Flat
+NW3,2150,Long term,Part furnished,1.0,1.0,0.4,3,NW,Flat
+W12,2000,Long term,Unknown,1.0,1.0,0.2,3,W,Flat
+SW11,2201,Long term,Furnished,1.0,1.0,0.6,3,SW,Flat
+SW5,1680,Long term,Furnished,0.0,1.0,0.3,3,SW,Studio
+Unknown,1100,Long term,Furnished,0.0,1.0,0.7,3,Unknown,Studio
+TW11,4015,Long term,Unfurnished,3.0,2.0,0.9,3,TW,Flat
+SW11,3358,Long term,Furnished,2.0,1.0,0.4,3,SW,Flat
+NW4,1990,Long term,Unfurnished,2.0,2.0,1.0,3,NW,Flat
+Unknown,4280,Long term,Furnished,1.0,1.0,0.3,3,Unknown,Flat
+N1,2500,Long term,Furnished,2.0,1.0,0.4,3,N,Flat
+SW18,2700,Long term,Furnished,2.0,2.0,0.6,3,SW,Flat
+E8,3250,Long term,Unfurnished,2.0,1.0,0.4,3,E,Flat
+W8,5980,Long term,Unknown,4.0,2.0,0.4,3,W,Flat
+N7,2680,Long term,Part furnished,2.0,2.0,0.3,3,N,Flat
+Unknown,2450,Long term,Furnished,2.0,1.0,0.3,3,Unknown,Flat
+HA1,1850,Long term,Unfurnished,2.0,2.0,0.5,3,HA,Flat
+KT2,1798,Long term,Furnished,0.0,1.0,0.5,3,Other,Studio
+Unknown,4324,Long term,"Furnished or unfurnished, landlord is flexible",2.0,2.0,0.4,3,Unknown,Flat
+HA4,1300,Long term,Unfurnished,1.0,1.0,1.2,3,HA,House
+NW1,2500,Long term,Furnished,2.0,1.0,0.3,3,NW,Flat
+Unknown,4400,Long term,"Furnished or unfurnished, landlord is flexible",2.0,2.0,0.4,3,Unknown,Flat
+W1H,6500,Long term,Unknown,2.0,1.0,0.4,3,W,Flat
+W5,1700,Long term,Furnished,1.0,1.0,0.6,3,W,Flat
+Unknown,1550,Long term,Furnished,2.0,2.0,1.3,3,Unknown,Flat
+HA8,1975,Long term,Furnished,2.0,2.0,0.9,3,HA,Flat
+WC2B,2232,Long term,"Furnished or unfurnished, landlord is flexible",1.0,1.0,0.3,3,WC,Flat
+N1,3000,Long term,Unknown,2.0,1.0,0.6,3,N,Flat
+Unknown,1650,Long term,Furnished,1.0,1.0,0.7,3,Unknown,Flat
+Unknown,2115,Long term,Unfurnished,1.0,1.0,0.7,3,Unknown,Flat
+SW6,1900,Long term,Unfurnished,1.0,1.0,0.4,3,SW,Flat
+E6,800,Long term,Furnished,1.0,1.0,0.4,3,E,Shared
+Unknown,2800,Long term,Furnished,2.0,2.0,0.4,3,Unknown,Flat
+Unknown,2197,Long term,Furnished,1.0,1.0,0.8,3,Unknown,Flat
+Unknown,2999,Long term,Furnished,3.0,1.0,0.4,3,Unknown,Flat
+E14,3400,Long term,Furnished,2.0,2.0,0.2,3,E,Flat
+Unknown,3150,Long term,Furnished,3.0,2.0,0.8,3,Unknown,Flat
+SE15,2300,Short term,Unfurnished,2.0,2.0,0.5,3,SE,Flat
+E14,1900,Long term,Furnished,1.0,1.0,0.3,3,E,Flat
+SE22,1950,Long term,Furnished,2.0,1.0,0.9,3,SE,Flat
+E14,2249,Long term,Unknown,1.0,1.0,0.3,3,E,Flat
+SE8,4250,Long term,Part furnished,4.0,2.0,0.2,3,SE,House
+SE16,1950,Long term,"Furnished or unfurnished, landlord is flexible",1.0,1.0,0.7,3,SE,Flat
+Unknown,2000,Long term,Furnished,2.0,1.0,0.6,3,Unknown,House
+Unknown,3500,Long term,Furnished,4.0,1.0,0.5,3,Unknown,Flat
+SE23,3000,Long term,Part furnished,5.0,2.0,0.8,3,SE,House
+Unknown,1746,Long term,Part furnished,2.0,1.0,0.3,3,Unknown,House
+BR7,1850,Long term,Unfurnished,2.0,1.0,1.3,3,BR,Flat
+E14,2300,Long term,Furnished,1.0,1.0,0.3,3,E,Flat
+SE1,1500,Long term,Furnished,1.0,1.0,0.8,3,SE,Flat
+E14,2200,Long term,Unknown,1.0,1.0,0.2,3,E,Flat
+SE8,1400,Long term,Part furnished,1.0,1.0,0.2,3,SE,Flat
+Unknown,2000,Long term,Unfurnished,2.0,1.0,0.7,3,Unknown,Flat
+Unknown,2500,Long term,Unfurnished,3.0,2.0,0.4,3,Unknown,Flat
+E14,1777,Long term,Furnished,0.0,1.0,0.3,3,E,Studio
+E14,2100,Long term,Furnished,2.0,1.0,0.3,3,E,Flat
+Unknown,2499,Long term,Furnished,2.0,1.0,0.4,3,Unknown,Flat
+E14,2934,Long term,Furnished,2.0,2.0,0.3,3,E,Flat
+SE1,1650,Long term,"Furnished or unfurnished, landlord is flexible",0.0,1.0,0.6,3,SE,Studio
+SE1,1500,Long term,"Furnished or unfurnished, landlord is flexible",0.0,1.0,0.8,3,SE,Studio
+E14,1625,Long term,Part furnished,1.0,1.0,0.5,3,E,Flat
+Unknown,4790,Long term,Furnished,2.0,2.0,0.3,3,Unknown,Flat
+Unknown,4190,Long term,Furnished,2.0,1.0,0.2,3,Unknown,Flat
+Unknown,2750,Long term,Furnished,1.0,1.0,0.3,3,Unknown,Flat
+Unknown,3450,Long term,Furnished,2.0,2.0,0.3,3,Unknown,Flat
+E1,2850,Long term,Furnished,3.0,1.0,0.3,3,E,Flat
+Unknown,3240,Long term,Furnished,2.0,2.0,0.4,3,Unknown,Flat
+Unknown,2430,Long term,Furnished,1.0,1.0,0.4,3,Unknown,Flat
+Unknown,2540,Long term,Furnished,1.0,1.0,0.4,3,Unknown,Flat
+Unknown,2990,Long term,Furnished,2.0,2.0,0.8,3,Unknown,Flat
+Unknown,4540,Long term,Furnished,3.0,2.0,0.2,3,Unknown,Flat
+Unknown,4390,Long term,Furnished,2.0,2.0,0.2,3,Unknown,Flat
+Unknown,4060,Long term,Furnished,2.0,2.0,0.3,3,Unknown,Flat
+E20,2750,Long term,"Furnished or unfurnished, landlord is flexible",2.0,1.0,0.5,3,E,Flat
+E14,4397,Long term,"Furnished or unfurnished, landlord is flexible",2.0,1.0,0.2,3,E,Flat
+E14,2903,Long term,"Furnished or unfurnished, landlord is flexible",1.0,1.0,0.2,3,E,Flat
+E14,3250,Long term,"Furnished or unfurnished, landlord is flexible",1.0,1.0,0.2,3,E,Flat
+IG11,2800,Long term,Furnished,4.0,2.0,0.9,3,IG,House
+E14,2860,Long term,"Furnished or unfurnished, landlord is flexible",1.0,1.0,0.3,3,E,Flat
+E14,4052,Long term,"Furnished or unfurnished, landlord is flexible",2.0,1.0,0.2,3,E,Flat
+E14,4000,Long term,"Furnished or unfurnished, landlord is flexible",1.0,1.0,0.2,3,E,Flat
+E14,3500,Long term,"Furnished or unfurnished, landlord is flexible",1.0,1.0,0.2,3,E,Flat
+E20,3300,Long term,"Furnished or unfurnished, landlord is flexible",3.0,2.0,0.5,3,E,Flat
+E14,7390,Long term,"Furnished or unfurnished, landlord is flexible",3.0,2.0,0.2,3,E,Flat
+E14,2200,Long term,Furnished,2.0,1.0,0.4,3,E,Flat
+SE16,2000,Long term,Part furnished,2.0,2.0,0.5,3,SE,Flat
+DA17,2150,Long term,Unfurnished,3.0,1.0,1.1,3,DA,House
+Unknown,2102,Long term,Furnished,0.0,1.0,0.4,3,Unknown,Studio
+SE22,2700,Long term,"Furnished or unfurnished, landlord is flexible",2.0,1.0,0.9,3,SE,Flat
+Unknown,4182,Long term,Furnished,2.0,2.0,0.3,3,Unknown,Flat
+Unknown,4247,Long term,Furnished,2.0,2.0,0.3,3,Unknown,Flat
+Unknown,3140,Long term,Furnished,2.0,2.0,0.1,3,Unknown,Flat
+E3,2270,Long term,Furnished,1.0,1.0,0.3,3,E,Flat
+E14,3400,Long term,Furnished,2.0,2.0,0.2,3,E,Flat
+SE16,1200,Long term,Furnished,0.0,1.0,0.5,3,SE,Studio
+E13,1250,Long term,Furnished,1.0,2.0,0.7,3,E,Shared
+SE10,1850,Long term,Furnished,1.0,1.0,0.3,3,SE,Flat
+Unknown,3240,Long term,Furnished,2.0,2.0,0.6,3,Unknown,Flat
+E2,2500,Long term,Unknown,2.0,2.0,0.4,3,E,Flat
+SE16,4000,Long term,Furnished,4.0,2.0,0.6,3,SE,House
+SE28,1725,Long term,"Furnished or unfurnished, landlord is flexible",2.0,1.0,0.4,3,SE,House
+SE16,1300,Long term,Furnished,1.0,1.0,0.6,3,SE,Shared
+SE16,950,Long term,"Furnished or unfurnished, landlord is flexible",1.0,1.0,0.6,3,SE,Shared
+SE16,3200,Long term,Furnished,3.0,2.0,0.8,3,SE,Flat
+SE12,1850,Long term,Unfurnished,2.0,1.0,0.6,3,SE,Flat
+E14,2200,Long term,Furnished,2.0,2.0,0.5,3,E,Flat
+E7,2500,Long term,Unfurnished,4.0,1.0,0.5,3,E,House
+RM9,1725,Long term,Unfurnished,2.0,1.0,0.7,3,Other,House
+SE13,2000,Long term,Unknown,2.0,2.0,0.2,3,SE,Flat
+E14,3400,Long term,Furnished,2.0,2.0,0.2,3,E,Flat
+E3,2260,Long term,Furnished,1.0,1.0,0.3,3,E,Flat
+SE3,2150,Long term,Unknown,2.0,1.0,0.6,3,SE,Flat
+IG3,1950,Long term,Unfurnished,2.0,1.0,0.7,3,IG,Flat
+SE18,1800,Long term,Unfurnished,2.0,2.0,1.1,3,SE,Flat
+SE7,2200,Long term,Unfurnished,2.0,1.0,0.6,3,SE,House
+SE22,4750,Long term,Unfurnished,5.0,2.0,0.9,3,SE,House
+E3,2100,Long term,Furnished,1.0,1.0,0.5,3,E,Flat
+E14,2300,Long term,Furnished,1.0,1.0,0.2,3,E,Flat
+SE13,4000,Long term,Unfurnished,5.0,3.0,0.4,3,SE,House
+SE13,1500,Long term,Unfurnished,1.0,1.0,0.5,3,SE,Flat
+E15,2250,Long term,Furnished,2.0,1.0,0.4,3,E,House
+E1,5700,Long term,Unfurnished,6.0,3.0,0.4,3,E,House
+E2,2600,Long term,Furnished,2.0,2.0,0.5,3,E,Flat
+E1,2650,Long term,Unfurnished,1.0,1.0,0.3,3,E,Flat
+SE1,2900,Short term,Unknown,2.0,1.0,0.8,3,SE,Flat
+E14,4030,Long term,"Furnished or unfurnished, landlord is flexible",2.0,2.0,0.3,3,E,Flat
+SE8,2350,Long term,Furnished,2.0,2.0,0.6,3,SE,Flat
+Unknown,1200,Long term,Furnished,1.0,1.0,0.8,3,Unknown,Flat
+E14,2995,Long term,Part furnished,2.0,2.0,0.4,3,E,Flat
+Unknown,3500,Long term,Unfurnished,3.0,2.0,0.6,3,Unknown,House
+Unknown,3987,Long term,Furnished,2.0,2.0,0.3,3,Unknown,Flat
+SE13,1500,Long term,Furnished,1.0,1.0,0.2,3,SE,Flat
+E9,2700,Short term,Furnished,1.0,1.0,0.7,3,E,Flat
+SE10,2300,Long term,Unfurnished,3.0,1.0,0.5,3,SE,House
+SE4,1600,Long term,Furnished,1.0,1.0,0.4,3,SE,Flat
+E14,950,Long term,Furnished,1.0,3.0,0.4,3,E,Shared
+E11,1800,Short term,Unfurnished,2.0,1.0,0.5,3,E,Flat
+E6,1750,Long term,Unfurnished,2.0,1.0,0.8,3,E,Flat
+SE8,2050,Long term,Furnished,1.0,1.0,0.8,3,SE,Flat
+EC3N,4333,Long term,"Furnished or unfurnished, landlord is flexible",2.0,2.0,0.2,3,EC,Flat
+SE4,2400,Long term,Furnished,2.0,1.0,0.4,3,SE,Flat
+E14,1798,Long term,Furnished,0.0,1.0,0.3,3,E,Studio
+E1,3000,Long term,Furnished,2.0,2.0,0.3,3,E,Flat
+IG1,1700,Long term,Unknown,2.0,1.0,0.8,3,IG,Flat
+SE14,1350,Long term,Furnished,1.0,1.0,0.5,3,SE,Flat
+SE13,1500,Long term,Furnished,1.0,1.0,0.3,3,SE,Flat
+E1,2817,Long term,Furnished,3.0,1.0,0.4,3,E,Flat
+Unknown,2520,Long term,Furnished,2.0,2.0,0.4,3,Unknown,Flat
+Unknown,2120,Long term,Furnished,1.0,1.0,0.4,3,Unknown,Flat
+E14,2200,Long term,Furnished,1.0,1.0,0.2,3,E,Flat
+E2,1452,Long term,Furnished,0.0,1.0,0.4,3,E,Studio
+Unknown,2820,Long term,Furnished,2.0,2.0,0.4,3,Unknown,Flat
+Unknown,2930,Long term,Furnished,2.0,2.0,0.4,3,Unknown,Flat
+Unknown,2440,Long term,Furnished,1.0,1.0,0.4,3,Unknown,Flat
+E15,2150,Long term,Furnished,1.0,1.0,0.4,3,E,Flat
+Unknown,1450,Long term,"Furnished or unfurnished, landlord is flexible",1.0,1.0,0.3,3,Unknown,Flat
+SE10,795,Long term,Furnished,1.0,1.0,0.6,3,SE,Shared
+E12,1350,Long term,Unfurnished,0.0,1.0,0.5,3,E,Studio
+E14,2450,Long term,Furnished,3.0,2.0,0.3,3,E,House
+SE26,1950,Long term,Unfurnished,2.0,2.0,0.5,3,SE,Flat
+SE6,2250,Long term,Unfurnished,3.0,1.0,0.8,3,SE,House
+E16,1850,Long term,Furnished,1.0,1.0,0.4,3,E,Flat
+Unknown,2750,Long term,Unfurnished,4.0,2.0,0.9,3,Unknown,House
+Unknown,1798,Long term,Part furnished,1.0,1.0,0.8,3,Unknown,Flat
+E16,1875,Long term,Furnished,1.0,1.0,0.4,3,E,Flat
+Unknown,2097,Long term,Furnished,2.0,1.0,0.3,3,Unknown,Flat
+E11,2899,Long term,"Furnished or unfurnished, landlord is flexible",3.0,1.0,0.6,3,E,House
+SE18,2500,Long term,Unfurnished,4.0,2.0,1.2,3,SE,House
+E16,2450,Long term,Furnished,2.0,2.0,0.2,3,E,Flat
+DA1,1400,Long term,Unfurnished,2.0,1.0,0.9,3,DA,Flat
+DA15,2200,Long term,Unknown,3.0,1.0,1.0,3,DA,House
+BR2,2200,Long term,Unfurnished,2.0,2.0,0.6,3,BR,Flat
+SE10,4250,Long term,Unfurnished,4.0,2.0,0.5,3,SE,House
+E14,2000,Long term,Furnished,1.0,1.0,0.3,3,E,Flat
+Unknown,3390,Long term,Furnished,1.0,1.0,0.2,3,Unknown,Flat
+E1W,1993,Long term,Furnished,1.0,1.0,0.4,3,E,Flat
+E14,1800,Long term,Furnished,1.0,1.0,0.3,3,E,Flat
+E1,2600,Long term,Furnished,2.0,1.0,0.3,3,E,Flat
+E14,2500,Long term,Furnished,3.0,2.0,0.5,3,E,Flat
+E3,1850,Long term,Unfurnished,1.0,1.0,0.4,3,E,Flat
+SE12,1300,Long term,Unfurnished,1.0,1.0,0.8,3,SE,Flat
+Unknown,2370,Long term,Furnished,1.0,1.0,0.4,3,Unknown,Flat
+Unknown,1650,Long term,Unfurnished,3.0,1.0,1.1,3,Unknown,House
+E16,2450,Long term,Furnished,2.0,2.0,0.2,3,E,Flat
+E15,2100,Long term,Unfurnished,3.0,1.0,0.3,3,E,Flat
+SE13,1250,Long term,Unfurnished,0.0,1.0,0.6,3,SE,Studio
+E14,1599,Long term,Furnished,1.0,1.0,0.4,3,E,Flat
+E14,3850,Long term,Furnished,2.0,2.0,0.2,3,E,Flat
+Unknown,2050,Long term,Furnished,1.0,1.0,0.4,3,Unknown,Flat
+SE18,1700,Long term,Furnished,2.0,2.0,0.3,3,SE,Flat
+Unknown,2475,Long term,Furnished,2.0,2.0,0.3,3,Unknown,Flat
+E3,1800,Long term,Furnished,1.0,1.0,0.4,3,E,Flat
+SE18,1500,Long term,Furnished,1.0,1.0,0.7,3,SE,Flat
+SE12,2400,Long term,Unfurnished,3.0,2.0,0.6,3,SE,Flat
+E16,2195,Long term,Furnished,1.0,1.0,0.5,3,E,Flat
+E1,2920,Long term,Furnished,2.0,1.0,0.3,3,E,Flat
+E16,2050,Long term,Unknown,2.0,2.0,0.4,3,E,Flat
+E13,1750,Long term,Furnished,2.0,1.0,0.6,3,E,Flat
+E16,1825,Long term,Furnished,1.0,1.0,0.4,3,E,Flat
+E14,2899,Long term,Furnished,1.0,1.0,0.2,3,E,Flat
+IG11,1535,Long term,Furnished,1.0,1.0,1.0,3,IG,Flat
+E16,1950,Long term,Furnished,1.0,1.0,0.4,3,E,Flat
+E15,2100,Long term,Furnished,2.0,1.0,0.4,3,E,Flat
+SE10,1750,Long term,Unfurnished,2.0,1.0,0.5,3,SE,Flat
+SE18,2375,Long term,Part furnished,3.0,3.0,0.3,3,SE,Flat
+E1W,2817,Long term,Furnished,1.0,1.0,0.4,3,E,Flat
+SE10,2050,Long term,Furnished,1.0,1.0,0.3,3,SE,Flat
+E14,2730,Long term,Furnished,1.0,1.0,0.3,3,E,Flat
+E16,2800,Long term,Furnished,3.0,2.0,0.4,3,E,Flat
+E7,1750,Long term,Unknown,2.0,1.0,0.4,3,E,House
+E3,2300,Long term,Furnished,2.0,2.0,0.5,3,E,Flat
+E7,2495,Long term,"Furnished or unfurnished, landlord is flexible",3.0,1.0,0.5,3,E,Flat
+E1W.,4498,Long term,Unfurnished,3.0,3.0,0.4,3,E,Flat
+SE10,2350,Long term,Furnished,2.0,2.0,0.4,3,SE,Flat
+Unknown,3900,Long term,Furnished,2.0,2.0,0.5,3,Unknown,Flat
+E2,1750,Long term,"Furnished or unfurnished, landlord is flexible",1.0,1.0,0.4,3,E,Flat
+E1,2600,Long term,Unknown,1.0,1.0,0.3,3,E,Flat
+DA7,3350,Long term,Unfurnished,4.0,2.0,1.1,3,DA,House
+E16,2999,Long term,"Furnished or unfurnished, landlord is flexible",2.0,2.0,0.4,3,E,Flat
+Unknown,1898,Long term,Furnished,1.0,1.0,0.3,3,Unknown,Flat
+E1W.,3900,Long term,Furnished,2.0,2.0,0.3,3,E,Flat
+E14,4000,Long term,Furnished,2.0,1.0,0.3,3,E,Flat
+E11,1400,Long term,Unfurnished,1.0,1.0,0.3,3,E,Flat
+RM8,1950,Long term,Unfurnished,3.0,1.0,1.0,3,Other,House
+E14,1885,Long term,Furnished,0.0,1.0,0.2,3,E,Studio
+SE18,1850,Long term,Furnished,1.0,1.0,0.3,3,SE,Flat
+E14,2500,Long term,Furnished,1.0,1.0,0.2,3,E,Flat
+EC3N,3200,Long term,Furnished,1.0,1.0,0.2,3,EC,Flat
+SE18,2250,Long term,Part furnished,2.0,2.0,0.3,3,SE,Flat
+E14,1500,Long term,Furnished,1.0,1.0,0.4,3,E,Flat
+E15,1500,Long term,Unknown,1.0,1.0,0.4,3,E,Flat
+Unknown,2700,Long term,Unknown,3.0,1.0,0.4,3,Unknown,House
+Unknown,2249,Long term,Unfurnished,2.0,2.0,0.3,3,Unknown,Flat
+SE10,800,Long term,Unknown,1.0,1.0,0.3,3,SE,Shared
+E3,1900,Long term,Unfurnished,1.0,1.0,0.3,3,E,Flat
+E2,1950,Long term,Part furnished,1.0,1.0,0.2,3,E,Flat
+E3,3500,Short term,Unknown,1.0,1.0,0.3,3,E,Flat
+E2,3800,Long term,Furnished,3.0,2.0,0.2,3,E,Flat
+E2,5000,Short term,Unknown,3.0,2.0,0.2,3,E,Flat
+SE9,1500,Long term,Unfurnished,2.0,2.0,0.9,3,SE,Flat
+E15,1875,Long term,"Furnished or unfurnished, landlord is flexible",1.0,1.0,0.4,3,E,Flat
+E14,2400,Long term,Furnished,1.0,1.0,0.3,3,E,Flat
+E1,4950,Short term,Unknown,2.0,2.0,0.3,3,E,Flat
+E1,3500,Long term,Part furnished,2.0,2.0,0.3,3,E,Flat
+E1,2400,Long term,Part furnished,1.0,1.0,0.3,3,E,Flat
+SE3,2700,Long term,Furnished,3.0,3.0,0.7,3,SE,House
+SE3,1750,Long term,Furnished,1.0,1.0,0.6,3,SE,Flat
+E14,1700,Long term,Furnished,0.0,1.0,0.3,3,E,Studio
+E16,2650,Long term,Furnished,2.0,2.0,0.4,3,E,Flat
+SE8,1900,Long term,Furnished,1.0,1.0,0.5,3,SE,Flat
+E14,2500,Long term,Furnished,2.0,2.0,0.2,3,E,Flat
+E14,2500,Long term,Furnished,2.0,2.0,0.2,3,E,Flat
+SE13,950,Long term,Unfurnished,0.0,1.0,0.6,3,SE,Studio
+IG2,1950,Long term,Unfurnished,2.0,1.0,0.7,3,IG,Flat
+BR5,950,Long term,Unfurnished,0.0,1.0,1.4,3,BR,Studio
+E16,1650,Long term,Furnished,1.0,1.0,0.1,3,E,Flat
+E14,2200,Long term,Unfurnished,1.0,1.0,0.4,3,E,Flat
+E14,3750,Long term,Furnished,2.0,2.0,0.2,3,E,Flat
+Unknown,1250,Long term,Unfurnished,1.0,1.0,0.9,3,Unknown,Flat
+E3,1650,Long term,Furnished,1.0,1.0,0.4,3,E,Flat
+E3,1550,Long term,Furnished,1.0,1.0,0.4,3,E,Flat
+E14,2500,Long term,Part furnished,0.0,1.0,0.2,3,E,Studio
+SE18,2097,Long term,"Furnished or unfurnished, landlord is flexible",1.0,1.0,0.4,3,SE,Flat
+E14,1972,Long term,Furnished,1.0,1.0,0.3,3,E,Flat
+Unknown,1835,Long term,Unknown,1.0,1.0,0.4,3,Unknown,Flat
+SE3,1950,Long term,Unfurnished,2.0,2.0,0.6,3,SE,Flat
+DA6,1750,Long term,Unfurnished,2.0,1.0,0.9,3,DA,Flat
+E3,2445,Long term,Unfurnished,1.0,1.0,0.3,3,E,Flat
+E14,2652,Long term,Furnished,1.0,1.0,0.2,3,E,Flat
+E14,3200,Long term,"Furnished or unfurnished, landlord is flexible",2.0,1.0,0.2,3,E,Flat
+Unknown,2300,Long term,Furnished,0.0,1.0,0.3,3,Unknown,Studio
+E16,3285,Long term,Furnished,3.0,2.0,0.3,3,E,Flat
+DA15,1200,Long term,Unfurnished,1.0,1.0,1.0,3,DA,Flat
+Unknown,2550,Long term,Unknown,2.0,1.0,0.4,3,Unknown,Flat
+Unknown,2865,Long term,Unknown,3.0,1.0,0.4,3,Unknown,Flat
+E1,900,Long term,Furnished,1.0,1.0,0.4,3,E,Shared
+E14,3600,Long term,Furnished,2.0,2.0,0.3,3,E,Flat
+E14,1846,Long term,Furnished,1.0,1.0,0.3,3,E,Flat
+E1,2773,Long term,Furnished,1.0,1.0,0.3,3,E,Flat
+Unknown,880,Long term,Unknown,1.0,1.0,0.4,3,Unknown,House
+E16,1950,Long term,Furnished,1.0,1.0,0.3,3,E,Flat
+E14,2750,Long term,Furnished,1.0,1.0,0.3,3,E,Flat
+SE22,1800,Long term,Unfurnished,1.0,1.0,0.7,3,SE,Flat
+Unknown,2250,Long term,Part furnished,3.0,2.0,0.9,3,Unknown,House
+Unknown,2100,Long term,Furnished,2.0,2.0,0.2,3,Unknown,Flat
+E14,2650,Long term,Furnished,1.0,1.0,0.2,3,E,Flat
+BR1,1750,Long term,Unfurnished,2.0,2.0,0.5,3,BR,Flat
+E1,3000,Long term,Furnished,2.0,2.0,0.4,3,E,Flat
+E3,2815,Long term,Furnished,2.0,2.0,0.3,3,E,Flat
+E14,2250,Long term,Furnished,2.0,1.0,1.8,3,E,Flat
+E1,2750,Long term,Furnished,1.0,1.0,0.3,3,E,Flat
+SE22,2250,Long term,Furnished,2.0,2.0,0.5,3,SE,Flat
+SE10,2200,Long term,Unfurnished,2.0,2.0,0.2,3,SE,Flat
+E3,1599,Long term,Furnished,1.0,1.0,0.2,3,E,Flat
+SE13,2000,Long term,Furnished,1.0,1.0,0.2,3,SE,Flat
+SE9,1450,Long term,Furnished,1.0,1.0,0.9,3,SE,Flat
+E14,2500,Long term,Furnished,2.0,2.0,0.4,3,E,Flat
+E1,2000,Long term,"Furnished or unfurnished, landlord is flexible",1.0,1.0,0.4,3,E,Flat
+E16,1740,Long term,Furnished,0.0,1.0,0.3,3,E,Studio
+SE14,1400,Long term,"Furnished or unfurnished, landlord is flexible",1.0,1.0,0.4,3,SE,Flat
+E14,3650,Long term,Unknown,2.0,2.0,0.3,3,E,Flat
+E14,1842,Long term,Furnished,0.0,1.0,0.2,3,E,Studio
+E14,2149,Long term,Part furnished,2.0,1.0,0.4,3,E,Flat
+SE13,1700,Long term,"Furnished or unfurnished, landlord is flexible",1.0,1.0,0.3,3,SE,Flat
+E1,3100,Long term,Furnished,2.0,2.0,0.3,3,E,Flat
+E1,4983,Long term,Furnished,2.0,2.0,0.3,3,E,Flat
+SE28,2400,Long term,Unknown,4.0,3.0,1.2,3,SE,House
+E3,2830,Long term,Furnished,2.0,2.0,0.3,3,E,Flat
+E3,2270,Long term,Furnished,1.0,1.0,0.3,3,E,Flat
+E9,2900,Long term,Unfurnished,2.0,2.0,0.6,3,E,Flat
+E1,4500,Long term,Furnished,2.0,2.0,0.3,3,E,Flat
+Unknown,2000,Long term,Furnished,1.0,1.0,0.6,3,Unknown,Flat
+SE15,2350,Long term,Unfurnished,3.0,1.0,0.6,3,SE,House
+E14,1600,Long term,"Furnished or unfurnished, landlord is flexible",0.0,1.0,0.2,3,E,Studio
+Unknown,2200,Long term,Furnished,2.0,1.0,0.3,3,Unknown,Flat
+EC1V,3950,Long term,Furnished,2.0,3.0,3.7,3,EC,Flat
+SE15,1700,Long term,Unfurnished,2.0,1.0,0.6,3,SE,Flat
+E14,7000,Short term,Unknown,2.0,1.0,0.2,3,E,Flat
+SE14,2000,Long term,Furnished,2.0,1.0,0.3,3,SE,Flat
+SE10,3120,Long term,Furnished,2.0,1.0,0.3,3,SE,Flat
+SE18,2500,Long term,Furnished,2.0,2.0,0.4,3,SE,Flat
+E14,2383,Long term,Furnished,1.0,1.0,0.2,3,E,Flat
+E14,2300,Long term,Unknown,1.0,1.0,0.3,3,E,Flat
+EC3N,4333,Long term,"Furnished or unfurnished, landlord is flexible",2.0,2.0,0.2,3,EC,Flat
+Unknown,1700,Long term,Unfurnished,1.0,1.0,0.4,3,Unknown,Flat
+E7,3350,Long term,Unfurnished,5.0,2.0,0.4,3,E,House
+SE5,1075,Long term,Furnished,1.0,4.0,0.6,3,SE,Shared
+E16,1695,Long term,Furnished,1.0,1.0,0.1,3,E,Flat
+E16,2496,Long term,Furnished,2.0,2.0,0.5,3,E,Flat
+SE13,1500,Long term,"Furnished or unfurnished, landlord is flexible",1.0,1.0,0.3,3,SE,Flat
+SE16,3500,Long term,Furnished,3.0,2.0,0.4,3,SE,Flat
+E14,1750,Long term,Furnished,1.0,1.0,0.3,3,E,Flat
+E16,3300,Long term,"Furnished or unfurnished, landlord is flexible",3.0,2.0,0.5,3,E,Flat
+E16,3500,Long term,Furnished,3.0,2.0,0.5,3,E,Flat
+SE1,2297,Long term,Furnished,2.0,1.0,0.6,3,SE,Flat
+E16,3500,Long term,Furnished,3.0,2.0,0.5,3,E,Flat
+E14,2100,Long term,Furnished,2.0,1.0,0.4,3,E,Flat
+SE18,1350,Long term,"Furnished or unfurnished, landlord is flexible",1.0,1.0,0.5,3,SE,Flat
+Unknown,1898,Long term,Furnished,1.0,1.0,0.5,3,Unknown,Flat
+SE18,2450,Long term,Furnished,2.0,2.0,0.3,3,SE,Flat
+Unknown,1650,Long term,Unfurnished,2.0,2.0,0.5,3,Unknown,Flat
+Unknown,2500,Long term,Unfurnished,3.0,2.0,0.6,3,Unknown,House
+E16,1725,Long term,Furnished,1.0,1.0,0.3,3,E,Flat
+DA8,1650,Long term,Unfurnished,2.0,1.0,1.2,3,DA,House
+E14,2600,Long term,Unknown,1.0,1.0,0.3,3,E,Flat
+E15,2200,Long term,Furnished,1.0,1.0,0.3,3,E,Flat
+E7,2500,Long term,Unknown,3.0,1.0,0.5,3,E,Flat
+E14,2650,Long term,Unknown,1.0,1.0,0.2,3,E,Flat
+E1,2665,Long term,Furnished,1.0,1.0,0.4,3,E,Flat
+SE16,1950,Long term,Furnished,1.0,1.0,0.7,3,SE,Flat
+SE1,1703,Long term,"Furnished or unfurnished, landlord is flexible",2.0,1.0,0.9,3,SE,Flat
+E16,2200,Long term,Furnished,2.0,1.0,0.5,3,E,Flat
+E15,1850,Long term,Furnished,2.0,1.0,0.5,3,E,Flat
+SE1,7200,Long term,Furnished,3.0,3.0,0.4,3,SE,Flat
+E6,1350,Long term,Furnished,1.0,1.0,0.5,3,E,Flat
+E20,2925,Long term,Furnished,2.0,2.0,0.3,3,E,Flat
+SE15,1100,Long term,Furnished,1.0,1.0,0.4,3,SE,Shared
+E1,3100,Long term,"Furnished or unfurnished, landlord is flexible",3.0,2.0,0.4,3,E,Flat
+Unknown,2600,Long term,Furnished,1.0,1.0,0.3,3,Unknown,Flat
+E1,1950,Long term,Furnished,1.0,1.0,0.5,3,E,Flat
+E1,2950,Long term,"Furnished or unfurnished, landlord is flexible",3.0,2.0,0.4,3,E,Flat
+E1,2400,Long term,Furnished,2.0,2.0,0.4,3,E,Flat
+Unknown,2400,Long term,Unknown,2.0,1.0,0.5,3,Unknown,Flat
+E15,2050,Long term,"Furnished or unfurnished, landlord is flexible",1.0,1.0,0.4,3,E,Flat
+SE16,2167,Long term,Unknown,1.0,1.0,0.5,3,SE,Flat
+E1,2708,Long term,Furnished,3.0,1.0,0.4,3,E,Flat
+SE10,2350,Long term,Furnished,1.0,1.0,0.5,3,SE,Flat
+E15,1950,Long term,Furnished,2.0,1.0,0.4,3,E,Flat
+E1,4400,Long term,"Furnished or unfurnished, landlord is flexible",4.0,3.0,0.3,3,E,Flat
+E14,2700,Long term,Unknown,1.0,1.0,0.2,3,E,Flat
+SE10,2700,Long term,Unfurnished,2.0,2.0,0.5,3,SE,Flat
+SE16,2100,Long term,Furnished,1.0,1.0,0.6,3,SE,Flat
+BR7,5950,Long term,Unfurnished,4.0,3.0,0.5,3,BR,House
+SE3,1800,Long term,Furnished,2.0,1.0,0.5,3,SE,Flat
+DA16,1700,Long term,Unknown,2.0,1.0,1.0,3,DA,Flat
+E7,2500,Long term,Part furnished,3.0,1.0,0.5,3,E,Flat
+E3,1750,Long term,Furnished,2.0,1.0,0.5,3,E,Flat
+E14,2687,Long term,"Furnished or unfurnished, landlord is flexible",1.0,1.0,0.3,3,E,Flat
+E1,3141,Long term,Furnished,1.0,1.0,0.2,3,E,Flat
+BR1,1400,Long term,Unfurnished,1.0,1.0,0.6,3,BR,Flat
+E14,3200,Long term,Furnished,3.0,2.0,0.4,3,E,Flat
+E15,1550,Long term,Furnished,1.0,1.0,0.5,3,E,Flat
+E16,2600,Long term,Furnished,2.0,2.0,0.4,3,E,Flat
+SE13,1560,Long term,Furnished,1.0,1.0,0.3,3,SE,Flat
+SE14,2740,Long term,Furnished,3.0,2.0,0.3,3,SE,Flat
+SE14,2197,Long term,Unfurnished,2.0,2.0,0.3,3,SE,Flat
+E1,910,Long term,Part furnished,1.0,2.0,0.4,3,E,Shared
+SE14,2170,Long term,Unfurnished,2.0,2.0,0.5,3,SE,Flat
+E14,4008,Long term,"Furnished or unfurnished, landlord is flexible",2.0,1.0,0.3,3,E,Flat
+E14,1950,Long term,Furnished,0.0,1.0,0.4,3,E,Studio
+SE14,1998,Long term,Unfurnished,1.0,1.0,0.3,3,SE,Flat
+SE14,1865,Long term,Unfurnished,1.0,1.0,0.5,3,SE,Flat
+E2,2150,Long term,Unfurnished,1.0,1.0,0.4,3,E,Flat
+E1,2800,Long term,Furnished,1.0,1.0,0.3,3,E,Flat
+SE10,2496,Short term,"Furnished or unfurnished, landlord is flexible",1.0,1.0,0.4,3,SE,Flat
+E14,3003,Long term,Furnished,4.0,1.0,0.4,3,E,Flat
+E1,6000,Long term,Furnished,3.0,3.0,0.3,3,E,Flat
+E3,2100,Long term,Unknown,2.0,1.0,0.4,3,E,Flat
+E14,4680,Long term,"Furnished or unfurnished, landlord is flexible",2.0,2.0,0.2,3,E,Flat
+E14,3016,Long term,"Furnished or unfurnished, landlord is flexible",1.0,1.0,0.2,3,E,Flat
+E13,2275,Long term,Part furnished,3.0,2.0,0.8,3,E,House
+E14,4000,Long term,"Furnished or unfurnished, landlord is flexible",2.0,2.0,0.2,3,E,Flat
+SE13,2300,Long term,Unfurnished,2.0,2.0,0.4,3,SE,Flat
+E14,3792,Long term,"Furnished or unfurnished, landlord is flexible",2.0,1.0,0.3,3,E,Flat
+E14,3618,Long term,"Furnished or unfurnished, landlord is flexible",2.0,2.0,0.2,3,E,Flat
+Unknown,2097,Long term,Part furnished,1.0,1.0,0.5,3,Unknown,Flat
+E6,1850,Long term,Unfurnished,2.0,1.0,0.9,3,E,House
+E14,2350,Long term,Part furnished,2.0,1.0,0.4,3,E,Flat
+E14,2817,Long term,"Furnished or unfurnished, landlord is flexible",1.0,1.0,0.2,3,E,Flat
+Unknown,3250,Long term,Unknown,3.0,1.0,0.6,3,Unknown,House
+Unknown,730,Long term,Unknown,1.0,1.0,0.5,3,Unknown,House
+E1,1750,Long term,Furnished,1.0,1.0,0.4,3,E,Flat
+E14,2600,Long term,Furnished,1.0,1.0,0.2,3,E,Flat
+SE18,2492,Long term,Unfurnished,2.0,2.0,0.4,3,SE,Flat
+Unknown,4442,Long term,Unfurnished,2.0,2.0,0.5,3,Unknown,Flat
+Unknown,4030,Long term,Unknown,2.0,1.0,0.3,3,Unknown,House
+E16,1950,Long term,Furnished,1.0,1.0,0.5,3,E,Flat
+E14,4312,Long term,"Furnished or unfurnished, landlord is flexible",2.0,1.0,0.3,3,E,Flat
+E14,3792,Long term,"Furnished or unfurnished, landlord is flexible",2.0,1.0,0.2,3,E,Flat
+E3,3495,Long term,Furnished,4.0,1.0,0.4,3,E,Flat
+Unknown,1798,Long term,Unknown,1.0,1.0,0.4,3,Unknown,House
+Unknown,1798,Long term,Unknown,1.0,1.0,0.5,3,Unknown,House
+Unknown,2500,Long term,Unknown,2.0,1.0,1.0,3,Unknown,House
+E14,6906,Long term,"Furnished or unfurnished, landlord is flexible",3.0,1.0,0.2,3,E,Flat
+E20,2550,Long term,"Furnished or unfurnished, landlord is flexible",2.0,1.0,0.5,3,E,Flat
+E16,2400,Long term,Furnished,2.0,2.0,0.5,3,E,Flat
+Unknown,4117,Long term,Unknown,2.0,1.0,0.3,3,Unknown,House
+Unknown,4073,Long term,Unknown,2.0,1.0,0.3,3,Unknown,House
+Unknown,1800,Long term,Furnished,2.0,1.0,0.9,3,Unknown,Flat
+E14,1907,Long term,Furnished,1.0,1.0,0.5,3,E,Flat
+E14,4312,Long term,"Furnished or unfurnished, landlord is flexible",2.0,2.0,0.2,3,E,Flat
+E20,3400,Long term,"Furnished or unfurnished, landlord is flexible",3.0,2.0,0.5,3,E,Flat
+Unknown,850,Long term,Furnished,3.0,1.0,0.4,3,Unknown,Shared
+E14,4450,Long term,"Furnished or unfurnished, landlord is flexible",2.0,2.0,0.2,3,E,Flat
+Unknown,800,Long term,Furnished,3.0,1.0,0.4,3,Unknown,Shared
+SE15,1400,Long term,Unfurnished,1.0,1.0,0.4,3,SE,Flat
+E14,2800,Long term,Furnished,2.0,2.0,0.3,3,E,Flat
+E14,1695,Long term,Furnished,0.0,1.0,0.2,3,E,Studio
+Unknown,750,Long term,Furnished,3.0,1.0,0.4,3,Unknown,Shared
+Unknown,2100,Long term,Furnished,2.0,2.0,0.4,3,Unknown,Flat
+E16,2500,Long term,Furnished,2.0,2.0,0.5,3,E,Flat
+SE16,2450,Long term,Furnished,2.0,2.0,0.3,3,SE,Flat
+Unknown,2500,Long term,Furnished,3.0,1.0,0.6,3,Unknown,House
+SE18,2000,Long term,Unfurnished,3.0,1.0,1.0,3,SE,House
+E16,2575,Long term,Furnished,2.0,2.0,0.5,3,E,Flat
+SE23,1400,Long term,Unfurnished,1.0,1.0,0.6,3,SE,Flat
+E6,4300,Long term,Furnished,6.0,4.0,0.6,3,E,House
+Unknown,2100,Long term,Unknown,2.0,1.0,0.3,3,Unknown,Flat
+E14,3600,Long term,Furnished,1.0,2.0,0.2,3,E,Flat
+E14,2752,Long term,Furnished,2.0,2.0,0.4,3,E,Flat
+SE8,4475,Long term,Furnished,4.0,2.0,0.7,3,SE,Flat
+SE8,3325,Long term,Furnished,3.0,2.0,0.7,3,SE,Flat
+E14,2990,Long term,Furnished,1.0,1.0,0.2,3,E,Flat
+E16,2000,Long term,Furnished,2.0,2.0,0.3,3,E,Flat
+E14,2383,Long term,Furnished,1.0,1.0,0.3,3,E,Flat
+SE1,3683,Long term,Part furnished,1.0,1.0,0.4,3,SE,Flat
+E1,2210,Long term,Furnished,1.0,1.0,0.4,3,E,Flat
+E14,4290,Long term,Furnished,2.0,2.0,0.2,3,E,Flat
+E14,3500,Long term,Furnished,2.0,2.0,0.3,3,E,Flat
+SE16,2250,Long term,Unfurnished,2.0,2.0,0.6,3,SE,Flat
+E11,1600,Long term,Unfurnished,1.0,1.0,0.5,3,E,Flat
+Unknown,1550,Long term,Unfurnished,1.0,1.0,0.4,3,Unknown,Flat
+E14,1575,Long term,Unfurnished,1.0,1.0,0.3,3,E,Flat
+E16,2350,Long term,Part furnished,2.0,2.0,0.4,3,E,Flat
+E3,1749,Long term,"Furnished or unfurnished, landlord is flexible",1.0,1.0,0.5,3,E,Flat
+E16,2099,Long term,Furnished,2.0,1.0,0.4,3,E,Flat
+SE23,1300,Long term,Unfurnished,1.0,1.0,0.5,3,SE,Flat
+E20,3595,Long term,Furnished,2.0,1.0,0.2,3,E,Flat
+E3,1650,Long term,Furnished,1.0,1.0,0.4,3,E,Flat
+E20,3645,Long term,Unfurnished,3.0,2.0,0.2,3,E,Flat
+E16,2560,Long term,Furnished,2.0,2.0,0.4,3,E,Flat
+E6,1500,Long term,Unfurnished,2.0,1.0,0.8,3,E,Flat
+E14,1900,Long term,Furnished,1.0,1.0,0.4,3,E,Flat
+E20,2785,Long term,Furnished,1.0,1.0,0.2,3,E,Flat
+E20,2688,Long term,Unfurnished,1.0,1.0,0.4,3,E,Flat
+SE10,2100,Long term,Unfurnished,2.0,1.0,0.4,3,SE,House
+E20,2495,Long term,Furnished,1.0,1.0,0.2,3,E,Flat
+Unknown,1500,Long term,Unfurnished,2.0,1.0,0.8,3,Unknown,Flat
+SE14,1375,Long term,Furnished,1.0,1.0,0.6,3,SE,Flat
+SE18,1550,Long term,Unfurnished,2.0,1.0,0.8,3,SE,Flat
+BR2,1850,Long term,Unfurnished,3.0,1.0,0.5,3,BR,House
+E3,1899,Long term,Furnished,1.0,1.0,0.3,3,E,Flat
+Unknown,1998,Long term,Furnished,1.0,1.0,0.4,3,Unknown,Flat
+SE15,2500,Long term,Unfurnished,3.0,2.0,0.4,3,SE,Flat
+Unknown,3000,Long term,Furnished,1.0,1.0,0.3,3,Unknown,Flat
+E14,1650,Long term,Furnished,1.0,1.0,0.3,3,E,Flat
+E14,1798,Long term,Furnished,1.0,1.0,0.4,3,E,Flat
+EC3N,2800,Long term,Furnished,0.0,1.0,0.2,3,EC,Studio
+SE1,2250,Long term,Furnished,2.0,2.0,0.5,3,SE,Flat
+SE1,8697,Long term,"Furnished or unfurnished, landlord is flexible",3.0,3.0,0.4,3,SE,Flat
+Unknown,2648,Long term,Unfurnished,2.0,2.0,0.3,3,Unknown,Flat
+E14,2050,Long term,Furnished,2.0,1.0,0.5,3,E,House
+E16,1800,Long term,"Furnished or unfurnished, landlord is flexible",1.0,1.0,0.3,3,E,Flat
+Unknown,1833,Long term,Unfurnished,1.0,1.0,0.7,3,Unknown,Flat
+E14,1800,Long term,Furnished,1.0,1.0,0.3,3,E,Flat
+SE18,1550,Long term,Furnished,1.0,1.0,0.3,3,SE,Flat
+SE12,2000,Long term,Furnished,2.0,1.0,0.8,3,SE,Flat
+Unknown,2097,Long term,Furnished,1.0,1.0,0.8,3,Unknown,Flat
+BR1,1450,Long term,Unfurnished,1.0,1.0,1.0,3,BR,Flat
+Unknown,3597,Long term,Furnished,2.0,2.0,0.4,3,Unknown,Flat
+E16,2500,Long term,Unknown,3.0,1.0,0.4,3,E,House
+E14,2200,Long term,Furnished,1.0,1.0,0.3,3,E,Flat
+E14,2500,Long term,Furnished,2.0,2.0,0.2,3,E,House
+E14,4030,Long term,Furnished,2.0,2.0,0.3,3,E,Flat
+E14,3400,Long term,Furnished,1.0,1.0,0.2,3,E,Flat
+SE18,1750,Long term,Furnished,1.0,1.0,0.3,3,SE,Flat
+E1,1550,Long term,"Furnished or unfurnished, landlord is flexible",1.0,1.0,0.3,3,E,Flat
+SE13,1700,Long term,Unfurnished,1.0,1.0,0.3,3,SE,Flat
+E14,2600,Long term,Furnished,2.0,3.0,0.3,3,E,Flat
+E15,2200,Long term,Unfurnished,2.0,1.0,0.3,3,E,Flat
+E16,2350,Long term,"Furnished or unfurnished, landlord is flexible",2.0,2.0,0.4,3,E,Flat
+E1,2600,Long term,Part furnished,2.0,1.0,0.4,3,E,Flat
+SE5,1700,Long term,Unfurnished,1.0,1.0,0.6,3,SE,Flat
+E16,1998,Long term,Furnished,2.0,1.0,0.3,3,E,Flat
+E15,1600,Long term,Unfurnished,1.0,1.0,0.5,3,E,Flat
+IG11,1450,Long term,Unknown,0.0,1.0,0.8,3,IG,Studio
+SE5,1700,Long term,Unfurnished,1.0,1.0,0.6,3,SE,Flat
+IG11,1300,Long term,Unfurnished,1.0,1.0,0.8,3,IG,Flat
+E1,2384,Long term,Part furnished,0.0,1.0,0.3,3,E,Studio
+E1,3250,Short term,Unknown,0.0,1.0,0.3,3,E,Studio
+SE2,1399,Long term,Furnished,1.0,1.0,1.0,3,SE,Flat
+Unknown,2496,Long term,Furnished,2.0,1.0,0.4,3,Unknown,Flat
+SE15,1900,Long term,Unfurnished,2.0,2.0,0.5,3,SE,Flat
+Unknown,1950,Long term,Unfurnished,2.0,1.0,0.5,3,Unknown,Flat
+Unknown,2903,Long term,Unknown,1.0,1.0,0.3,3,Unknown,Flat
+Unknown,2100,Long term,Furnished,2.0,2.0,0.4,3,Unknown,Flat
+E14,2903,Long term,Furnished,1.0,1.0,0.3,3,E,Flat
+SE8,2450,Long term,Furnished,2.0,2.0,0.3,3,SE,Flat
+E1W,2600,Long term,Furnished,3.0,1.0,0.4,3,E,Flat
+SE26,2000,Long term,Furnished,2.0,1.0,0.6,3,SE,Flat
+E14,2401,Long term,Furnished,1.0,1.0,0.2,3,E,Flat
+E14,4500,Long term,Furnished,6.0,5.0,0.4,3,E,House
+SE12,2500,Long term,Furnished,3.0,1.0,0.8,3,SE,House
+Unknown,2700,Long term,Furnished,3.0,1.0,0.4,3,Unknown,Flat
+E1,2600,Long term,Furnished,1.0,1.0,0.5,3,E,Flat
+E14,4117,Long term,Furnished,2.0,2.0,0.2,3,E,Flat
+E14,6933,Long term,Furnished,3.0,3.0,0.2,3,E,Flat
+E14,3467,Long term,Furnished,2.0,2.0,0.3,3,E,Flat
+SE28,1495,Long term,Unfurnished,1.0,1.0,0.5,3,SE,Flat
+E16,3397,Long term,Unfurnished,3.0,2.0,0.5,3,E,Flat
+Unknown,2500,Long term,Furnished,2.0,1.0,0.5,3,Unknown,Flat
+Unknown,3500,Long term,Unknown,5.0,4.0,0.6,3,Unknown,House
+E14,3000,Long term,Furnished,2.0,2.0,0.4,3,E,Flat
+E14,2700,Short term,Furnished,1.0,1.0,0.2,3,E,Flat
+SE1,3467,Long term,Furnished,4.0,2.0,0.9,3,SE,House
+Unknown,2197,Long term,Part furnished,2.0,1.0,0.4,3,Unknown,House
+SE13,2400,Short term,Furnished,2.0,2.0,2.1,3,SE,House
+SE1,2350,Long term,Furnished,2.0,1.0,0.8,3,SE,Flat
+E16,1825,Long term,Furnished,1.0,1.0,0.4,3,E,Flat
+SE3,3600,Long term,"Furnished or unfurnished, landlord is flexible",3.0,2.0,1.1,3,SE,Flat
+SE3,2800,Long term,"Furnished or unfurnished, landlord is flexible",2.0,1.0,1.1,3,SE,Flat
+SE3,3000,Long term,"Furnished or unfurnished, landlord is flexible",2.0,1.0,1.1,3,SE,Flat
+E14,3990,Long term,Furnished,2.0,2.0,0.2,3,E,Flat
+SE9,2350,Long term,Unfurnished,3.0,2.0,0.7,3,SE,Flat
+Unknown,3250,Long term,Furnished,3.0,2.0,0.4,3,Unknown,Flat
+E14,2492,Long term,Furnished,2.0,2.0,0.2,3,E,Flat
+E15,2000,Long term,Furnished,2.0,2.0,0.4,3,E,Flat
+E14,1950,Long term,Furnished,1.0,1.0,0.4,3,E,Flat
+SE23,1800,Long term,Unfurnished,2.0,1.0,0.7,3,SE,Flat
+DA18,1300,Long term,Unfurnished,1.0,1.0,1.1,3,DA,Flat
+IG11,1750,Long term,Unfurnished,2.0,1.0,1.1,3,IG,Flat
+E14,3000,Long term,"Furnished or unfurnished, landlord is flexible",3.0,2.0,0.3,3,E,Flat
+SE1,3250,Long term,Unknown,3.0,2.0,1.0,3,SE,Flat
+E14,2323,Long term,Furnished,0.0,1.0,0.3,3,E,Studio
+E1W.,3250,Long term,Furnished,3.0,2.0,0.4,3,E,Flat
+Unknown,4299,Long term,Unknown,3.0,2.0,0.8,3,Unknown,Flat
+SE18,1100,Long term,Unfurnished,0.0,1.0,0.6,3,SE,Studio
+Unknown,2847,Long term,Furnished,3.0,1.0,0.9,3,Unknown,Flat
+Unknown,3900,Long term,Furnished,2.0,2.0,0.2,3,Unknown,Flat
+E1,2400,Long term,Furnished,2.0,1.0,0.2,3,E,Flat
+E1W,3250,Long term,Furnished,3.0,2.0,0.4,3,E,Flat
+E2,1800,Long term,Furnished,2.0,1.0,0.4,3,E,Flat
+SE10,2000,Long term,Unfurnished,2.0,1.0,0.4,3,SE,House
+Unknown,2995,Long term,Furnished,3.0,1.0,0.6,3,Unknown,Flat
+Unknown,2999,Long term,Furnished,3.0,1.0,0.5,3,Unknown,Flat
+E1W,4700,Long term,Furnished,2.0,2.0,0.4,3,E,Flat
+SE3,2100,Long term,Unfurnished,2.0,1.0,0.6,3,SE,Flat
+E14,2100,Long term,Unknown,2.0,2.0,0.3,3,E,Flat
+Unknown,1895,Long term,Furnished,2.0,1.0,0.3,3,Unknown,Flat
+SE16,1798,Long term,Furnished,2.0,1.0,0.7,3,SE,Flat
+Unknown,4117,Long term,Furnished,2.0,2.0,0.3,3,Unknown,Flat
+E14,2650,Long term,Furnished,1.0,1.0,0.2,3,E,Flat
+E3,2370,Long term,Furnished,1.0,1.0,0.3,3,E,Flat
+IG11,1900,Long term,Furnished,2.0,1.0,0.8,3,IG,Flat
+SE13,4500,Long term,Unfurnished,6.0,3.0,0.5,3,SE,House
+SE28,1750,Long term,Unfurnished,2.0,1.0,0.6,3,SE,House
+Unknown,3597,Long term,Furnished,2.0,1.0,0.2,3,Unknown,Flat
+Unknown,1600,Long term,Unknown,1.0,1.0,0.5,3,Unknown,Flat
+Unknown,2000,Long term,Unfurnished,2.0,1.0,0.2,3,Unknown,Flat
+Unknown,2600,Long term,Furnished,3.0,2.0,0.4,3,Unknown,Flat
+SE13,1500,Long term,Unfurnished,1.0,1.0,0.6,3,SE,Flat
+Unknown,1700,Long term,Furnished,1.0,1.0,0.5,3,Unknown,Flat
+E15,2375,Long term,Furnished,2.0,2.0,0.4,3,E,Flat
+E16,2450,Long term,Furnished,2.0,2.0,0.2,3,E,Flat
+E3,2850,Long term,Furnished,3.0,1.0,1.8,3,E,Flat
+E15,2500,Long term,Furnished,2.0,2.0,0.4,3,E,Flat
+BR1,1950,Long term,Unfurnished,3.0,1.0,1.0,3,BR,House
+E1,1700,Long term,Furnished,1.0,1.0,0.4,3,E,Flat
+SE13,1900,Long term,Furnished,2.0,1.0,0.3,3,SE,Flat
+Unknown,2500,Long term,Unfurnished,2.0,1.0,0.5,3,Unknown,Flat
+Unknown,4095,Long term,Furnished,2.0,2.0,0.3,3,Unknown,Flat
+SE1,1650,Long term,Furnished,1.0,1.0,0.9,3,SE,Flat
+E1,3300,Long term,Furnished,3.0,1.0,0.3,3,E,Flat
+E14,4073,Long term,Furnished,2.0,2.0,0.3,3,E,Flat
+E9,2250,Long term,Unknown,1.0,1.0,0.6,3,E,Flat
+E14,1700,Long term,Furnished,0.0,1.0,0.3,3,E,Studio
+SE16,2100,Long term,Furnished,1.0,1.0,0.2,3,SE,Flat
+RM9,2300,Long term,Unfurnished,3.0,1.0,1.0,3,Other,House
+SE16,2500,Long term,Furnished,2.0,2.0,0.7,3,SE,Flat
+E1,1650,Long term,"Furnished or unfurnished, landlord is flexible",1.0,1.0,0.4,3,E,Flat
+E14,4000,Long term,Furnished,1.0,1.0,0.2,3,E,Flat
+E15,2300,Long term,Furnished,2.0,1.0,0.5,3,E,Flat
+E1,2500,Long term,Furnished,2.0,2.0,0.4,3,E,Flat
+SE4,1800,Long term,Furnished,2.0,1.0,0.5,3,SE,Flat
+SE18,850,Long term,Furnished,1.0,4.0,0.9,3,SE,Shared
+E15,3500,Long term,Furnished,3.0,2.0,0.4,3,E,Flat
+E3,1650,Long term,Furnished,2.0,1.0,0.3,3,E,Flat
+Unknown,2999,Long term,Furnished,3.0,2.0,0.3,3,Unknown,Flat
+SE13,1650,Long term,Furnished,1.0,1.0,0.3,3,SE,Flat
+IG11,1900,Long term,Furnished,2.0,2.0,1.7,3,IG,Flat
+SE1,4333,Long term,Unfurnished,3.0,2.0,0.8,3,SE,Flat
+RM9,2300,Long term,Unfurnished,3.0,1.0,1.0,3,Other,House
+SE3,1900,Long term,Unfurnished,2.0,1.0,0.8,3,SE,Flat
+IG2,1250,Long term,Unfurnished,1.0,1.0,0.7,3,IG,Flat
+SE8,2000,Long term,Furnished,1.0,1.0,0.6,3,SE,Flat
+SE6,1250,Long term,Part furnished,1.0,1.0,0.5,3,SE,Flat
+SE13,1900,Long term,Furnished,2.0,1.0,0.3,3,SE,Flat
+E14,2097,Long term,Furnished,1.0,1.0,0.4,3,E,Flat
+SE13,1500,Long term,Unfurnished,1.0,1.0,0.2,3,SE,Flat
+E6,2600,Long term,"Furnished or unfurnished, landlord is flexible",5.0,2.0,0.9,3,E,House
+SE10,2800,Long term,Unfurnished,2.0,2.0,0.4,3,SE,Flat
+SE10,3000,Long term,Furnished,2.0,2.0,0.3,3,SE,Flat
+E14,1750,Long term,Furnished,0.0,1.0,0.3,3,E,Studio
+Unknown,2700,Long term,Furnished,2.0,2.0,0.7,3,Unknown,Flat
+Unknown,1898,Long term,Furnished,2.0,1.0,0.3,3,Unknown,Flat
+Unknown,1795,Long term,Unfurnished,2.0,2.0,1.1,3,Unknown,Flat
+Unknown,4073,Long term,Furnished,2.0,2.0,0.3,3,Unknown,Flat
+E16,2200,Long term,Furnished,2.0,1.0,0.5,3,E,Flat
+Unknown,2800,Long term,Furnished,3.0,2.0,0.5,3,Unknown,Flat
+E14,2000,Long term,"Furnished or unfurnished, landlord is flexible",2.0,2.0,0.3,3,E,Flat
+SE1,2350,Long term,Furnished,1.0,1.0,0.8,3,SE,Flat
+SE15,1400,Long term,Unfurnished,1.0,1.0,0.4,3,SE,Flat
+E14,2280,Long term,Furnished,2.0,1.0,0.3,3,E,Flat
+E14,1754,Long term,Furnished,0.0,1.0,0.3,3,E,Studio
+SE18,1750,Long term,Part furnished,2.0,1.0,0.6,3,SE,Flat
+SE8,1550,Long term,Unfurnished,1.0,1.0,0.2,3,SE,Flat
+SE16,1950,Long term,Unknown,2.0,1.0,0.4,3,SE,House
+SE14,2500,Long term,Part furnished,2.0,1.0,0.5,3,SE,Flat
+Unknown,1647,Long term,Furnished,0.0,1.0,0.4,3,Unknown,Studio
+IG1,1400,Long term,Furnished,1.0,1.0,0.7,3,IG,Flat
+E3,2000,Long term,Unknown,2.0,1.0,0.4,3,E,Flat
+E14,1890,Long term,Unknown,1.0,1.0,0.5,3,E,Flat
+E14,2150,Long term,Furnished,2.0,1.0,0.3,3,E,Flat
+E15,1500,Long term,Furnished,1.0,1.0,0.5,3,E,Flat
+E14,2400,Long term,Furnished,2.0,2.0,0.3,3,E,Flat
+SE18,1600,Long term,Furnished,1.0,1.0,0.5,3,SE,Flat
+E14,4983,Long term,Furnished,5.0,5.0,0.3,3,E,House
+SE1,2800,Long term,Unknown,2.0,2.0,0.5,3,SE,Flat
+E14,2249,Long term,Furnished,1.0,1.0,0.3,3,E,Flat
+SE3,1450,Long term,Unknown,1.0,1.0,0.7,3,SE,Flat
+E16,2970,Long term,Furnished,3.0,2.0,0.4,3,E,Flat
+SE8,1800,Long term,Furnished,1.0,1.0,0.7,3,SE,Flat
+E14,1720,Long term,Furnished,1.0,1.0,0.3,3,E,Flat
+E9,2700,Short term,Unknown,1.0,1.0,0.7,3,E,Flat
+SE18,2000,Long term,Furnished,2.0,2.0,0.3,3,SE,Flat
+SE10,1650,Long term,Part furnished,1.0,1.0,0.6,3,SE,Flat
+E7,2995,Long term,Part furnished,4.0,2.0,0.4,3,E,House
+E14,2495,Long term,Unfurnished,2.0,2.0,0.1,3,E,Flat
+E14,3200,Long term,Furnished,3.0,2.0,0.5,3,E,Flat
+E16,1800,Long term,Furnished,1.0,1.0,0.2,3,E,Flat
+E16,2167,Long term,Part furnished,1.0,1.0,0.4,3,E,Flat
+Unknown,2800,Long term,Furnished,3.0,2.0,0.5,3,Unknown,Flat
+E14,3400,Long term,"Furnished or unfurnished, landlord is flexible",2.0,2.0,0.2,3,E,Flat
+E14,4300,Long term,Furnished,3.0,2.0,0.3,3,E,Flat
+E14,2400,Long term,Furnished,1.0,1.0,0.3,3,E,Flat
+E1,2648,Long term,Part furnished,4.0,2.0,0.5,3,E,Flat
+E3,1733,Long term,Furnished,1.0,1.0,0.4,3,E,Flat
+E14,1733,Long term,Furnished,0.0,1.0,0.2,3,E,Studio
+E14,1850,Long term,"Furnished or unfurnished, landlord is flexible",1.0,1.0,0.3,3,E,Flat
+E14,3000,Long term,Unknown,1.0,1.0,0.2,3,E,Flat
+SE22,2250,Long term,Part furnished,2.0,1.0,0.9,3,SE,Flat
+SE23,1800,Long term,Furnished,2.0,2.0,0.6,3,SE,Flat
+SE10,1850,Long term,Furnished,2.0,1.0,0.6,3,SE,Flat
+E20,3302,Long term,Furnished,2.0,1.0,0.2,3,E,Flat
+E14,2708,Long term,Furnished,2.0,2.0,0.3,3,E,Flat
+Unknown,4030,Long term,Furnished,2.0,2.0,0.3,3,Unknown,Flat
+E14,3500,Long term,"Furnished or unfurnished, landlord is flexible",4.0,2.0,0.3,3,E,Flat
+E16,2000,Long term,Unknown,2.0,2.0,0.5,3,E,Flat
+SE15,1650,Long term,Unfurnished,2.0,1.0,0.4,3,SE,Flat
+Unknown,1850,Long term,Unfurnished,2.0,1.0,0.8,3,Unknown,House
+SE15,1995,Long term,Unfurnished,2.0,1.0,0.5,3,SE,Flat
+E16,2500,Long term,Furnished,2.0,2.0,0.3,3,E,Flat
+E14,2500,Long term,Furnished,2.0,2.0,0.2,3,E,Flat
+E13,1800,Long term,Part furnished,2.0,1.0,0.6,3,E,Flat
+E15,2700,Long term,Unknown,2.0,2.0,0.3,3,E,Flat
+SE18,2600,Long term,Furnished,2.0,2.0,0.4,3,SE,Flat
+E1,3467,Long term,Furnished,4.0,2.0,0.4,3,E,Flat
+E2,1800,Long term,Furnished,2.0,1.0,0.4,3,E,Flat
+E13,1550,Long term,"Furnished or unfurnished, landlord is flexible",1.0,1.0,0.7,3,E,Flat
+IG11,3300,Long term,Unfurnished,4.0,2.0,0.9,3,IG,House
+SE3,2300,Long term,Furnished,2.0,1.0,0.7,3,SE,Flat
+SE13,1861,Long term,Furnished,1.0,1.0,0.3,3,SE,Flat
+E1W,2500,Long term,Furnished,3.0,1.0,0.4,3,E,Flat
+SE10,1500,Long term,Unfurnished,1.0,1.0,0.5,3,SE,Flat
+E14,2650,Long term,Furnished,2.0,2.0,0.2,3,E,Flat
+Unknown,2817,Long term,Unknown,2.0,2.0,0.6,3,Unknown,Flat
+Unknown,2300,Long term,Furnished,2.0,1.0,0.6,3,Unknown,Flat
+Unknown,1800,Long term,Unfurnished,2.0,1.0,0.3,3,Unknown,Flat
+Unknown,1998,Long term,Furnished,1.0,1.0,0.6,3,Unknown,Flat
+E1,2500,Long term,Unknown,1.0,1.0,0.4,3,E,Flat
+Bow,1746,Long term,Furnished,1.0,1.0,0.5,3,Unknown,Flat
+E14,2700,Long term,Furnished,2.0,2.0,0.4,3,E,Flat
+SE16,1950,Long term,Furnished,1.0,1.0,0.6,3,SE,Flat
+SE22,2000,Long term,Furnished,2.0,1.0,0.9,3,SE,Flat
+E14,4030,Long term,Furnished,2.0,2.0,0.3,3,E,Flat
+Unknown,2490,Long term,Furnished,1.0,1.0,0.4,3,Unknown,Flat
+E14,1647,Long term,Furnished,1.0,1.0,0.5,3,E,Flat
+SE13,1750,Long term,Furnished,1.0,1.0,0.2,3,SE,Flat
+E16,1800,Long term,Furnished,1.0,1.0,0.3,3,E,Flat
+SE3,2500,Long term,Furnished,2.0,2.0,0.6,3,SE,Flat
+E14,4000,Long term,Furnished,2.0,2.0,0.3,3,E,Flat
+SE16,2400,Long term,Furnished,1.0,1.0,0.2,3,SE,Flat
+Unknown,3750,Long term,Part furnished,4.0,2.0,0.6,3,Unknown,House
+E1,1000,Long term,Furnished,1.0,1.0,0.4,3,E,Shared
+SE16,2750,Long term,Furnished,2.0,2.0,0.5,3,SE,House
+E14,2800,Long term,Furnished,1.0,1.0,0.2,3,E,Flat
+E3,2905,Long term,Unfurnished,2.0,2.0,0.3,3,E,Flat
+E14,2400,Long term,Furnished,1.0,1.0,0.2,3,E,Flat
+SE10,2200,Long term,Furnished,2.0,2.0,0.6,3,SE,Flat
+Unknown,2000,Long term,Unknown,1.0,1.0,0.6,3,Unknown,Flat
+Unknown,2625,Long term,Furnished,2.0,2.0,0.4,3,Unknown,Flat
+Unknown,1500,Long term,Unfurnished,2.0,1.0,0.4,3,Unknown,Flat
+SE8,2200,Long term,Unknown,2.0,2.0,0.6,3,SE,Flat
+E14,1750,Long term,Furnished,0.0,1.0,0.3,3,E,Studio
+IG11,2100,Long term,Unfurnished,3.0,1.0,1.0,3,IG,House
+Unknown,1750,Long term,Furnished,1.0,1.0,0.4,3,Unknown,Flat
+DA7,3350,Long term,Part furnished,4.0,2.0,1.0,3,DA,House
+E1,3000,Long term,Furnished,1.0,1.0,0.2,3,E,Flat
+E15,925,Long term,Part furnished,1.0,2.0,0.5,3,E,Shared
+E16,2500,Long term,Furnished,2.0,2.0,0.4,3,E,Flat
+E15,1600,Long term,Part furnished,1.0,1.0,0.3,3,E,Flat
+IG1,2050,Long term,Furnished,2.0,2.0,0.7,3,IG,Flat
+E1,6150,Long term,Furnished,3.0,2.0,0.2,3,E,Flat
+SE10,2400,Long term,Furnished,2.0,2.0,0.3,3,SE,Flat
+E14,2750,Long term,Furnished,2.0,1.0,0.2,3,E,Flat
+IG1,2100,Long term,Furnished,2.0,2.0,0.7,3,IG,Flat
+IG1,2050,Long term,Furnished,2.0,2.0,0.7,3,IG,Flat
+IG1,1899,Long term,Unfurnished,2.0,2.0,0.7,3,IG,Flat
+E14,3650,Long term,Furnished,2.0,2.0,0.2,3,E,Flat
+Unknown,1550,Long term,Unfurnished,1.0,1.0,0.6,3,Unknown,Flat
+E14,2450,Long term,Furnished,2.0,2.0,0.5,3,E,Flat
+E1,3200,Long term,Unknown,2.0,2.0,0.4,3,E,Flat
+SE10,1950,Long term,Furnished,1.0,1.0,0.3,3,SE,Flat
+E14,2990,Long term,Furnished,3.0,1.0,0.6,3,E,Flat
+E14,6110,Long term,Furnished,6.0,8.0,0.3,3,E,House
+E15,2700,Long term,Furnished,3.0,2.0,0.3,3,E,Flat
+E3,2750,Long term,Furnished,2.0,2.0,0.3,3,E,Flat
+SE16,2448,Long term,Furnished,2.0,2.0,0.5,3,SE,Flat
+SE16,4117,Long term,Furnished,3.0,3.0,0.5,3,SE,Flat
+E14,3640,Long term,Part furnished,3.0,2.0,0.2,3,E,Flat
+E14,3400,Long term,Part furnished,3.0,2.0,0.2,3,E,Flat
+Unknown,3170,Long term,Furnished,2.0,1.0,0.4,3,Unknown,Flat
+E1,1950,Long term,Furnished,2.0,1.0,0.4,3,E,Flat
+E14,1825,Long term,"Furnished or unfurnished, landlord is flexible",1.0,1.0,0.3,3,E,Flat
+E2,2691,Long term,Furnished,2.0,1.0,0.2,3,E,Flat
+E14,2400,Long term,Unknown,0.0,1.0,0.2,3,E,Studio
+Unknown,3349,Long term,Furnished,2.0,2.0,0.5,3,Unknown,Flat
+SE28,1550,Long term,Unfurnished,2.0,2.0,0.9,3,SE,Flat
+E14,1895,Long term,Furnished,1.0,1.0,0.3,3,E,Flat
+SE4,1600,Long term,Furnished,2.0,1.0,0.4,3,SE,Flat
+SE3,2800,Long term,"Furnished or unfurnished, landlord is flexible",3.0,2.0,0.6,3,SE,House
+SE8,2200,Long term,Furnished,2.0,2.0,0.7,3,SE,Flat
+E14,4983,Long term,Furnished,5.0,4.0,0.4,3,E,House
+Unknown,2300,Long term,Furnished,3.0,1.0,1.0,3,Unknown,House
+SE1,2750,Long term,Furnished,3.0,1.0,0.9,3,SE,House
+E14,4983,Long term,Furnished,5.0,4.0,0.2,3,E,House
+E14,2150,Long term,Furnished,2.0,2.0,0.4,3,E,Flat
+E1W,2545,Long term,Furnished,1.0,1.0,0.4,3,E,Flat
+Unknown,1600,Long term,Unfurnished,1.0,1.0,1.1,3,Unknown,House
+SE1,2095,Long term,Furnished,2.0,1.0,0.9,3,SE,Flat
+E1,2950,Long term,Unfurnished,3.0,1.0,0.4,3,E,Flat
+SE2,2400,Long term,Unknown,3.0,2.0,1.1,3,SE,House
+E16,2150,Long term,Part furnished,2.0,1.0,0.4,3,E,House
+SE18,2350,Long term,Unfurnished,3.0,1.0,1.2,3,SE,House
+E1,1842,Long term,Unfurnished,2.0,1.0,0.4,3,E,Flat
+SE1,3150,Long term,Part furnished,3.0,2.0,0.6,3,SE,Flat
+SE10,1850,Long term,Unfurnished,2.0,1.0,0.1,3,SE,Flat
+E14,1842,Long term,Part furnished,1.0,1.0,0.5,3,E,Flat
+E16,2400,Long term,Furnished,1.0,1.0,0.3,3,E,Flat
+E16,1750,Long term,Unfurnished,0.0,1.0,0.2,3,E,Studio
+SE12,2300,Long term,Unfurnished,3.0,1.0,0.8,3,SE,House
+BR1,2500,Long term,Unfurnished,3.0,1.0,0.7,3,BR,House
+SE14,2000,Long term,Unfurnished,2.0,1.0,0.4,3,SE,Flat
+SE18,1500,Long term,Furnished,1.0,1.0,1.3,3,SE,Flat
+SE10,2500,Long term,Unfurnished,2.0,1.0,0.7,3,SE,Flat
+SE14,2195,Long term,Unknown,2.0,1.0,0.2,3,SE,House
+SE14,1400,Long term,Part furnished,0.0,1.0,0.2,3,SE,Studio
+SE14,1200,Long term,Unknown,0.0,1.0,0.6,3,SE,Studio
+SE6,1595,Long term,Unfurnished,2.0,1.0,0.5,3,SE,House
+Unknown,2496,Long term,Furnished,0.0,1.0,0.2,3,Unknown,Studio
+Unknown,2903,Long term,Furnished,1.0,1.0,0.3,3,Unknown,Flat
+SE1,2968,Long term,Furnished,2.0,2.0,0.7,3,SE,Flat
+E16,2383,Long term,Furnished,2.0,2.0,0.5,3,E,Flat
+E3,1600,Long term,Unfurnished,1.0,1.0,0.3,3,E,Flat
+E16,2300,Long term,Part furnished,2.0,2.0,0.5,3,E,Flat
+SE13,1395,Long term,"Furnished or unfurnished, landlord is flexible",1.0,1.0,0.5,3,SE,Flat
+SE16,2200,Long term,Furnished,3.0,1.0,0.3,3,SE,Flat
+E14,1675,Long term,Furnished,1.0,1.0,0.1,3,E,Flat
+E14,2550,Long term,"Furnished or unfurnished, landlord is flexible",1.0,1.0,0.3,3,E,Flat
+SE9,1850,Long term,Unknown,3.0,1.0,1.0,3,SE,Flat
+SE15,1550,Long term,Unfurnished,1.0,1.0,0.4,3,SE,Flat
+SE8,2400,Long term,Unknown,2.0,2.0,0.3,3,SE,Flat
+Unknown,1505,Long term,Furnished,1.0,1.0,0.6,3,Unknown,Flat
+EC3N,6000,Long term,Unknown,2.0,2.0,0.2,3,EC,Flat
+Unknown,2999,Long term,Unfurnished,3.0,2.0,0.7,3,Unknown,Flat
+E14,3250,Long term,Furnished,2.0,1.0,0.3,3,E,Flat
+E15,2000,Long term,Furnished,1.0,1.0,0.3,3,E,Flat
+Unknown,1850,Long term,Furnished,2.0,1.0,0.6,3,Unknown,Flat
+SE18,2850,Long term,Furnished,2.0,3.0,0.3,3,SE,House
+Unknown,2817,Long term,Furnished,2.0,2.0,0.4,3,Unknown,Flat
+Unknown,2249,Long term,Unfurnished,2.0,2.0,0.3,3,Unknown,Flat
+SE6,1850,Long term,Unfurnished,2.0,2.0,0.3,3,SE,Flat
+SE15,1550,Long term,Unfurnished,1.0,1.0,0.4,3,SE,Flat
+RM13,2200,Long term,"Furnished or unfurnished, landlord is flexible",3.0,1.0,1.1,3,Other,Flat
+RM13,1750,Long term,Unknown,2.0,1.0,1.1,3,Other,Flat
+RM13,2150,Long term,"Furnished or unfurnished, landlord is flexible",3.0,1.0,1.1,3,Other,Flat
+RM13,2100,Long term,Unknown,3.0,1.0,1.1,3,Other,Flat
+E14,1750,Long term,Furnished,1.0,1.0,0.5,3,E,Flat
+E16,1950,Long term,Furnished,1.0,1.0,0.4,3,E,Flat
+E16,1200,Long term,Furnished,1.0,2.0,0.4,3,E,Shared
+SE4,2200,Long term,Furnished,3.0,1.0,0.5,3,SE,Flat
+E14,2450,Long term,Furnished,2.0,2.0,0.2,3,E,Flat
+SE18,2050,Long term,Furnished,1.0,1.0,0.4,3,SE,Flat
+Unknown,2149,Long term,Furnished,2.0,2.0,0.4,3,Unknown,Flat
+SE13,775,Long term,"Furnished or unfurnished, landlord is flexible",1.0,2.0,0.6,3,SE,Shared
+E14,3000,Long term,Furnished,2.0,2.0,0.3,3,E,Flat
+SE16,4225,Long term,"Furnished or unfurnished, landlord is flexible",2.0,2.0,0.5,3,SE,Flat
+DA14,1750,Long term,Unfurnished,2.0,1.0,1.1,3,DA,Flat
+SE23,2000,Long term,Unknown,2.0,2.0,0.6,3,SE,Flat
+SE15,2500,Long term,Unfurnished,2.0,1.0,0.5,3,SE,House
+SE15,1450,Long term,Part furnished,1.0,1.0,0.4,3,SE,Flat
+E16,2500,Long term,Furnished,2.0,2.0,0.3,3,E,Flat
+E16,2650,Long term,Furnished,2.0,2.0,0.5,3,E,Flat
+E14,3683,Long term,Furnished,2.0,2.0,0.3,3,E,Flat
+E16,2100,Long term,Unknown,2.0,1.0,0.3,3,E,Flat
+SE15,2100,Long term,Unfurnished,1.0,1.0,0.5,3,SE,Flat
+SE16,1650,Long term,Unknown,0.0,1.0,0.5,3,SE,Studio
+Kent,2600,Long term,Unfurnished,4.0,2.0,0.8,3,Unknown,House
+E1,3198,Long term,Furnished,2.0,2.0,0.4,3,E,Flat
+BR3,1650,Long term,Unfurnished,2.0,1.0,0.4,3,BR,Flat
+E14,2578,Long term,Unfurnished,2.0,2.0,0.2,3,E,Flat
+Unknown,1700,Long term,"Furnished or unfurnished, landlord is flexible",2.0,1.0,0.5,3,Unknown,Flat
+E6,2250,Long term,Furnished,2.0,2.0,0.6,3,E,Flat
+E16,1900,Long term,Furnished,2.0,1.0,0.2,3,E,House
+SE1,3500,Long term,Unfurnished,2.0,2.0,0.5,3,SE,Flat
+E14,2000,Long term,Unknown,1.0,1.0,0.3,3,E,Flat
+SE7,3200,Long term,Unfurnished,3.0,3.0,0.8,3,SE,House
+Unknown,1500,Long term,Unfurnished,1.0,1.0,0.5,3,Unknown,Flat
+DA7,1999,Long term,Unknown,4.0,1.0,0.9,3,DA,House
+IG11,800,Long term,"Furnished or unfurnished, landlord is flexible",1.0,1.0,0.8,3,IG,Shared
+E14,1725,Long term,Furnished,1.0,1.0,0.3,3,E,Flat
+DA16,1650,Long term,Unknown,2.0,1.0,1.0,3,DA,House
+DA7,1800,Long term,Furnished,2.0,1.0,0.9,3,DA,House
+SE16,2600,Long term,Furnished,2.0,2.0,0.2,3,SE,Flat
+E13,875,Long term,Furnished,1.0,2.0,0.9,3,E,Shared
+E14,3200,Long term,Furnished,1.0,1.0,0.3,3,E,Flat
+E1,5500,Long term,Part furnished,6.0,2.0,0.4,3,E,House
+SE18,1795,Long term,Furnished,2.0,1.0,1.1,3,SE,Flat
+E2,3050,Long term,Furnished,3.0,1.0,0.4,3,E,Flat
+E14,1895,Long term,Furnished,1.0,1.0,0.3,3,E,Flat
+E11,1600,Long term,Unfurnished,1.0,1.0,0.5,3,E,Flat
+E14,2490,Long term,Furnished,1.0,1.0,0.2,3,E,Flat
+RM9,2100,Long term,Unfurnished,3.0,1.0,0.8,3,Other,House
+SE10,1750,Long term,Furnished,1.0,1.0,0.3,3,SE,Flat
+E16,1733,Long term,Furnished,1.0,1.0,0.3,3,E,Flat
+SE10,2600,Long term,Furnished,2.0,2.0,0.6,3,SE,Flat
+E6,750,Long term,Furnished,1.0,1.0,0.4,3,E,Shared
+Unknown,6800,Long term,Furnished,2.0,3.0,0.5,3,Unknown,Flat
+E3,2800,Long term,Part furnished,3.0,2.0,0.6,3,E,Flat
+SE16,2600,Long term,Furnished,2.0,2.0,0.7,3,SE,Flat
+SE2,1850,Long term,Unfurnished,3.0,1.0,1.1,3,SE,House
+E14,1850,Long term,Furnished,2.0,2.0,0.4,3,E,Flat
+E14,2297,Long term,Part furnished,3.0,1.0,0.4,3,E,Flat
+E1,3500,Long term,Furnished,2.0,2.0,0.2,3,E,Flat
+E14,2250,Long term,Furnished,1.0,1.0,0.3,3,E,Flat
+SE1,1800,Long term,Unknown,1.0,1.0,0.6,3,SE,Flat
+E14,2999,Long term,Furnished,2.0,2.0,0.2,3,E,Flat
+Unknown,2100,Long term,Furnished,2.0,1.0,0.4,3,Unknown,Flat
+SE8,1800,Long term,Furnished,1.0,1.0,0.7,3,SE,Flat
+SE18,2000,Long term,Part furnished,1.0,1.0,0.3,3,SE,Flat
+E14,2197,Long term,Furnished,2.0,2.0,0.5,3,E,Flat
+SE23,2000,Long term,"Furnished or unfurnished, landlord is flexible",3.0,1.0,0.7,3,SE,Flat
+Unknown,1850,Long term,Unknown,2.0,1.0,0.3,3,Unknown,Flat
+IG11,1800,Long term,Unknown,2.0,1.0,0.9,3,IG,Flat
+E14,1850,Long term,Furnished,1.0,1.0,0.3,3,E,Flat
+SE3,1700,Long term,Unfurnished,1.0,1.0,0.7,3,SE,Flat
+SE16,2300,Long term,"Furnished or unfurnished, landlord is flexible",1.0,1.0,0.2,3,SE,Flat
+Unknown,3467,Long term,Furnished,4.0,1.0,0.7,3,Unknown,Flat
+IG11,1625,Long term,Unfurnished,2.0,2.0,0.9,3,IG,Flat
+SE1,1650,Long term,Furnished,1.0,1.0,0.7,3,SE,Flat
+SE13,1600,Long term,Furnished,1.0,1.0,0.3,3,SE,Flat
+Unknown,2995,Long term,Furnished,3.0,2.0,0.3,3,Unknown,Flat
+Unknown,3250,Long term,Furnished,3.0,2.0,0.3,3,Unknown,Flat
+Unknown,2000,Long term,Furnished,1.0,1.0,0.6,3,Unknown,Flat
+E15,1550,Long term,Part furnished,1.0,1.0,0.4,3,E,Flat
+E1,3700,Long term,Furnished,2.0,2.0,0.3,3,E,Flat
+Unknown,2249,Long term,Furnished,2.0,2.0,0.3,3,Unknown,Flat
+E16,1998,Long term,Unfurnished,1.0,1.0,0.4,3,E,Flat
+E1,3850,Long term,Furnished,2.0,1.0,0.3,3,E,Flat
+SE14,2000,Long term,Furnished,3.0,1.0,0.3,3,SE,Flat
+BR3,1900,Long term,Unfurnished,2.0,2.0,0.6,3,BR,Flat
+E16,2050,Long term,Furnished,1.0,1.0,0.5,3,E,Flat
+Unknown,3200,Long term,Furnished,1.0,1.0,0.5,3,Unknown,Flat
+IG11,1875,Long term,Furnished,2.0,1.0,0.8,3,IG,Flat
+E3,2200,Long term,Furnished,1.0,1.0,0.4,3,E,Flat
+Unknown,1998,Long term,Furnished,2.0,1.0,1.0,3,Unknown,Flat
+E7,3000,Long term,Part furnished,3.0,1.0,0.6,3,E,Flat
+E14,2708,Long term,Furnished,2.0,2.0,0.8,3,E,Flat
+E14,2250,Long term,Furnished,2.0,1.0,0.4,3,E,Flat
+E15,2000,Long term,Furnished,2.0,2.0,0.4,3,E,Flat
+E15,2325,Long term,Furnished,2.0,2.0,0.4,3,E,Flat
+DA7,3350,Long term,Part furnished,4.0,3.0,1.1,3,DA,House
+E14,2037,Long term,Furnished,1.0,1.0,0.5,3,E,Flat
+SE16,2100,Long term,Furnished,1.0,1.0,0.6,3,SE,Flat
+E14,2999,Long term,Furnished,2.0,2.0,0.5,3,E,Flat
+E14,1690,Long term,Part furnished,1.0,1.0,0.3,3,E,Flat
+E14,2600,Long term,Furnished,2.0,2.0,0.2,3,E,Flat
+Unknown,2999,Long term,Furnished,2.0,2.0,0.1,3,Unknown,Flat
+E1,5997,Long term,Furnished,3.0,2.0,0.2,3,E,Flat
+BR1,2250,Long term,Unfurnished,3.0,1.0,0.6,3,BR,House
+E3,2200,Long term,Furnished,1.0,1.0,0.4,3,E,Flat
+E1,4350,Long term,Furnished,2.0,2.0,0.3,3,E,Flat
+E14,1650,Long term,Furnished,1.0,1.0,0.2,3,E,Flat
+SE6,1500,Long term,"Furnished or unfurnished, landlord is flexible",1.0,1.0,0.4,3,SE,Flat
+E1,2250,Long term,Furnished,2.0,2.0,0.4,3,E,Flat
+SE17,1750,Long term,Unfurnished,1.0,1.0,1.0,3,SE,Flat
+SE14,1500,Long term,Furnished,1.0,1.0,0.6,3,SE,Flat
+SE16,2000,Long term,Furnished,1.0,1.0,0.2,3,SE,Flat
+Unknown,2850,Long term,Furnished,1.0,1.0,0.5,3,Unknown,Flat
+BR2,1950,Long term,Part furnished,2.0,2.0,0.6,3,BR,Flat
+SE15,2250,Long term,Unfurnished,2.0,2.0,0.4,3,SE,Flat
+SE15,1850,Long term,Furnished,1.0,1.0,0.4,3,SE,Flat
+SE1,3200,Long term,Furnished,2.0,2.0,0.6,3,SE,Flat
+SE3,1600,Long term,Unknown,1.0,1.0,0.7,3,SE,Flat
+E14,2200,Long term,Furnished,1.0,1.0,0.2,3,E,Flat
+E16,1650,Long term,Furnished,1.0,1.0,0.5,3,E,Flat
+SE16,2500,Long term,Unfurnished,2.0,2.0,0.4,3,SE,Flat
+E3,1600,Long term,Unknown,1.0,1.0,0.3,3,E,Flat
+Unknown,3250,Long term,Furnished,3.0,3.0,0.4,3,Unknown,Flat
+SE6,2300,Long term,Unfurnished,3.0,1.0,0.9,3,SE,House
+E6,2250,Long term,Unknown,3.0,2.0,0.9,3,E,House
+Unknown,1700,Long term,Part furnished,1.0,1.0,0.2,3,Unknown,Flat
+E14,2500,Long term,Unknown,2.0,2.0,0.4,3,E,Flat
+E14,1975,Long term,Furnished,1.0,1.0,0.2,3,E,Flat
+E14,2197,Long term,Furnished,1.0,1.0,0.4,3,E,Flat
+Unknown,3700,Long term,Unknown,4.0,1.0,0.3,3,Unknown,Flat
+E14,2750,Long term,Furnished,1.0,1.0,0.5,3,E,Flat
+Unknown,3649,Long term,Furnished,2.0,2.0,0.2,3,Unknown,Flat
+Unknown,2500,Long term,Unfurnished,3.0,1.0,0.6,3,Unknown,House
+E6,1850,Long term,Unknown,2.0,1.0,0.8,3,E,House
+SE6,1575,Long term,"Furnished or unfurnished, landlord is flexible",1.0,1.0,0.5,3,SE,Flat
+Unknown,2100,Long term,Furnished,2.0,1.0,1.2,3,Unknown,Flat
+SE16,2600,Long term,Furnished,2.0,1.0,0.4,3,SE,House
+SE18,3200,Long term,Furnished,2.0,2.0,1.2,3,SE,Flat
+E1,2600,Long term,Furnished,1.0,1.0,0.3,3,E,Flat
+SE1,3497,Long term,Furnished,4.0,2.0,0.9,3,SE,House
+HA9,2581,Long term,"Furnished or unfurnished, landlord is flexible",2.0,2.0,0.5,3,HA,Flat
+Unknown,6829,Long term,Furnished,1.0,1.0,0.3,3,Unknown,Flat
+SW7,4736,Long term,Furnished,1.0,1.0,0.3,3,SW,Flat
+Unknown,4290,Long term,Furnished,1.0,1.0,0.3,3,Unknown,Flat
+SE11,2780,Long term,"Furnished or unfurnished, landlord is flexible",2.0,1.0,0.2,3,SE,Flat
+N8,669,Long term,Furnished,1.0,2.0,0.7,3,N,Shared
+Unknown,675,Long term,Furnished,1.0,1.0,0.8,3,Unknown,Shared
+HA1,675,Long term,Furnished,1.0,1.0,0.5,3,HA,Shared
+SW15,675,Long term,Furnished,1.0,3.0,1.9,3,SW,Shared
+Unknown,675,Long term,Unknown,1.0,1.0,0.3,3,Unknown,House
+TW5,675,Long term,Furnished,1.0,1.0,0.6,3,TW,Shared
+NW4,685,Long term,Furnished,1.0,2.0,0.5,3,NW,Shared
+Unknown,693,Long term,Furnished,5.0,5.0,0.8,3,Unknown,House
+TW3,695,Long term,Furnished,1.0,1.0,0.7,3,TW,Shared
+UB6,695,Long term,Furnished,1.0,4.0,0.5,3,UB,Shared
+HA3,699,Long term,Furnished,1.0,3.0,0.4,2,HA,Shared
+TW5,699,Long term,Furnished,0.0,1.0,0.9,3,TW,Studio
+Unknown,700,Long term,Furnished,4.0,1.0,0.5,3,Unknown,Shared
+N7,700,Long term,Furnished,1.0,2.0,0.6,3,N,Shared
+E11,700,Long term,Furnished,1.0,1.0,0.4,3,E,Shared
+Unknown,700,Long term,"Furnished or unfurnished, landlord is flexible",1.0,1.0,0.8,3,Unknown,Shared
+N16,700,Long term,Part furnished,0.0,1.0,0.4,3,N,Studio
+E15,700,Long term,"Furnished or unfurnished, landlord is flexible",1.0,3.0,0.5,3,E,Shared
+HA0,700,Long term,"Furnished or unfurnished, landlord is flexible",1.0,2.0,0.3,2,HA,Shared
+NW9,700,Short term,Unfurnished,1.0,1.0,0.7,3,NW,Flat
+E14,700,Long term,Furnished,1.0,1.0,0.3,3,E,Shared
+SW15,2250,Long term,Unfurnished,2.0,2.0,0.7,3,SW,Flat
+E4,700,Long term,Furnished,1.0,1.0,1.1,3,E,Shared
+CR0,700,Long term,Furnished,1.0,1.0,0.4,3,CR,Shared
+Unknown,700,Long term,Part furnished,1.0,1.0,1.2,3,Unknown,Shared
+N17,700,Long term,Furnished,1.0,1.0,0.9,3,N,Shared
+Unknown,700,Long term,Furnished,1.0,1.0,0.6,3,Unknown,Shared
+Unknown,700,Long term,Furnished,1.0,1.0,0.6,3,Unknown,Shared
+Unknown,700,Long term,Furnished,1.0,1.0,0.7,3,Unknown,Shared
+N4,710,Long term,Furnished,1.0,2.0,0.3,3,N,Shared
+E14,710,Long term,Furnished,1.0,1.0,0.4,3,E,Shared
+E7,720,Long term,Furnished,1.0,1.0,0.6,3,E,Shared
+CR0,720,Long term,Furnished,1.0,1.0,0.7,3,CR,Shared
+EN3,720,Long term,Part furnished,1.0,1.0,0.6,3,Other,Shared
+E4,725,Long term,"Furnished or unfurnished, landlord is flexible",1.0,1.0,1.1,3,E,Shared
+TW5,725,Long term,Furnished,1.0,1.0,0.6,3,TW,Shared
+CR4,725,Long term,Furnished,1.0,3.0,0.6,3,CR,Shared
+SE27,730,Long term,Furnished,1.0,2.0,0.5,3,SE,Shared
+Unknown,3790,Long term,Furnished,2.0,2.0,0.5,3,Unknown,Flat
+HA1,735,Long term,Furnished,1.0,1.0,0.5,3,HA,Shared
+Unknown,737,Long term,Furnished,1.0,1.0,0.5,3,Unknown,Shared
+E3,737,Long term,Furnished,1.0,1.0,0.2,3,E,Shared
+UB6,745,Long term,Unknown,1.0,1.0,0.7,3,UB,Shared
+N15,749,Long term,Furnished,1.0,1.0,0.3,3,N,Shared
+N22,749,Long term,Furnished,1.0,2.0,0.4,3,N,Shared
+HA8,750,Long term,Furnished,1.0,2.0,0.6,3,HA,Shared
+W12,750,Long term,Furnished,1.0,2.0,0.6,3,W,Shared
+Unknown,750,Long term,Furnished,1.0,2.0,0.7,3,Unknown,Shared
+HA9,750,Long term,Unknown,1.0,1.0,0.5,3,HA,Shared
+CR4,750,Long term,Unknown,0.0,1.0,0.6,3,CR,Studio
+UB5,750,Long term,Furnished,1.0,5.0,0.7,3,UB,Shared
+Unknown,750,Long term,Furnished,1.0,1.0,0.8,3,Unknown,Shared
+Unknown,750,Long term,Furnished,4.0,1.0,0.2,3,Unknown,Shared
+W3,750,Long term,Furnished,1.0,1.0,0.5,3,W,Shared
+UB3,750,Long term,"Furnished or unfurnished, landlord is flexible",1.0,3.0,1.6,3,UB,Shared
+W5,1221,Long term,Furnished,0.0,1.0,0.4,3,W,Studio
+CR7,750,Long term,"Furnished or unfurnished, landlord is flexible",1.0,1.0,0.9,3,CR,Shared
+UB5,750,Long term,Furnished,1.0,2.0,0.5,3,UB,Shared
+SM5,750,Long term,"Furnished or unfurnished, landlord is flexible",0.0,1.0,1.0,3,SM,Studio
+SE23,750,Long term,Furnished,1.0,2.0,0.7,3,SE,Shared
+SW15,750,Long term,Furnished,1.0,1.0,1.2,3,SW,Shared
+E7,750,Long term,Furnished,1.0,2.0,0.5,3,E,Shared
+HA3,750,Long term,Furnished,1.0,2.0,0.5,3,HA,Shared
+Unknown,750,Long term,Unfurnished,1.0,2.0,0.5,3,Unknown,Shared
+TW10,750,Long term,Furnished,1.0,1.0,0.7,3,TW,Shared
+Unknown,750,Long term,Furnished,3.0,1.0,0.4,3,Unknown,Shared
+N18,750,Long term,Furnished,1.0,1.0,0.9,3,N,Shared
+SE16,750,Long term,Furnished,1.0,1.0,0.6,3,SE,Shared
+NW4,750,Long term,Furnished,4.0,1.0,1.1,3,NW,Flat
+E5,750,Long term,Furnished,1.0,1.0,0.4,3,E,Shared
+N15,3300,Long term,Furnished,3.0,2.0,0.3,3,N,Flat
+NW4,750,Long term,Furnished,7.0,4.0,1.0,3,NW,House
+N10,750,Long term,Furnished,1.0,2.0,0.9,3,N,Shared
+SE10,750,Long term,Furnished,1.0,2.0,0.5,3,SE,Shared
+SM1,750,Long term,Furnished,1.0,1.0,0.5,3,SM,Shared
+SE13,750,Short term,Part furnished,1.0,1.0,0.7,3,SE,House
+Unknown,750,Long term,Furnished,1.0,1.0,0.5,3,Unknown,Shared
+Unknown,750,Long term,Part furnished,1.0,1.0,0.6,3,Unknown,Shared
+SW19,750,Long term,Furnished,1.0,3.0,0.2,3,SW,Shared
+E7,758,Long term,"Furnished or unfurnished, landlord is flexible",1.0,1.0,0.4,3,E,Shared
+SW17,760,Long term,Furnished,1.0,2.0,0.5,3,SW,Shared
+N22,765,Long term,Furnished,1.0,2.0,0.7,3,N,Shared
+Unknown,775,Long term,Furnished,1.0,1.0,1.8,3,Unknown,Shared
+Unknown,775,Long term,"Furnished or unfurnished, landlord is flexible",1.0,2.0,0.8,3,Unknown,Shared
+W5,775,Long term,Furnished,1.0,1.0,0.5,3,W,Shared
+SW16,1950,Long term,Unfurnished,2.0,1.0,0.5,3,SW,House
+SE25,775,Long term,Furnished,1.0,1.0,0.5,3,SE,Shared
+Unknown,775,Long term,Furnished,1.0,1.0,0.6,3,Unknown,Shared
+SW19,775,Long term,Furnished,1.0,2.0,0.5,3,SW,Shared
+E3,776,Short term,Furnished,1.0,1.0,0.3,3,E,Shared
+SE16,777,Long term,Furnished,1.0,2.0,0.5,3,SE,Shared
+W4,780,Long term,Furnished,1.0,3.0,0.5,3,W,Shared
+E14,780,Long term,Part furnished,1.0,1.0,0.3,3,E,Shared
+E14,780,Long term,Furnished,1.0,1.0,0.4,3,E,Shared
+HA8,785,Long term,Furnished,1.0,2.0,0.6,3,HA,Shared
+HA3,2200,Long term,Part furnished,2.0,2.0,0.9,3,HA,Flat
+NW2,795,Long term,Furnished,1.0,3.0,0.7,3,NW,Shared
+TW3,795,Long term,Furnished,1.0,3.0,0.4,3,TW,Shared
+SW9,795,Long term,Furnished,1.0,1.0,0.6,3,SW,Shared
+SW19,795,Long term,Furnished,1.0,1.0,0.8,3,SW,Shared
+N19,795,Long term,Furnished,1.0,3.0,0.4,3,N,Shared
+SW19,799,Long term,Furnished,1.0,3.0,0.6,3,SW,Shared
+E3,800,Long term,Furnished,1.0,1.0,0.3,3,E,Shared
+SE6,800,Long term,Furnished,1.0,1.0,0.4,3,SE,Shared
+SE12,800,Long term,Unfurnished,1.0,1.0,0.8,3,SE,Shared
+N22,800,Long term,Furnished,1.0,1.0,0.5,3,N,Shared
+HA3,800,Long term,Furnished,1.0,1.0,0.8,3,HA,Shared
+Unknown,800,Long term,"Furnished or unfurnished, landlord is flexible",1.0,1.0,1.2,3,Unknown,Shared
+E10,800,Long term,Furnished,1.0,2.0,0.7,3,E,Shared
+CR4,800,Long term,Furnished,1.0,5.0,0.4,3,CR,Shared
+Unknown,800,Long term,Unknown,1.0,1.0,7.5,3,Unknown,Shared
+BR3,800,Long term,Furnished,1.0,1.0,0.2,3,BR,Shared
+SE15,800,Long term,Furnished,1.0,2.0,0.7,3,SE,Shared
+SE26,800,Long term,Furnished,1.0,2.0,0.6,3,SE,Shared
+HA1,800,Long term,Unknown,0.0,1.0,0.6,3,HA,Studio
+NW2,800,Long term,Furnished,1.0,1.0,0.8,3,NW,Shared
+HA7,800,Long term,"Furnished or unfurnished, landlord is flexible",0.0,1.0,1.4,3,HA,Studio
+HA2,800,Short term,Unfurnished,2.0,1.0,0.7,3,HA,Flat
+SM4,800,Long term,Furnished,1.0,1.0,1.1,3,SM,Shared
+SE6,800,Long term,Furnished,1.0,1.0,0.6,3,SE,Shared
+SE1,800,Long term,Unfurnished,1.0,1.0,0.8,3,SE,Shared
+SW19,800,Long term,Furnished,1.0,1.0,0.5,3,SW,Shared
+SW15,7500,Long term,"Furnished or unfurnished, landlord is flexible",5.0,4.0,1.9,3,SW,House
+CR0,800,Long term,Furnished,1.0,2.0,0.1,3,CR,Shared
+E1,800,Long term,Furnished,1.0,1.0,0.3,3,E,Shared
+Unknown,800,Long term,Unknown,1.0,1.0,0.4,3,Unknown,Shared
+N22,800,Long term,"Furnished or unfurnished, landlord is flexible",1.0,2.0,0.4,3,N,Shared
+Unknown,800,Long term,Furnished,1.0,1.0,1.6,3,Unknown,House
+KT3,800,Long term,Furnished,1.0,2.0,0.6,3,Other,Shared
+Unknown,800,Long term,Unknown,1.0,1.0,0.7,3,Unknown,House
+N13,800,Long term,Furnished,0.0,1.0,0.6,3,N,Studio
+NW2,800,Long term,Furnished,1.0,1.0,0.8,3,NW,Shared
+N13,800,Long term,Furnished,1.0,1.0,0.6,3,N,Shared
+SM4,800,Long term,Furnished,1.0,1.0,0.3,3,SM,Shared
+Unknown,800,Short term,Furnished,1.0,1.0,0.6,3,Unknown,Shared
+Unknown,800,Long term,Unfurnished,0.0,2.0,0.4,3,Unknown,Studio
+SE13,800,Long term,Furnished,1.0,4.0,0.2,3,SE,Shared
+HA8,800,Long term,"Furnished or unfurnished, landlord is flexible",1.0,1.0,0.7,3,HA,Shared
+HA9,800,Long term,Furnished,1.0,1.0,0.6,3,HA,Shared
+NW9,800,Short term,Unfurnished,2.0,1.0,0.7,3,NW,House
+E1W,800,Long term,Furnished,1.0,1.0,0.5,3,E,Shared
+TW3,800,Long term,Furnished,1.0,3.0,0.4,3,TW,Shared
+Unknown,801,Long term,Unknown,1.0,1.0,0.4,3,Unknown,House
+NW6,801,Long term,Furnished,1.0,2.0,0.3,3,NW,Shared
+Unknown,801,Long term,Unknown,1.0,1.0,0.4,3,Unknown,House
+Unknown,808,Long term,Unknown,1.0,1.0,0.4,3,Unknown,House
+Unknown,820,Long term,Unknown,1.0,1.0,0.8,3,Unknown,House
+E14,823,Long term,Furnished,1.0,1.0,0.4,3,E,Shared
+CR4,825,Long term,Furnished,1.0,3.0,0.6,3,CR,Shared
+Unknown,825,Long term,Furnished,1.0,2.0,0.6,3,Unknown,Shared
+Unknown,825,Long term,Furnished,1.0,1.0,0.7,3,Unknown,Shared
+Unknown,3003,Long term,Furnished,2.0,2.0,0.2,3,Unknown,Flat
+HA8,825,Long term,Furnished,1.0,1.0,0.6,3,HA,Shared
+CR0,825,Long term,"Furnished or unfurnished, landlord is flexible",1.0,2.0,0.5,3,CR,Shared
+W1T,825,Long term,Furnished,1.0,1.0,0.2,3,W,Shared
+SE16,825,Long term,Furnished,1.0,1.0,0.6,3,SE,Shared
+Unknown,825,Long term,Part furnished,1.0,3.0,0.9,3,Unknown,Flat
+N5,830,Long term,Furnished,1.0,1.0,0.2,3,N,Shared
+Unknown,830,Long term,Unknown,1.0,1.0,0.3,3,Unknown,House
+Unknown,830,Long term,Unknown,1.0,1.0,0.4,3,Unknown,House
+SE13,830,Long term,Furnished,1.0,2.0,0.5,3,SE,Shared
+Unknown,840,Long term,Part furnished,1.0,1.0,0.5,3,Unknown,Shared
+NW2,845,Long term,Furnished,1.0,6.0,0.5,3,NW,Shared
+Unknown,845,Long term,"Furnished or unfurnished, landlord is flexible",1.0,3.0,0.9,3,Unknown,Shared
+NW11,845,Long term,Furnished,1.0,2.0,0.7,3,NW,Shared
+KT2,846,Long term,Furnished,1.0,1.0,0.6,3,Other,Shared
+UB3,1500,Long term,Furnished,1.0,1.0,1.5,3,UB,Flat
+SE11,849,Long term,Furnished,1.0,1.0,0.3,3,SE,Shared
+N22,849,Long term,Furnished,1.0,2.0,0.4,3,N,Shared
+E1,849,Long term,Furnished,1.0,1.0,0.5,3,E,Shared
+W13,850,Long term,Unknown,1.0,2.0,0.6,3,W,Shared
+HA4,850,Long term,Furnished,1.0,1.0,0.6,3,HA,Shared
+CR0,850,Long term,Unfurnished,1.0,3.0,0.7,3,CR,House
+CR0,850,Long term,Furnished,1.0,2.0,0.1,3,CR,Shared
+Unknown,850,Long term,Furnished,1.0,1.0,1.2,3,Unknown,Shared
+UB5,850,Long term,Unknown,0.0,1.0,1.2,3,UB,Studio
+SW17,850,Long term,Furnished,1.0,2.0,0.5,3,SW,Shared
+SM5,850,Long term,Furnished,1.0,2.0,0.7,3,SM,Shared
+N11,850,Long term,Furnished,1.0,1.0,0.6,3,N,Flat
+SW17,850,Long term,Unknown,1.0,2.0,0.5,3,SW,Shared
+Unknown,850,Long term,Unknown,1.0,1.0,0.4,3,Unknown,Shared
+SE13,850,Long term,Furnished,1.0,2.0,0.5,3,SE,Shared
+NW10,850,Long term,Furnished,1.0,2.0,0.5,3,NW,Shared
+Unknown,850,Long term,Furnished,4.0,1.0,0.4,3,Unknown,Shared
+N17,2500,Long term,Furnished,2.0,2.0,0.4,3,N,Flat
+E4,850,Long term,Furnished,1.0,1.0,1.2,3,E,Shared
+KT1,850,Long term,Furnished,1.0,1.0,0.6,3,Other,Shared
+HA9,850,Long term,Furnished,1.0,1.0,0.6,3,HA,Shared
+E1W,850,Long term,Furnished,4.0,1.0,0.3,3,E,House
+NW4,850,Long term,Furnished,7.0,4.0,1.0,3,NW,House
+Unknown,850,Long term,Unfurnished,1.0,1.0,0.5,3,Unknown,Shared
+Unknown,850,Long term,Unknown,1.0,1.0,0.5,3,Unknown,House
+HA0,850,Long term,Furnished,1.0,1.0,0.3,2,HA,Shared
+SE8,850,Long term,Furnished,1.0,1.0,0.6,3,SE,Shared
+Unknown,850,Long term,Unfurnished,1.0,1.0,0.7,3,Unknown,Shared
+E3,850,Long term,Furnished,1.0,1.0,0.2,3,E,Shared
+SE13,850,Short term,Furnished,1.0,1.0,0.5,3,SE,Shared
+E1,850,Long term,Unknown,1.0,1.0,0.4,3,E,Shared
+SM5,850,Long term,Unknown,1.0,2.0,0.8,3,SM,Shared
+NW4,850,Long term,"Furnished or unfurnished, landlord is flexible",0.0,1.0,0.8,3,NW,Studio
+HA2,850,Long term,Furnished,1.0,4.0,0.7,3,HA,Shared
+SW20,850,Long term,Furnished,1.0,1.0,0.5,3,SW,Shared
+E6,850,Long term,Furnished,1.0,2.0,0.8,3,E,Shared
+W12,850,Long term,Furnished,1.0,1.0,0.3,3,W,Shared
+Unknown,850,Long term,Furnished,1.0,1.0,0.7,3,Unknown,Shared
+TW11,850,Long term,Unfurnished,1.0,4.0,0.6,3,TW,Shared
+SE16,850,Long term,Furnished,1.0,4.0,0.3,3,SE,Shared
+Unknown,850,Long term,Furnished,1.0,1.0,1.4,3,Unknown,Shared
+SE10,850,Long term,Furnished,1.0,2.0,0.5,3,SE,Shared
+TW3,850,Long term,Furnished,1.0,1.0,0.4,3,TW,Shared
+CR4,850,Long term,Furnished,1.0,3.0,0.6,3,CR,Shared
+E12,850,Long term,Furnished,1.0,1.0,0.5,3,E,Shared
+NW9,850,Long term,Furnished,1.0,1.0,0.7,3,NW,Shared
+Unknown,850,Long term,Furnished,3.0,1.0,0.4,3,Unknown,Shared
+Unknown,850,Long term,"Furnished or unfurnished, landlord is flexible",1.0,2.0,0.8,3,Unknown,Shared
+Unknown,850,Long term,Unknown,1.0,1.0,0.4,3,Unknown,Shared
+E1W,850,Long term,Furnished,1.0,2.0,0.4,3,E,Shared
+NW2,855,Long term,Furnished,1.0,2.0,0.5,3,NW,Shared
+SW17,860,Long term,Furnished,1.0,1.0,0.6,3,SW,Shared
+W1T,865,Long term,Furnished,1.0,1.0,0.2,3,W,Shared
+SW8,3100,Long term,Furnished,2.0,2.0,0.3,3,SW,Flat
+SE6,867,Long term,Furnished,0.0,1.0,0.3,3,SE,Studio
+SM4,870,Long term,Furnished,1.0,1.0,0.6,3,SM,Shared
+Unknown,875,Long term,Furnished,1.0,1.0,0.8,3,Unknown,Shared
+E1W,875,Long term,Unknown,1.0,1.0,0.5,3,E,Shared
+N8,875,Long term,"Furnished or unfurnished, landlord is flexible",0.0,1.0,0.4,3,N,Studio
+WD6,875,Long term,Unfurnished,0.0,1.0,2.0,3,WD,Studio
+E12,875,Long term,Furnished,1.0,2.0,0.4,3,E,Shared
+UB5,875,Long term,Furnished,1.0,6.0,0.9,3,UB,Shared
+E11,875,Long term,Furnished,0.0,1.0,0.5,3,E,Studio
+E14,875,Long term,Unknown,1.0,1.0,0.7,3,E,Shared
+UB3,875,Long term,Furnished,1.0,1.0,1.5,3,UB,Shared
+SW16,875,Long term,Furnished,1.0,1.0,0.5,3,SW,Shared
+W9,875,Long term,Furnished,1.0,2.0,0.3,3,W,Shared
+Unknown,875,Long term,Furnished,0.0,1.0,0.5,3,Unknown,Studio
+HA8,875,Long term,Furnished,1.0,1.0,0.6,3,HA,Shared
+HA2,875,Long term,"Furnished or unfurnished, landlord is flexible",1.0,2.0,0.7,3,HA,Shared
+Unknown,876,Long term,Unknown,1.0,1.0,0.4,3,Unknown,House
+SE1,877,Long term,Furnished,1.0,2.0,0.8,3,SE,Shared
+SW9,877,Long term,Furnished,1.0,2.0,0.6,3,SW,Shared
+HA2,890,Long term,Furnished,1.0,6.0,0.7,3,HA,Shared
+Unknown,3465,Long term,Furnished,3.0,2.0,0.4,3,Unknown,Flat
+SW16,890,Long term,Furnished,1.0,2.0,0.6,3,SW,Shared
+TW7,890,Long term,Furnished,1.0,6.0,0.4,3,TW,Shared
+E14,893,Long term,Part furnished,1.0,1.0,0.3,3,E,Shared
+N4,895,Long term,Furnished,1.0,1.0,0.4,3,N,Shared
+NW9,895,Long term,Furnished,0.0,1.0,0.8,3,NW,Studio
+TW3,895,Long term,Furnished,1.0,1.0,0.4,3,TW,Shared
+N4,895,Long term,Furnished,1.0,1.0,0.4,3,N,House
+SM4,895,Long term,Furnished,1.0,2.0,0.3,3,SM,Shared
+SE15,899,Long term,Furnished,1.0,3.0,0.6,3,SE,Shared
+E10,900,Long term,"Furnished or unfurnished, landlord is flexible",1.0,1.0,0.7,3,E,Shared
+SE15,900,Long term,Unfurnished,1.0,2.0,0.7,3,SE,Shared
+TW4,900,Long term,Furnished,1.0,1.0,0.8,3,TW,Shared
+SE13,900,Long term,Unfurnished,1.0,1.0,0.7,3,SE,House
+SE13,900,Long term,Unfurnished,1.0,1.0,0.7,3,SE,House
+BR3,900,Long term,Unfurnished,0.0,1.0,0.4,3,BR,Studio
+SW2,900,Long term,Unknown,2.0,1.0,0.9,3,SW,Shared
+N19,900,Long term,Furnished,1.0,1.0,0.4,3,N,Shared
+Unknown,900,Long term,Unfurnished,0.0,1.0,0.9,3,Unknown,Studio
+Unknown,900,Long term,Furnished,1.0,1.0,0.8,3,Unknown,Shared
+NW1,10375,Long term,Furnished,4.0,1.0,0.3,3,NW,Flat
+Unknown,900,Long term,Furnished,1.0,1.0,0.4,3,Unknown,Flat
+SM1,900,Long term,Furnished,1.0,1.0,0.5,3,SM,Shared
+E15,900,Long term,Furnished,1.0,1.0,0.6,3,E,Shared
+NW10,900,Long term,Unfurnished,1.0,2.0,0.7,3,NW,Shared
+TW5,900,Long term,Furnished,1.0,1.0,0.7,3,TW,Shared
+Unknown,900,Long term,Unfurnished,1.0,1.0,0.4,3,Unknown,Shared
+SE4,900,Long term,Unfurnished,1.0,1.0,0.5,3,SE,Shared
+Unknown,900,Long term,Unfurnished,1.0,1.0,0.5,3,Unknown,Shared
+N4,900,Long term,Part furnished,1.0,1.0,0.4,3,N,Shared
+Unknown,900,Long term,Unknown,1.0,1.0,0.4,3,Unknown,Shared
+EC1V,900,Long term,Furnished,1.0,1.0,0.4,3,EC,Shared
+N19,900,Long term,Furnished,1.0,3.0,0.4,3,N,Shared
+SE25,900,Long term,Furnished,1.0,2.0,0.5,3,SE,Shared
+Unknown,900,Long term,Unknown,1.0,1.0,0.9,3,Unknown,Shared
+Unknown,900,Long term,Furnished,0.0,1.0,0.9,3,Unknown,Studio
+SE8,900,Long term,Furnished,1.0,2.0,0.8,3,SE,Shared
+SE11,900,Long term,Part furnished,1.0,1.0,0.5,3,SE,Shared
+E10,900,Long term,Furnished,1.0,1.0,0.7,3,E,Shared
+SE13,900,Long term,Unfurnished,6.0,6.0,0.7,3,SE,House
+E17,900,Long term,Furnished,1.0,2.0,1.0,3,E,Shared
+TW3,900,Long term,Furnished,1.0,1.0,0.4,3,TW,Shared
+E14,900,Long term,Furnished,1.0,2.0,0.4,3,E,Shared
+SE13,900,Long term,Part furnished,1.0,1.0,0.7,3,SE,House
+Unknown,900,Long term,Furnished,1.0,1.0,0.9,3,Unknown,Shared
+SM4,900,Long term,Furnished,1.0,2.0,0.6,3,SM,Shared
+W13,900,Short term,Furnished,1.0,1.0,0.6,3,W,Shared
+N18,900,Long term,Furnished,1.0,4.0,0.9,3,N,Shared
+Unknown,900,Long term,"Furnished or unfurnished, landlord is flexible",0.0,1.0,0.4,3,Unknown,Studio
+NW9,900,Long term,"Furnished or unfurnished, landlord is flexible",1.0,1.0,0.6,3,NW,Shared
+CR0,900,Long term,Furnished,1.0,1.0,0.2,3,CR,Shared
+SW7,6478,Long term,Unfurnished,2.0,2.0,0.4,3,SW,Flat
+SW5,1100,Long term,Furnished,1.0,2.0,0.4,3,SW,Shared
+W8,1105,Long term,Furnished,0.0,1.0,0.4,3,W,Studio
+SW5,1170,Long term,Furnished,0.0,1.0,0.4,3,SW,Studio
+W8,1235,Long term,Furnished,0.0,1.0,0.4,3,W,Studio
+SW5,1250,Long term,Furnished,0.0,1.0,0.3,3,SW,Studio
+SW5,1300,Long term,Furnished,0.0,1.0,0.3,3,SW,Studio
+SW5,1300,Long term,Furnished,0.0,1.0,0.4,3,SW,Studio
+Unknown,1300,Long term,Furnished,0.0,1.0,0.3,3,Unknown,Studio
+SW5,1300,Long term,Unknown,0.0,1.0,0.4,3,SW,Studio
+SW5,1300,Long term,Furnished,0.0,1.0,0.3,3,SW,Studio
+SW5,1343,Long term,Furnished,0.0,1.0,0.3,3,SW,Studio
+Unknown,1343,Long term,Unknown,0.0,1.0,0.4,3,Unknown,Studio
+Unknown,1387,Long term,Unknown,1.0,1.0,0.4,3,Unknown,House
+W8,1409,Long term,Part furnished,0.0,1.0,0.5,3,W,Studio
+Unknown,1430,Long term,Unknown,1.0,1.0,0.4,3,Unknown,House
+W14,1430,Long term,Furnished,0.0,1.0,0.3,3,W,Studio
+SW5,1430,Long term,Furnished,0.0,1.0,0.4,3,SW,Studio
+W8,1452,Long term,Furnished,0.0,1.0,0.3,3,W,Studio
+SW5,1473,Long term,Furnished,0.0,1.0,0.4,3,SW,Studio
+W8,1473,Long term,Furnished,0.0,1.0,0.4,3,W,Studio
+SW7,1473,Long term,Furnished,0.0,1.0,0.4,3,SW,Studio
+SW7,3250,Long term,Furnished,1.0,1.0,0.4,3,SW,Flat
+Unknown,1516,Long term,Unknown,1.0,1.0,0.4,3,Unknown,House
+SW5,1517,Long term,Furnished,0.0,1.0,0.4,3,SW,Studio
+W8,1517,Long term,Furnished,0.0,1.0,0.3,3,W,Studio
+Unknown,1517,Long term,Unknown,0.0,1.0,0.3,3,Unknown,Studio
+W14,1517,Long term,Furnished,0.0,1.0,0.4,3,W,Studio
+SW7,1517,Long term,Part furnished,0.0,1.0,0.4,3,SW,Studio
+SW5,1517,Long term,Furnished,0.0,1.0,0.4,3,SW,Studio
+SW5,1517,Long term,Furnished,0.0,1.0,0.3,3,SW,Studio
+Unknown,1525,Long term,Furnished,0.0,1.0,0.3,3,Unknown,Studio
+Unknown,1547,Long term,Furnished,0.0,1.0,0.4,3,Unknown,Studio
+Unknown,1560,Long term,Furnished,0.0,1.0,0.3,3,Unknown,Studio
+Unknown,1560,Long term,Unknown,1.0,1.0,0.3,3,Unknown,House
+Unknown,1560,Long term,Unknown,1.0,1.0,0.4,3,Unknown,House
+Unknown,4250,Long term,Furnished,1.0,1.0,0.3,3,Unknown,Flat
+W8,1582,Long term,Furnished,0.0,1.0,0.4,3,W,Studio
+W8,1582,Long term,Furnished,0.0,1.0,0.5,3,W,Studio
+Unknown,1582,Long term,Furnished,1.0,1.0,0.4,3,Unknown,Flat
+SW5,1582,Long term,Furnished,1.0,1.0,0.3,3,SW,Flat
+Unknown,1599,Long term,Furnished,0.0,1.0,0.3,3,Unknown,Studio
+Unknown,1600,Long term,Furnished,1.0,1.0,0.4,3,Unknown,Flat
+SW5,1600,Long term,Furnished,0.0,1.0,0.3,3,SW,Studio
+W8,1603,Long term,Furnished,0.0,1.0,0.4,3,W,Studio
+Unknown,1625,Long term,Unknown,1.0,1.0,0.4,3,Unknown,House
+SW5,1625,Long term,Furnished,0.0,1.0,0.4,3,SW,Studio
+SW7,1625,Long term,Furnished,0.0,1.0,0.4,3,SW,Studio
+SW5,1625,Long term,Furnished,1.0,1.0,0.4,3,SW,Flat
+SW5,1625,Long term,Furnished,0.0,1.0,0.4,3,SW,Studio
+W8,1625,Long term,Furnished,0.0,1.0,0.5,3,W,Studio
+W8,1647,Long term,Part furnished,0.0,1.0,0.5,3,W,Studio
+SW5,1647,Long term,Furnished,0.0,1.0,0.3,3,SW,Studio
+W8,1660,Long term,Part furnished,0.0,1.0,0.3,3,W,Studio
+Unknown,1668,Long term,Unknown,1.0,1.0,0.4,3,Unknown,House
+Unknown,1673,Long term,Furnished,1.0,1.0,0.4,3,Unknown,Flat
+W14,1690,Long term,Furnished,0.0,1.0,0.4,3,W,Studio
+SW5,1699,Long term,Furnished,0.0,1.0,0.3,3,SW,Studio
+SW5,1699,Long term,Furnished,0.0,1.0,0.3,3,SW,Studio
+SW5,1699,Long term,Furnished,0.0,1.0,0.3,3,SW,Studio
+SW5,1699,Long term,Furnished,0.0,1.0,0.3,3,SW,Studio
+SW5,1699,Long term,Furnished,0.0,1.0,0.3,3,SW,Studio
+SW5,1699,Long term,Furnished,0.0,1.0,0.3,3,SW,Studio
+SW5,1699,Long term,Furnished,0.0,1.0,0.3,3,SW,Studio
+SW5,1699,Long term,Furnished,0.0,1.0,0.3,3,SW,Studio
+SW5,1712,Long term,Furnished,0.0,1.0,0.3,3,SW,Studio
+Unknown,1712,Long term,Unknown,1.0,1.0,0.3,3,Unknown,House
+Unknown,1712,Long term,Furnished,0.0,1.0,0.3,3,Unknown,Studio
+SW5,1712,Long term,Furnished,0.0,1.0,0.4,3,SW,Studio
+SW7,10833,Long term,"Furnished or unfurnished, landlord is flexible",4.0,3.0,0.5,3,SW,House
+Unknown,1712,Long term,Unknown,1.0,1.0,0.4,3,Unknown,House
+Unknown,1712,Long term,Furnished,1.0,1.0,0.3,3,Unknown,Flat
+SW7,1712,Long term,Furnished,0.0,1.0,0.4,3,SW,Studio
+SW5,1712,Long term,Furnished,1.0,1.0,0.3,3,SW,Flat
+Unknown,1712,Long term,Furnished,0.0,1.0,0.4,3,Unknown,Studio
+SW5,1712,Long term,Furnished,0.0,1.0,0.3,3,SW,Studio
+Unknown,1729,Long term,Furnished,1.0,1.0,0.3,3,Unknown,Flat
+W14,1730,Long term,Furnished,1.0,1.0,0.4,3,W,Flat
+Unknown,1733,Long term,Unknown,1.0,1.0,0.4,3,Unknown,House
+Unknown,1746,Long term,Furnished,1.0,1.0,0.4,3,Unknown,Flat
+Unknown,1746,Long term,Furnished,1.0,1.0,0.4,3,Unknown,Flat
+W14,1750,Long term,Furnished,0.0,1.0,0.4,3,W,Studio
+Unknown,1750,Long term,Part furnished,1.0,1.0,0.4,3,Unknown,Flat
+SW5,1750,Long term,Furnished,0.0,1.0,0.3,3,SW,Studio
+Unknown,1777,Long term,Furnished,0.0,1.0,0.6,3,Unknown,Studio
+SW5,1798,Long term,Furnished,0.0,1.0,0.4,3,SW,Studio
+Unknown,1798,Long term,Furnished,1.0,1.0,0.4,3,Unknown,Flat
+W14,1798,Long term,Furnished,1.0,1.0,0.4,3,W,Flat
+W8,8017,Long term,Unfurnished,3.0,2.0,0.4,3,W,Flat
+SW5,1799,Long term,Furnished,1.0,1.0,0.3,3,SW,Flat
+W8,1800,Long term,Furnished,0.0,1.0,0.4,3,W,Studio
+SW5,1820,Long term,Furnished,0.0,1.0,0.3,3,SW,Studio
+Unknown,1820,Long term,Unknown,1.0,1.0,0.3,3,Unknown,House
+SW7,1820,Long term,Furnished,1.0,1.0,0.4,3,SW,Flat
+W8,1820,Long term,Furnished,1.0,1.0,0.4,3,W,Flat
+SW5,1820,Long term,Furnished,0.0,1.0,0.4,3,SW,Studio
+SW5,1842,Long term,Furnished,0.0,1.0,0.3,3,SW,Studio
+SW7,1842,Long term,Furnished,1.0,1.0,0.4,3,SW,Flat
+SW7,1842,Long term,Part furnished,0.0,1.0,0.4,3,SW,Studio
+SW5,1850,Long term,Furnished,0.0,1.0,0.3,3,SW,Studio
+Unknown,1863,Long term,Unknown,1.0,1.0,0.3,3,Unknown,House
+SW7,5521,Long term,Furnished,2.0,2.0,0.3,3,SW,Flat
+SW5,1863,Long term,Furnished,0.0,1.0,0.3,3,SW,Studio
+SW7,1863,Long term,Furnished,1.0,1.0,0.4,3,SW,Flat
+SW5,1885,Long term,Furnished,0.0,1.0,0.4,3,SW,Studio
+W8,1900,Long term,Furnished,1.0,1.0,0.4,3,W,Flat
+SW5,1950,Long term,Furnished,1.0,1.0,0.4,3,SW,Flat
+SW5,1950,Long term,Furnished,1.0,1.0,0.3,3,SW,Flat
+SW5,1950,Long term,Furnished,0.0,1.0,0.3,3,SW,Studio
+Unknown,1950,Long term,Furnished,1.0,1.0,0.4,3,Unknown,Flat
+Unknown,1950,Long term,Part furnished,1.0,1.0,0.4,3,Unknown,Flat
+Unknown,1950,Long term,Furnished,1.0,1.0,0.4,3,Unknown,Flat
+SW5,1950,Long term,Furnished,1.0,1.0,0.4,3,SW,Flat
+Unknown,1950,Long term,Unknown,0.0,1.0,0.3,3,Unknown,Studio
+SW5,1950,Long term,Unknown,1.0,1.0,0.3,3,SW,Flat
+SW5,1950,Long term,Furnished,1.0,1.0,0.3,3,SW,Flat
+SW5,1950,Long term,Part furnished,1.0,1.0,0.4,3,SW,Flat
+SW5,1950,Long term,Furnished,0.0,1.0,0.3,3,SW,Studio
+SW5,1950,Long term,Furnished,1.0,1.0,0.3,3,SW,Flat
+SW5,1950,Long term,Furnished,0.0,1.0,0.3,3,SW,Studio
+SW7,1950,Long term,Furnished,0.0,1.0,0.3,3,SW,Studio
+SW7,1950,Long term,Furnished,0.0,1.0,0.4,3,SW,Studio
+Unknown,4030,Long term,Furnished,2.0,1.0,0.4,3,Unknown,Flat
+SW5,1950,Long term,Furnished,1.0,1.0,0.3,3,SW,Flat
+SW5,1950,Long term,Furnished,1.0,1.0,0.3,3,SW,Flat
+SW5,1993,Long term,Furnished,0.0,1.0,0.3,3,SW,Studio
+W14,1993,Long term,Unknown,1.0,1.0,0.4,3,W,Flat
+SW5,1993,Long term,Part furnished,1.0,1.0,0.3,3,SW,Flat
+Unknown,1993,Long term,Unknown,1.0,1.0,0.4,3,Unknown,Flat
+W14,1993,Long term,Furnished,1.0,1.0,0.4,3,W,Flat
+SW5,1993,Long term,Unknown,1.0,1.0,0.4,3,SW,Flat
+W8,1994,Long term,Furnished,1.0,1.0,0.4,3,W,Flat
+SW7,1994,Long term,Furnished,0.0,1.0,0.4,3,SW,Studio
+SW5,1995,Long term,Unknown,1.0,1.0,0.3,3,SW,Flat
+SW5,1998,Long term,Unknown,1.0,1.0,0.4,3,SW,Flat
+SW5,1998,Long term,Furnished,1.0,1.0,0.3,3,SW,Flat
+Unknown,1998,Long term,Unknown,1.0,1.0,0.3,3,Unknown,Flat
+W8,1998,Long term,Unknown,1.0,1.0,0.4,3,W,Flat
+Unknown,2000,Long term,Furnished,1.0,1.0,0.3,3,Unknown,Flat
+W14,2000,Long term,"Furnished or unfurnished, landlord is flexible",2.0,1.0,0.4,3,W,Flat
+W8,2000,Long term,Furnished,0.0,1.0,0.4,3,W,Studio
+SW3,9317,Long term,Furnished,2.0,2.0,0.5,3,SW,Flat
+SW5,2000,Long term,Furnished,1.0,1.0,0.3,3,SW,Flat
+SW5,2002,Long term,Furnished,1.0,1.0,0.3,3,SW,Flat
+W8,2002,Long term,Furnished,0.0,1.0,0.4,3,W,Studio
+W8,2050,Long term,Furnished,0.0,1.0,0.3,3,W,Studio
+Unknown,2058,Long term,Furnished,1.0,1.0,0.3,3,Unknown,Flat
+W8,2058,Long term,Furnished,2.0,1.0,0.4,3,W,Flat
+W8,2059,Long term,Furnished,1.0,1.0,0.5,3,W,Flat
+SW5,2059,Long term,Furnished,1.0,1.0,0.3,3,SW,Flat
+SW7,2059,Long term,Furnished,0.0,1.0,0.4,3,SW,Studio
+SW5,2059,Long term,Furnished,0.0,1.0,0.3,3,SW,Studio
+SW7,2059,Long term,Furnished,1.0,1.0,0.4,3,SW,Flat
+SW5,2059,Long term,Furnished,0.0,1.0,0.3,3,SW,Studio
+SW5,2059,Long term,Furnished,2.0,1.0,0.3,3,SW,Flat
+SW7,2059,Long term,Furnished,0.0,1.0,0.4,3,SW,Studio
+SW5,2080,Long term,Furnished,0.0,1.0,0.3,3,SW,Studio
+W8,2080,Long term,Unknown,1.0,1.0,0.4,3,W,Flat
+SW5,2080,Short term,Furnished,0.0,1.0,0.3,3,SW,Studio
+SW5,2081,Long term,Furnished,0.0,1.0,0.3,3,SW,Studio
+W14,2097,Long term,Furnished,2.0,1.0,0.4,3,W,Flat
+W14,2100,Long term,Furnished,2.0,1.0,0.4,3,W,Flat
+W8,2100,Long term,Furnished,1.0,1.0,0.4,3,W,Flat
+W8,2100,Long term,Furnished,1.0,1.0,0.3,3,W,Flat
+W8,9945,Long term,Furnished,3.0,3.0,0.4,3,W,Flat
+SW7,2102,Long term,Furnished,1.0,1.0,0.3,3,SW,Flat
+SW5,2123,Long term,Furnished,0.0,1.0,0.3,3,SW,Studio
+SW5,2123,Long term,Furnished,0.0,1.0,0.3,3,SW,Studio
+Unknown,2123,Long term,Unknown,1.0,1.0,0.3,3,Unknown,House
+SW5,2145,Long term,Furnished,0.0,1.0,0.3,3,SW,Studio
+SW5,2145,Long term,Furnished,1.0,1.0,0.3,3,SW,Flat
+Unknown,2145,Long term,Unknown,1.0,1.0,0.4,3,Unknown,Flat
+Unknown,2145,Long term,"Furnished or unfurnished, landlord is flexible",1.0,1.0,0.4,3,Unknown,Flat
+Unknown,2145,Long term,Furnished,1.0,1.0,0.3,3,Unknown,Flat
+SW7,2145,Long term,Furnished,0.0,1.0,0.4,3,SW,Studio
+Unknown,2145,Long term,Furnished,1.0,1.0,0.3,3,Unknown,Flat
+Unknown,2145,Long term,Unknown,1.0,1.0,0.3,3,Unknown,Flat
+W8,2145,Long term,Part furnished,1.0,1.0,0.3,3,W,Flat
+SW5,2150,Long term,Furnished,1.0,1.0,0.3,3,SW,Flat
+Unknown,2167,Long term,Furnished,1.0,1.0,0.4,3,Unknown,Flat
+SW5,2167,Long term,Furnished,1.0,1.0,0.3,3,SW,Flat
+W8,2167,Long term,Furnished,0.0,1.0,0.4,3,W,Studio
+SW7,2167,Long term,Furnished,0.0,1.0,0.4,3,SW,Studio
+SW5,2197,Long term,Furnished,1.0,1.0,0.3,3,SW,Flat
+Unknown,2197,Long term,Furnished,1.0,1.0,0.3,3,Unknown,Flat
+SW5,2197,Long term,Furnished,1.0,1.0,0.3,3,SW,Flat
+W14,2200,Long term,Furnished,0.0,1.0,0.4,3,W,Studio
+Unknown,2200,Long term,Furnished,0.0,1.0,0.3,3,Unknown,Studio
+W8,2200,Long term,Furnished,1.0,1.0,0.3,3,W,Flat
+Unknown,2210,Long term,Furnished,1.0,1.0,0.3,3,Unknown,Flat
+Unknown,2210,Long term,Furnished,0.0,1.0,0.3,3,Unknown,Studio
+W8,2210,Long term,Furnished,0.0,1.0,0.4,3,W,Studio
+Unknown,2249,Long term,Furnished,1.0,1.0,0.3,3,Unknown,Flat
+Unknown,2249,Long term,Furnished,2.0,1.0,0.3,3,Unknown,Flat
+SW5,2250,Long term,Furnished,1.0,1.0,0.3,3,SW,Flat
+W14,2250,Short term,Furnished,1.0,1.0,0.4,3,W,Flat
+W14,2250,Long term,Unfurnished,1.0,1.0,0.4,3,W,Flat
+W14,2250,Long term,Furnished,1.0,1.0,0.4,3,W,Flat
+W14,2253,Long term,Furnished,3.0,1.0,0.4,3,W,Flat
+W14,2253,Long term,Furnished,1.0,1.0,0.4,3,W,Flat
+SW5,2275,Long term,Furnished,0.0,1.0,0.4,3,SW,Studio
+W14,2275,Long term,Furnished,2.0,1.0,0.4,3,W,Flat
+Unknown,2275,Long term,Unknown,1.0,1.0,0.4,3,Unknown,House
+SW5,2275,Long term,Furnished,1.0,1.0,0.3,3,SW,Flat
+Unknown,2275,Long term,Part furnished,2.0,1.0,0.4,3,Unknown,Flat
+SW5,2275,Long term,Furnished,1.0,1.0,0.4,3,SW,Flat
+SW5,2275,Long term,Furnished,1.0,1.0,0.4,3,SW,Flat
+Unknown,2275,Long term,Unknown,1.0,1.0,0.3,3,Unknown,House
+SW5,2275,Long term,Unknown,1.0,1.0,0.3,3,SW,Flat
+Unknown,2275,Long term,Unknown,1.0,1.0,0.3,3,Unknown,Flat
+SW5,2275,Long term,Furnished,0.0,1.0,0.4,3,SW,Studio
+SW7,2275,Long term,Furnished,1.0,1.0,0.4,3,SW,Flat
+W8,2275,Long term,Furnished,0.0,1.0,0.4,3,W,Studio
+SW7,2297,Long term,Furnished,0.0,1.0,0.3,3,SW,Studio
+SW7,2297,Long term,Furnished,0.0,1.0,0.3,3,SW,Studio
+W14,2297,Long term,Furnished,2.0,1.0,0.4,3,W,Flat
+W14,2297,Long term,Furnished,1.0,1.0,0.4,3,W,Flat
+W14,2319,Long term,Part furnished,2.0,1.0,0.4,3,W,Flat
+SW5,2340,Long term,Furnished,2.0,1.0,0.3,3,SW,Flat
+W8,2340,Short term,Unknown,0.0,1.0,0.5,3,W,Studio
+SW7,2349,Long term,Furnished,1.0,1.0,0.4,3,SW,Flat
+W8,2362,Long term,Unknown,1.0,1.0,0.4,3,W,Flat
+SW7,2383,Long term,Furnished,1.0,1.0,0.3,3,SW,Flat
+SW7,2383,Long term,Part furnished,1.0,1.0,0.4,3,SW,Flat
+Unknown,2383,Long term,Unfurnished,2.0,1.0,0.4,3,Unknown,Flat
+W14,2383,Long term,Furnished,1.0,1.0,0.4,3,W,Flat
+W14,2383,Long term,Furnished,1.0,1.0,0.4,3,W,Flat
+Unknown,2383,Long term,Furnished,0.0,1.0,0.3,3,Unknown,Studio
+Unknown,2383,Long term,Furnished,1.0,1.0,0.4,3,Unknown,Flat
+Unknown,2383,Long term,Furnished,1.0,1.0,0.4,3,Unknown,Flat
+W14,2383,Long term,Furnished,1.0,1.0,0.4,3,W,Flat
+SW5,2384,Long term,Furnished,1.0,1.0,0.3,3,SW,Flat
+SW7,2384,Short term,Unknown,0.0,1.0,0.4,3,SW,Studio
+SW5,2384,Long term,Furnished,1.0,1.0,0.4,3,SW,Flat
+W14,2390,Long term,Furnished,1.0,1.0,0.4,3,W,Flat
+W8,2400,Long term,Furnished,2.0,1.0,0.3,3,W,Flat
+SW5,2470,Long term,Furnished,1.0,1.0,0.3,3,SW,Flat
+Unknown,2470,Long term,Furnished,1.0,1.0,0.4,3,Unknown,Flat
+SW5,2470,Long term,Furnished,1.0,1.0,0.4,3,SW,Flat
+Unknown,2492,Long term,Furnished,1.0,1.0,0.3,3,Unknown,Flat
+SW7,2492,Long term,Furnished,1.0,1.0,0.3,3,SW,Flat
+SW7,2492,Long term,Furnished,1.0,1.0,0.3,3,SW,Flat
+SW7,2492,Long term,Part furnished,1.0,1.0,0.4,3,SW,Flat
+SW5,2492,Long term,Furnished,1.0,1.0,0.3,3,SW,Flat
+SW7,2492,Long term,Furnished,1.0,1.0,0.4,3,SW,Flat
+SW7,2492,Long term,Furnished,1.0,1.0,0.4,3,SW,Flat
+SW5,2492,Long term,Furnished,1.0,1.0,0.3,3,SW,Flat
+SW5,3500,Long term,Furnished,3.0,2.0,0.3,3,SW,Flat
+SW5,2496,Long term,Unknown,1.0,1.0,0.3,3,SW,Flat
+Unknown,2496,Long term,Furnished,1.0,2.0,0.3,3,Unknown,Flat
+Unknown,2499,Long term,Furnished,2.0,1.0,0.4,3,Unknown,Flat
+SW5,2500,Long term,Part furnished,1.0,1.0,0.3,3,SW,Flat
+SW10,2500,Long term,Furnished,0.0,1.0,0.3,3,SW,Studio
+SW10,2500,Long term,Furnished,0.0,1.0,0.3,3,SW,Studio
+SW5,2500,Long term,Furnished,2.0,1.0,0.4,3,SW,Flat
+Unknown,2500,Long term,Furnished,1.0,1.0,0.4,3,Unknown,Flat
+W14,2500,Long term,Unknown,2.0,1.0,0.4,3,W,Flat
+Unknown,2500,Long term,Furnished,2.0,1.0,0.4,3,Unknown,Flat
+Unknown,2500,Long term,Furnished,2.0,1.0,0.4,3,Unknown,Flat
+Unknown,2500,Long term,Furnished,1.0,1.0,0.3,3,Unknown,Flat
+Unknown,2500,Long term,Furnished,2.0,1.0,0.4,3,Unknown,Flat
+SW7,2578,Long term,Furnished,0.0,1.0,0.4,3,SW,Studio
+W8,2578,Long term,Furnished,1.0,1.0,0.3,3,W,Flat
+SW5,2578,Long term,Furnished,0.0,1.0,0.3,3,SW,Studio
+Unknown,2578,Long term,Furnished,1.0,1.0,0.4,3,Unknown,Flat
+Unknown,3720,Long term,Furnished,1.0,1.0,0.5,3,Unknown,Flat
+SW5,2578,Long term,Furnished,1.0,1.0,0.3,3,SW,Flat
+SW7,2578,Long term,Furnished,1.0,1.0,0.4,3,SW,Flat
+SW5,2579,Long term,Part furnished,1.0,1.0,0.4,3,SW,Flat
+SW5,2600,Long term,Furnished,1.0,1.0,0.3,3,SW,Flat
+W14,2600,Long term,Unfurnished,2.0,1.0,0.4,3,W,Flat
+W8,2600,Short term,Unknown,0.0,1.0,0.3,3,W,Studio
+W8,2600,Long term,"Furnished or unfurnished, landlord is flexible",0.0,1.0,0.4,3,W,Studio
+SW10,2600,Long term,Furnished,1.0,1.0,0.3,3,SW,Flat
+W8,2600,Long term,Furnished,1.0,1.0,0.4,3,W,Flat
+W8,2600,Long term,Furnished,1.0,1.0,0.3,3,W,Flat
+Unknown,2600,Long term,Furnished,1.0,1.0,0.3,3,Unknown,Flat
+SW7,2600,Long term,Furnished,2.0,2.0,0.4,3,SW,Flat
+W8,2600,Long term,Furnished,1.0,1.0,0.4,3,W,Flat
+SW7,2600,Long term,Furnished,1.0,1.0,0.5,3,SW,Flat
+Unknown,2600,Long term,Unknown,2.0,1.0,0.4,3,Unknown,Flat
+SW5,2600,Long term,Furnished,1.0,1.0,0.4,3,SW,Flat
+SW5,2600,Long term,Furnished,1.0,1.0,0.3,3,SW,Flat
+Unknown,2600,Long term,Furnished,1.0,1.0,0.4,3,Unknown,Flat
+Unknown,2600,Long term,Furnished,1.0,1.0,0.4,3,Unknown,Flat
+Unknown,2600,Long term,Unknown,2.0,1.0,0.4,3,Unknown,Flat
+W8,2600,Short term,Unknown,0.0,1.0,0.3,3,W,Studio
+SW7,5590,Long term,Part furnished,3.0,3.0,0.5,3,SW,Flat
+Unknown,2600,Long term,Unknown,2.0,2.0,0.3,3,Unknown,Flat
+W8,2600,Short term,Unknown,0.0,1.0,0.4,3,W,Studio
+SW7,2600,Long term,Furnished,1.0,1.0,0.4,3,SW,Flat
+SW5,2600,Short term,Unknown,0.0,1.0,0.4,3,SW,Studio
+SW7,2600,Long term,Furnished,1.0,1.0,0.4,3,SW,Flat
+W8,2600,Long term,Unfurnished,2.0,1.0,0.4,3,W,Flat
+SW10,2650,Long term,Furnished,0.0,1.0,0.3,3,SW,Studio
+SW7,2650,Long term,Part furnished,2.0,1.0,0.3,3,SW,Flat
+SW7,2665,Long term,Furnished,1.0,1.0,0.4,3,SW,Flat
+Unknown,2670,Long term,Furnished,1.0,1.0,0.4,3,Unknown,Flat
+Unknown,2700,Long term,Furnished,2.0,2.0,0.4,3,Unknown,Flat
+W14,2700,Long term,Furnished,2.0,2.0,0.4,3,W,Flat
+SW5,2700,Long term,Furnished,2.0,1.0,0.3,3,SW,Flat
+Unknown,2700,Long term,Furnished,2.0,2.0,0.4,3,Unknown,Flat
+W8,2700,Long term,"Furnished or unfurnished, landlord is flexible",2.0,1.0,0.4,3,W,Flat
+W14,2700,Long term,"Furnished or unfurnished, landlord is flexible",2.0,1.0,0.4,3,W,Flat
+Unknown,2700,Long term,Unknown,2.0,2.0,0.4,3,Unknown,Flat
+Unknown,2700,Long term,Furnished,2.0,2.0,0.4,3,Unknown,Flat
+SW5,2700,Long term,Furnished,2.0,1.0,0.3,3,SW,Flat
+SW7,2708,Long term,Furnished,1.0,1.0,0.4,3,SW,Flat
+SW5,2708,Long term,"Furnished or unfurnished, landlord is flexible",2.0,1.0,0.3,3,SW,Flat
+SW7,10400,Long term,Furnished,1.0,1.0,0.5,3,SW,Flat
+Unknown,2708,Long term,Furnished,1.0,1.0,0.4,3,Unknown,Flat
+W8,2708,Long term,Unfurnished,1.0,1.0,0.5,3,W,Flat
+W8,2708,Long term,Furnished,1.0,1.0,0.3,3,W,Flat
+W14,2709,Long term,Furnished,2.0,2.0,0.4,3,W,Flat
+SW7,2709,Long term,Furnished,1.0,1.0,0.3,3,SW,Flat
+W8,2709,Long term,Furnished,1.0,1.0,0.3,3,W,Flat
+W2,2730,Short term,Furnished,1.0,1.0,0.3,3,W,Flat
+W8,2730,Long term,Furnished,2.0,1.0,0.3,3,W,Flat
+SW5,2747,Long term,Unknown,2.0,1.0,0.3,3,SW,Flat
+W8,2747,Long term,Unfurnished,1.0,1.0,0.3,3,W,House
+W14,2747,Long term,Unfurnished,1.0,1.0,0.4,3,W,Flat
+Unknown,2747,Long term,Unknown,1.0,1.0,0.3,3,Unknown,Flat
+W14,2750,Long term,Furnished,2.0,2.0,0.4,3,W,Flat
+W8,2750,Long term,Furnished,1.0,1.0,0.4,3,W,Flat
+W14,2750,Long term,Unfurnished,1.0,1.0,0.4,3,W,Flat
+W8,2750,Long term,Furnished,1.0,1.0,0.4,3,W,Flat
+W14,2750,Long term,Unfurnished,1.0,1.0,0.4,3,W,Flat
+Unknown,2752,Long term,"Furnished or unfurnished, landlord is flexible",2.0,1.0,0.4,3,Unknown,Flat
+W8,2752,Long term,"Furnished or unfurnished, landlord is flexible",1.0,1.0,0.5,3,W,Flat
+W14,2795,Long term,Furnished,1.0,1.0,0.4,3,W,Flat
+W14,2795,Long term,Furnished,2.0,2.0,0.4,3,W,Flat
+W14,2800,Long term,Furnished,2.0,1.0,0.4,3,W,Flat
+Unknown,2817,Long term,Unknown,2.0,1.0,0.3,3,Unknown,Flat
+SW10,2817,Long term,Unknown,2.0,1.0,0.4,3,SW,Flat
+SW7,2817,Long term,Furnished,0.0,1.0,0.5,3,SW,Studio
+SW5,2817,Long term,Unfurnished,1.0,1.0,0.4,3,SW,Flat
+W14,2817,Long term,Unfurnished,1.0,1.0,0.4,3,W,Flat
+SW10,2817,Long term,Furnished,2.0,1.0,0.4,3,SW,Flat
+W8,2817,Long term,Furnished,1.0,1.0,0.3,3,W,Flat
+Unknown,2817,Long term,Furnished,1.0,1.0,0.3,3,Unknown,Flat
+W8,2817,Long term,Furnished,1.0,1.0,0.4,3,W,Flat
+SW10,2817,Long term,Unfurnished,2.0,2.0,0.3,3,SW,Flat
+SW5,2817,Long term,Furnished,2.0,1.0,0.3,3,SW,House
+W8,2817,Long term,Furnished,1.0,1.0,0.4,3,W,Flat
+Unknown,2817,Long term,"Furnished or unfurnished, landlord is flexible",1.0,1.0,0.3,3,Unknown,Flat
+W8,2817,Long term,Furnished,1.0,1.0,0.3,3,W,Flat
+W14,2817,Long term,Furnished,2.0,2.0,0.4,3,W,Flat
+W8,2817,Long term,Furnished,2.0,1.0,0.4,3,W,Flat
+SW5,2817,Long term,Furnished,2.0,1.0,0.3,3,SW,Flat
+W14,2817,Long term,Unfurnished,2.0,1.0,0.4,3,W,Flat
+SW7,2817,Long term,Furnished,1.0,1.0,0.3,3,SW,Flat
+W8,2817,Short term,Unknown,0.0,1.0,0.3,3,W,Studio
+W8,2817,Long term,Unfurnished,2.0,1.0,0.5,3,W,Flat
+SW7,2817,Long term,Furnished,2.0,1.0,0.3,3,SW,Flat
+SW5,2817,Long term,Furnished,2.0,2.0,0.3,3,SW,Flat
+W8,2817,Long term,Part furnished,1.0,1.0,0.4,3,W,Flat
+W14,2817,Long term,Furnished,2.0,2.0,0.4,3,W,Flat
+SW5,2817,Long term,Furnished,1.0,1.0,0.3,3,SW,Flat
+SW5,2850,Long term,Furnished,2.0,1.0,0.3,3,SW,Flat
+SW5,2860,Long term,Furnished,2.0,1.0,0.4,3,SW,Flat
+SW5,2860,Long term,Furnished,2.0,1.0,0.4,3,SW,Flat
+SW5,2875,Long term,Furnished,2.0,1.0,0.3,3,SW,Flat
+SW7,2882,Long term,Furnished,1.0,1.0,0.5,3,SW,Flat
+Unknown,2882,Long term,Furnished,1.0,1.0,0.6,3,Unknown,Flat
+Unknown,2900,Long term,Furnished,1.0,1.0,0.4,3,Unknown,Flat
+Unknown,2900,Long term,Furnished,2.0,2.0,0.4,3,Unknown,Flat
+W8,2900,Long term,Furnished,2.0,1.0,0.4,3,W,Flat
+W14,2925,Long term,Unfurnished,2.0,1.0,0.4,3,W,Flat
+SW7,2925,Long term,"Furnished or unfurnished, landlord is flexible",1.0,1.0,0.4,3,SW,Flat
+Unknown,2925,Long term,Unfurnished,2.0,2.0,0.4,3,Unknown,Flat
+Unknown,2925,Long term,Furnished,2.0,1.0,0.4,3,Unknown,Flat
+SW7,2925,Long term,Unknown,2.0,1.0,0.4,3,SW,Flat
+W8,2925,Long term,Unknown,1.0,2.0,0.4,3,W,Flat
+SW5,2925,Long term,Furnished,2.0,1.0,0.3,3,SW,Flat
+SW10,2925,Long term,Furnished,0.0,1.0,0.3,3,SW,Studio
+Unknown,2925,Long term,Unfurnished,2.0,2.0,0.4,3,Unknown,Flat
+SW5,2925,Long term,Furnished,2.0,2.0,0.4,3,SW,Flat
+SW7,2925,Long term,Furnished,2.0,1.0,0.4,3,SW,Flat
+SW3,2925,Long term,Unfurnished,1.0,1.0,0.5,3,SW,Flat
+W14,2925,Long term,Furnished,2.0,2.0,0.4,3,W,Flat
+W14,2925,Long term,Furnished,1.0,1.0,0.4,3,W,Flat
+SW5,2925,Long term,Furnished,2.0,2.0,0.3,3,SW,Flat
+W8,2925,Long term,Furnished,1.0,1.0,0.5,3,W,Flat
+SW5,2925,Long term,Unfurnished,2.0,2.0,0.4,3,SW,Flat
+W8,2925,Long term,Unfurnished,2.0,2.0,0.4,3,W,Flat
+W8,2947,Long term,Furnished,1.0,1.0,0.3,3,W,Flat
+Unknown,2947,Long term,"Furnished or unfurnished, landlord is flexible",2.0,2.0,0.3,3,Unknown,Flat
+W8,2947,Long term,"Furnished or unfurnished, landlord is flexible",1.0,1.0,0.3,3,W,Flat
+SW7,2950,Long term,Furnished,1.0,1.0,0.4,3,SW,Flat
+W8,2968,Long term,Furnished,1.0,1.0,0.5,3,W,Flat
+W14,2969,Long term,Furnished,2.0,1.0,0.4,3,W,Flat
+SW5,2990,Long term,Furnished,2.0,1.0,0.3,3,SW,Flat
+SW7,2990,Long term,Furnished,2.0,1.0,0.4,3,SW,Flat
+Unknown,2990,Long term,Furnished,2.0,1.0,0.4,3,Unknown,Flat
+W8,2990,Long term,Furnished,2.0,1.0,0.5,3,W,Flat
+SW5,2990,Long term,Furnished,1.0,1.0,0.3,3,SW,Flat
+W14,2990,Long term,Furnished,2.0,2.0,0.4,3,W,Flat
+SW10,2990,Long term,Furnished,1.0,1.0,0.3,3,SW,House
+W8,2999,Long term,Furnished,2.0,1.0,0.4,3,W,Flat
+Unknown,2999,Long term,Part furnished,2.0,1.0,0.3,3,Unknown,Flat
+SW5,2999,Long term,Furnished,2.0,1.0,0.3,3,SW,Flat
+SW7,2999,Long term,Furnished,2.0,1.0,0.4,3,SW,Flat
+Unknown,2999,Long term,Part furnished,2.0,1.0,0.3,3,Unknown,Flat
+Unknown,3000,Long term,Furnished,2.0,2.0,0.4,3,Unknown,Flat
+SW7,3000,Long term,Furnished,2.0,1.0,0.4,3,SW,Flat
+W14,3000,Long term,Furnished,3.0,1.0,0.4,3,W,Flat
+SW5,3000,Long term,"Furnished or unfurnished, landlord is flexible",3.0,2.0,0.4,3,SW,Flat
+W14,3000,Long term,Furnished,2.0,2.0,0.4,3,W,Flat
+SW5,3000,Long term,Furnished,1.0,1.0,0.4,3,SW,Flat
+W8,3000,Long term,"Furnished or unfurnished, landlord is flexible",2.0,1.0,0.4,3,W,Flat
+W14,3000,Long term,Furnished,2.0,1.0,0.4,3,W,Flat
+SW7,3012,Long term,Furnished,0.0,1.0,0.4,3,SW,Studio
+Unknown,3012,Long term,Furnished,1.0,1.0,0.4,3,Unknown,Flat
+W8,3012,Long term,"Furnished or unfurnished, landlord is flexible",2.0,1.0,0.4,3,W,Flat
+SW5,3012,Long term,Furnished,2.0,1.0,0.3,3,SW,Flat
+Unknown,3012,Long term,Furnished,1.0,1.0,0.4,3,Unknown,Flat
+SW7,3012,Long term,Furnished,1.0,1.0,0.3,3,SW,Flat
+W8,3012,Long term,Furnished,1.0,1.0,0.4,3,W,Flat
+SW5,3012,Long term,Furnished,2.0,1.0,0.3,3,SW,Flat
+SW5,3012,Long term,Furnished,2.0,2.0,0.4,3,SW,Flat
+W14,3012,Long term,Furnished,1.0,1.0,0.4,3,W,Flat
+W14,3012,Long term,Furnished,1.0,1.0,0.4,3,W,Flat
+SW5,3029,Long term,Furnished,2.0,2.0,0.3,3,SW,Flat
+W14,3033,Long term,Furnished,1.0,1.0,0.3,3,W,Flat
+SW7,3033,Long term,Furnished,2.0,1.0,0.3,3,SW,Flat
+SW7,3033,Long term,Furnished,2.0,1.0,0.4,3,SW,Flat
+W14,3033,Long term,Unfurnished,2.0,1.0,0.4,3,W,Flat
+SW7,3033,Long term,"Furnished or unfurnished, landlord is flexible",2.0,1.0,0.3,3,SW,Flat
+W8,3033,Long term,Part furnished,1.0,1.0,0.4,3,W,Flat
+SW7,3034,Short term,Unknown,1.0,2.0,0.4,3,SW,Flat
+W8,3250,Long term,Furnished,2.0,1.0,0.5,3,W,Flat
+W14,3034,Long term,Furnished,2.0,1.0,0.4,3,W,Flat
+SW7,3034,Long term,Furnished,2.0,1.0,0.4,3,SW,Flat
+SW7,3034,Long term,Furnished,2.0,1.0,0.4,3,SW,Flat
+SW7,3034,Short term,Unknown,0.0,1.0,0.3,3,SW,Studio
+SW7,3034,Long term,Furnished,2.0,2.0,0.5,3,SW,Flat
+SW7,3034,Long term,Part furnished,2.0,1.0,0.5,3,SW,Flat
+SW7,3077,Long term,Part furnished,2.0,1.0,0.4,3,SW,Flat
+Unknown,3090,Long term,Furnished,1.0,1.0,0.4,3,Unknown,Flat
+W8,3098,Long term,Unknown,2.0,1.0,0.5,3,W,Flat
+SW5,3098,Long term,Furnished,1.0,1.0,0.4,3,SW,Flat
+SW5,3100,Long term,Furnished,2.0,1.0,0.3,3,SW,Flat
+SW5,3100,Long term,Furnished,2.0,2.0,0.3,3,SW,Flat
+SW7,3100,Long term,Furnished,1.0,1.0,0.6,3,SW,Flat
+W8,3100,Long term,Part furnished,2.0,1.0,0.4,3,W,Flat
+W8,3100,Long term,Furnished,2.0,1.0,0.4,3,W,Flat
+Unknown,3120,Long term,Furnished,1.0,1.0,0.4,3,Unknown,Flat
+W8,3120,Long term,Furnished,1.0,1.0,0.4,3,W,Flat
+W8,3142,Long term,Furnished,2.0,1.0,0.4,3,W,Flat
+Unknown,3142,Long term,Furnished,2.0,2.0,0.3,3,Unknown,Flat
+W8,3142,Long term,"Furnished or unfurnished, landlord is flexible",2.0,2.0,0.3,3,W,Flat
+Unknown,3142,Long term,Furnished,2.0,1.0,0.4,3,Unknown,Flat
+SW7,3142,Long term,Furnished,2.0,2.0,0.3,3,SW,Flat
+SW5,3142,Long term,Furnished,1.0,1.0,0.4,3,SW,Flat
+SW7,3150,Long term,"Furnished or unfurnished, landlord is flexible",1.0,1.0,0.5,3,SW,Flat
+SW5,3181,Long term,Furnished,2.0,1.0,0.3,3,SW,House
+Unknown,3185,Long term,Furnished,1.0,1.0,0.4,3,Unknown,Flat
+W8,3185,Long term,Furnished,1.0,1.0,0.4,3,W,Flat
+W8,3185,Long term,Unknown,1.0,1.0,0.4,3,W,Flat
+SW5,3200,Long term,Furnished,1.0,1.0,0.3,3,SW,Flat
+W8,3200,Long term,Furnished,2.0,1.0,0.2,3,W,Flat
+SW5,3200,Long term,Furnished,2.0,2.0,0.3,3,SW,Flat
+W14,3207,Long term,Unknown,1.0,1.0,0.4,3,W,Flat
+W14,3207,Long term,Furnished,1.0,1.0,0.4,3,W,Flat
+SW7,3228,Long term,Furnished,0.0,1.0,0.4,3,SW,Studio
+SW5,3250,Long term,Furnished,2.0,1.0,0.3,3,SW,Flat
+SW7,3250,Long term,Part furnished,2.0,1.0,0.4,3,SW,Flat
+SW5,3250,Short term,Unknown,0.0,1.0,0.3,3,SW,Studio
+W8,3250,Long term,Unknown,2.0,1.0,0.4,3,W,Flat
+SW7,3250,Long term,Part furnished,2.0,1.0,0.4,3,SW,Flat
+SW7,3250,Long term,Furnished,2.0,1.0,0.4,3,SW,Flat
+SW7,3250,Long term,Furnished,2.0,2.0,0.4,3,SW,Flat
+W14,3250,Long term,Furnished,1.0,1.0,0.3,3,W,Flat
+SW7,3250,Long term,"Furnished or unfurnished, landlord is flexible",2.0,2.0,0.3,3,SW,Flat
+SW5,3250,Long term,Furnished,2.0,2.0,0.3,3,SW,Flat
+W14,3250,Long term,Furnished,2.0,2.0,0.4,3,W,Flat
+W8,3250,Long term,Furnished,1.0,1.0,0.3,3,W,Flat
+W11,3250,Long term,Unfurnished,1.0,1.0,0.4,3,W,Flat
+Unknown,3250,Long term,Furnished,2.0,1.0,0.4,3,Unknown,Flat
+SW10,3250,Long term,Furnished,0.0,1.0,0.3,3,SW,Studio
+SW7,3250,Long term,Furnished,1.0,1.0,0.4,3,SW,Flat
+Unknown,3250,Long term,Unfurnished,2.0,1.0,0.4,3,Unknown,Flat
+W8,3250,Short term,Unknown,1.0,1.0,0.3,3,W,Flat
+Unknown,3250,Long term,Furnished,1.0,1.0,0.5,3,Unknown,Flat
+SW5,3250,Long term,Furnished,2.0,1.0,0.3,3,SW,Flat
+W14,3250,Long term,Furnished,1.0,1.0,0.4,3,W,Flat
+SW5,3250,Long term,Furnished,2.0,2.0,0.3,3,SW,Flat
+W8,3250,Long term,Furnished,2.0,2.0,0.4,3,W,Flat
+SW7,3250,Long term,Furnished,1.0,1.0,0.4,3,SW,Flat
+SW7,3250,Long term,Furnished,1.0,2.0,0.5,3,SW,House
+SW7,3250,Long term,Furnished,2.0,1.0,0.4,3,SW,Flat
+Unknown,3250,Long term,Furnished,2.0,2.0,0.4,3,Unknown,Flat
+W14,3250,Long term,Furnished,2.0,2.0,0.4,3,W,Flat
+SW7,3445,Long term,Furnished,1.0,1.0,0.4,3,SW,Flat
+SW5,3250,Long term,Furnished,2.0,1.0,0.3,3,SW,Flat
+Unknown,3250,Long term,Furnished,2.0,2.0,0.4,3,Unknown,Flat
+SW5,3250,Long term,"Furnished or unfurnished, landlord is flexible",2.0,1.0,0.3,3,SW,Flat
+W8,3250,Short term,Furnished,1.0,1.0,0.3,3,W,Flat
+W8,3250,Long term,Unfurnished,2.0,2.0,0.3,3,W,Flat
+SW7,3250,Long term,Unfurnished,1.0,1.0,0.4,3,SW,Flat
+Unknown,3250,Long term,Furnished,2.0,2.0,0.3,3,Unknown,Flat
+SW5,3272,Long term,Furnished,2.0,1.0,0.4,3,SW,Flat
+Unknown,3290,Long term,Furnished,1.0,1.0,0.3,3,Unknown,Flat
+W14,3293,Long term,Furnished,1.0,1.0,0.4,3,W,Flat
+W8,3300,Long term,Furnished,2.0,2.0,0.4,3,W,Flat
+Unknown,3300,Long term,Unknown,2.0,2.0,0.4,3,Unknown,House
+W14,3300,Long term,Furnished,1.0,1.0,0.4,3,W,Flat
+W14,3315,Long term,Part furnished,1.0,1.0,0.6,3,W,Flat
+W14,3358,Long term,"Furnished or unfurnished, landlord is flexible",2.0,2.0,0.4,3,W,Flat
+Unknown,3358,Long term,Unfurnished,2.0,1.0,0.4,3,Unknown,Flat
+W14,3358,Long term,Furnished,2.0,2.0,0.4,3,W,Flat
+W14,3358,Long term,Furnished,2.0,1.0,0.4,3,W,Flat
+Unknown,3358,Long term,Unknown,2.0,1.0,0.4,3,Unknown,Flat
+W14,3358,Long term,Furnished,2.0,1.0,0.4,3,W,Flat
+W14,3358,Long term,Furnished,1.0,1.0,0.4,3,W,Flat
+W14,3358,Long term,Unfurnished,2.0,1.0,0.4,3,W,Flat
+W8,3402,Long term,Furnished,1.0,1.0,0.4,3,W,Flat
+W14,3445,Short term,Unknown,1.0,1.0,0.4,3,W,Flat
+SW7,3445,Long term,Furnished,1.0,2.0,0.3,3,SW,Flat
+SW5,3445,Long term,Furnished,2.0,1.0,0.3,3,SW,Flat
+SW5,3445,Long term,Furnished,2.0,1.0,0.3,3,SW,Flat
+W14,3445,Long term,Unknown,2.0,2.0,0.4,3,W,Flat
+W14,3445,Long term,Furnished,1.0,2.0,0.4,3,W,Flat
+W14,3445,Long term,Furnished,1.0,1.0,0.4,3,W,Flat
+W8,3445,Long term,Furnished,1.0,2.0,0.4,3,W,Flat
+W14,3445,Long term,Furnished,2.0,2.0,0.4,3,W,Flat
+W8,3449,Long term,Furnished,0.0,1.0,0.5,3,W,Studio
+SW7,3450,Long term,Furnished,2.0,1.0,0.3,3,SW,Flat
+Unknown,3450,Long term,Furnished,3.0,2.0,0.4,3,Unknown,Flat
+W14,3467,Short term,Furnished,1.0,1.0,0.4,3,W,Flat
+SW5,3467,Short term,Unknown,1.0,1.0,0.3,3,SW,Flat
+W14,3467,Short term,Furnished,1.0,2.0,0.4,3,W,Flat
+SW7,3467,Long term,Unfurnished,2.0,1.0,0.5,3,SW,Flat
+SW7,3467,Long term,Unknown,2.0,2.0,0.4,3,SW,Flat
+W14,3467,Short term,Unknown,1.0,2.0,0.4,3,W,Flat
+W14,3467,Short term,Unknown,1.0,1.0,0.4,3,W,Flat
+W8,3467,Long term,Furnished,2.0,2.0,0.5,3,W,House
+SW7,3467,Long term,Furnished,2.0,2.0,0.4,3,SW,Flat
+SW7,3467,Long term,Unknown,2.0,1.0,0.4,3,SW,Flat
+W8,3467,Long term,Furnished,2.0,2.0,0.4,3,W,Flat
+Unknown,3490,Long term,Furnished,1.0,1.0,0.4,3,Unknown,Flat
+SW7,3497,Long term,Furnished,2.0,2.0,0.3,3,SW,Flat
+Unknown,3497,Long term,Unknown,1.0,1.0,0.4,3,Unknown,Flat
+Unknown,3497,Long term,Unfurnished,3.0,2.0,0.3,3,Unknown,Flat
+SW5,3497,Long term,Furnished,3.0,2.0,0.3,3,SW,Flat
+W11,3497,Long term,Unfurnished,2.0,1.0,0.4,3,W,Flat
+SW5,3497,Long term,Unfurnished,2.0,2.0,0.3,3,SW,House
+Unknown,3497,Long term,Unknown,2.0,1.0,0.3,3,Unknown,Flat
+SW5,3500,Long term,Furnished,1.0,1.0,0.3,3,SW,Flat
+W8,3500,Long term,Unfurnished,1.0,1.0,0.5,3,W,Flat
+SW7,3500,Short term,Furnished,1.0,1.0,0.3,3,SW,Flat
+SW7,3500,Long term,Furnished,1.0,1.0,0.3,3,SW,Flat
+Unknown,3500,Long term,Furnished,2.0,1.0,0.3,3,Unknown,Flat
+W14,3500,Long term,Unknown,1.0,1.0,0.4,3,W,Flat
+SW7,3500,Long term,Furnished,2.0,2.0,0.3,3,SW,Flat
+SW7,3500,Long term,Furnished,2.0,2.0,0.3,3,SW,Flat
+SW7,3500,Long term,Unfurnished,1.0,1.0,0.3,3,SW,Flat
+SW5,6175,Long term,Part furnished,3.0,2.0,0.4,3,SW,Flat
+SW7,3532,Long term,Furnished,2.0,2.0,0.4,3,SW,Flat
+Unknown,3553,Long term,Furnished,2.0,2.0,0.4,3,Unknown,Flat
+Unknown,3574,Long term,Furnished,2.0,1.0,0.4,3,Unknown,Flat
+W8,3575,Long term,Furnished,2.0,2.0,0.3,3,W,Flat
+W8,3575,Long term,Unfurnished,2.0,2.0,0.4,3,W,Flat
+SW5,3575,Long term,Part furnished,2.0,2.0,0.3,3,SW,Flat
+W8,3575,Long term,"Furnished or unfurnished, landlord is flexible",2.0,1.0,0.4,3,W,Flat
+Unknown,3575,Long term,Unfurnished,2.0,2.0,0.4,3,Unknown,Flat
+W8,3575,Long term,Furnished,2.0,2.0,0.3,3,W,Flat
+SW5,3575,Short term,Furnished,1.0,1.0,0.4,3,SW,Flat
+Unknown,3597,Long term,Furnished,2.0,1.0,0.4,3,Unknown,Flat
+W14,3600,Long term,Furnished,2.0,2.0,0.4,3,W,Flat
+SW5,3600,Long term,Unfurnished,2.0,2.0,0.3,3,SW,Flat
+Unknown,3600,Long term,Furnished,2.0,1.0,0.3,3,Unknown,Flat
+W14,3600,Long term,Furnished,2.0,1.0,0.4,3,W,Flat
+Unknown,3630,Long term,Furnished,2.0,1.0,0.4,3,Unknown,Flat
+W8,3650,Long term,Furnished,2.0,2.0,0.4,3,W,Flat
+SW7,3662,Long term,Furnished,2.0,2.0,0.3,3,SW,Flat
+SW7,3662,Long term,Furnished,1.0,1.0,0.4,3,SW,Flat
+SW5,3679,Long term,Furnished,2.0,2.0,0.3,3,SW,Flat
+W8,3683,Short term,Furnished,1.0,1.0,0.4,3,W,Flat
+SW5,3683,Long term,Unknown,2.0,2.0,0.3,3,SW,Flat
+SW7,3683,Long term,Furnished,1.0,1.0,0.5,3,SW,Flat
+W8,9945,Long term,Furnished,3.0,3.0,0.4,3,W,Flat
+W8,3683,Long term,Furnished,1.0,1.0,0.4,3,W,Flat
+SW7,3683,Long term,Furnished,2.0,2.0,0.3,3,SW,Flat
+W8,3683,Long term,Furnished,2.0,2.0,0.5,3,W,Flat
+W8,3683,Long term,Furnished,1.0,1.0,0.4,3,W,Flat
+SW7,3683,Long term,Unknown,2.0,2.0,0.3,3,SW,Flat
+W8,3683,Long term,"Furnished or unfurnished, landlord is flexible",2.0,1.0,0.5,3,W,Flat
+W8,3683,Long term,Furnished,1.0,1.0,0.4,3,W,Flat
+SW7,3683,Long term,Furnished,2.0,1.0,0.3,3,SW,Flat
+W14,3683,Long term,Furnished,2.0,2.0,0.4,3,W,Flat
+W8,3683,Long term,"Furnished or unfurnished, landlord is flexible",3.0,2.0,0.4,3,W,Flat
+W8,3683,Long term,Furnished,2.0,2.0,0.4,3,W,Flat
+Unknown,3683,Long term,"Furnished or unfurnished, landlord is flexible",2.0,1.0,0.4,3,Unknown,Flat
+W8,3683,Long term,Furnished,1.0,1.0,0.4,3,W,Flat
+SW7,3683,Long term,Unknown,2.0,1.0,0.4,3,SW,Flat
+SW5,3683,Short term,Furnished,1.0,1.0,0.3,3,SW,Flat
+SW5,3683,Long term,Furnished,2.0,2.0,0.3,3,SW,Flat
+W8,3683,Long term,Furnished,1.0,1.0,0.4,3,W,Flat
+W8,3683,Long term,Unfurnished,1.0,2.0,0.4,3,W,Flat
+W8,3683,Long term,Unfurnished,2.0,1.0,0.4,3,W,Flat
+W8,3683,Long term,Furnished,1.0,1.0,0.4,3,W,Flat
+W14,3684,Long term,Furnished,1.0,1.0,0.3,3,W,Flat
+SW3,7800,Long term,Furnished,2.0,2.0,0.5,3,SW,Flat
+SW7,3684,Long term,Unfurnished,2.0,1.0,0.4,3,SW,Flat
+SW5,3684,Long term,Furnished,3.0,2.0,0.3,3,SW,Flat
+W14,3684,Long term,Furnished,2.0,2.0,0.4,3,W,Flat
+SW5,3684,Long term,Furnished,2.0,2.0,0.3,3,SW,Flat
+W14,3684,Long term,Unfurnished,2.0,1.0,0.4,3,W,Flat
+W11,3693,Long term,Furnished,1.0,1.0,0.3,3,W,Flat
+W8,3696,Long term,Furnished,1.0,1.0,0.5,3,W,Flat
+W8,3696,Long term,Furnished,1.0,1.0,0.5,3,W,Flat
+W8,3696,Long term,Furnished,2.0,1.0,0.5,3,W,Flat
+SW5,3696,Long term,Furnished,1.0,1.0,0.4,3,SW,Flat
+SW5,3696,Long term,Furnished,1.0,1.0,0.4,3,SW,Flat
+W8,3700,Long term,Furnished,2.0,2.0,0.4,3,W,Flat
+Unknown,3700,Long term,Furnished,2.0,2.0,0.4,3,Unknown,Flat
+Unknown,3720,Long term,Furnished,1.0,1.0,0.4,3,Unknown,Flat
+Unknown,3727,Long term,Part furnished,2.0,2.0,0.3,3,Unknown,Flat
+SW7,3727,Long term,Furnished,2.0,2.0,0.3,3,SW,Flat
+W6,3750,Long term,Furnished,2.0,2.0,1.3,3,W,Flat
+W14,3770,Long term,Furnished,1.0,1.0,0.4,3,W,Flat
+Unknown,3790,Long term,Furnished,2.0,2.0,0.3,3,Unknown,Flat
+Unknown,3790,Long term,Furnished,1.0,1.0,0.4,3,Unknown,Flat
+W8,3791,Long term,"Furnished or unfurnished, landlord is flexible",2.0,1.0,0.4,3,W,Flat
+W8,3792,Long term,Furnished,2.0,2.0,0.4,3,W,Flat
+SW7,3792,Long term,Furnished,3.0,2.0,0.4,3,SW,Flat
+W8,3792,Long term,Furnished,2.0,1.0,0.4,3,W,Flat
+Unknown,3792,Long term,"Furnished or unfurnished, landlord is flexible",2.0,1.0,0.3,3,Unknown,Flat
+SW7,3792,Short term,Unknown,1.0,1.0,0.4,3,SW,Flat
+Unknown,3792,Long term,Furnished,2.0,1.0,0.4,3,Unknown,Flat
+SW7,3792,Long term,Part furnished,2.0,2.0,0.3,3,SW,Flat
+Unknown,3792,Long term,Furnished,2.0,2.0,0.4,3,Unknown,Flat
+W8,3792,Long term,"Furnished or unfurnished, landlord is flexible",2.0,1.0,0.4,3,W,Flat
+W8,3792,Long term,Furnished,2.0,1.0,0.4,3,W,Flat
+Unknown,3792,Long term,Unknown,2.0,2.0,0.4,3,Unknown,Flat
+Unknown,3792,Long term,"Furnished or unfurnished, landlord is flexible",2.0,1.0,0.4,3,Unknown,Flat
+W8,3792,Short term,Furnished,1.0,1.0,0.3,3,W,Flat
+W8,3792,Long term,Furnished,2.0,1.0,0.4,3,W,Flat
+W8,3792,Long term,Unfurnished,2.0,1.0,0.4,3,W,House
+SW5,3792,Long term,Furnished,3.0,2.0,0.4,3,SW,Flat
+Unknown,3792,Long term,Furnished,2.0,1.0,0.4,3,Unknown,Flat
+W8,3792,Long term,Furnished,2.0,1.0,0.5,3,W,Flat
+W8,3792,Long term,Unfurnished,2.0,1.0,0.4,3,W,Flat
+W8,3792,Long term,"Furnished or unfurnished, landlord is flexible",2.0,1.0,0.4,3,W,Flat
+W8 6,3792,Long term,Unknown,2.0,1.0,0.4,3,W,Flat
+W8,3792,Long term,"Furnished or unfurnished, landlord is flexible",2.0,1.0,0.3,3,W,Flat
+W8,3792,Long term,Unknown,2.0,2.0,0.3,3,W,Flat
+Unknown,3792,Long term,"Furnished or unfurnished, landlord is flexible",2.0,1.0,0.3,3,Unknown,Flat
+W8,3835,Long term,Furnished,2.0,2.0,0.3,3,W,Flat
+W14,3848,Long term,Furnished,2.0,1.0,0.4,3,W,Flat
+W8,3861,Long term,Unknown,2.0,2.0,0.3,3,W,Flat
+W14,3878,Long term,Unknown,2.0,1.0,0.4,3,W,House
+SW7,3879,Long term,Furnished,2.0,1.0,0.4,3,SW,Flat
+SW7,3900,Long term,Unfurnished,2.0,2.0,0.4,3,SW,Flat
+SW7,3900,Long term,"Furnished or unfurnished, landlord is flexible",1.0,1.0,0.4,3,SW,Flat
+W8,3900,Long term,Furnished,2.0,1.0,0.4,3,W,Flat
+SW5,3900,Long term,Furnished,3.0,1.0,0.3,3,SW,Flat
+Unknown,3900,Long term,Unknown,2.0,1.0,0.5,3,Unknown,Flat
+SW7,3900,Long term,Furnished,1.0,1.0,0.4,3,SW,Flat
+Unknown,3900,Long term,Unknown,2.0,1.0,0.5,3,Unknown,Flat
+W14,3900,Long term,Furnished,2.0,1.0,0.5,3,W,Flat
+W8,3900,Long term,Furnished,2.0,1.0,0.4,3,W,Flat
+W8,3900,Long term,"Furnished or unfurnished, landlord is flexible",2.0,1.0,0.4,3,W,Flat
+W8,3900,Long term,Furnished,2.0,2.0,0.4,3,W,Flat
+W8,3900,Short term,Unknown,2.0,1.0,0.4,3,W,Flat
+SW5,3900,Long term,Furnished,2.0,1.0,0.3,3,SW,Flat
+Unknown,3900,Long term,"Furnished or unfurnished, landlord is flexible",2.0,1.0,0.4,3,Unknown,Flat
+SW7,3900,Long term,Furnished,2.0,2.0,0.5,3,SW,Flat
+SW7,3900,Long term,Furnished,1.0,1.0,0.3,3,SW,Flat
+Unknown,3900,Long term,Furnished,1.0,1.0,0.4,3,Unknown,Flat
+W11,3900,Long term,Part furnished,2.0,1.0,0.4,3,W,Flat
+W8,3900,Long term,Furnished,2.0,1.0,0.5,3,W,Flat
+SW7,3900,Long term,Furnished,3.0,2.0,0.4,3,SW,Flat
+SW7,3900,Long term,Furnished,1.0,1.0,0.4,3,SW,Flat
+Unknown,3900,Long term,Unknown,2.0,1.0,0.5,3,Unknown,Flat
+Unknown,3900,Long term,"Furnished or unfurnished, landlord is flexible",2.0,1.0,0.4,3,Unknown,Flat
+SW5,3900,Long term,Furnished,1.0,1.0,0.3,3,SW,Flat
+W8,3900,Long term,"Furnished or unfurnished, landlord is flexible",2.0,1.0,0.4,3,W,Flat
+W8,3900,Long term,"Furnished or unfurnished, landlord is flexible",2.0,1.0,0.4,3,W,Flat
+SW7,3900,Short term,Unknown,1.0,1.0,0.4,3,SW,Flat
+SW10,3900,Short term,Unknown,1.0,1.0,0.3,3,SW,Flat
+W8,3900,Long term,Furnished,2.0,1.0,0.4,3,W,Flat
+SW5,3900,Short term,Unknown,2.0,1.0,0.3,3,SW,Flat
+W8,3900,Long term,Furnished,1.0,1.0,0.4,3,W,Flat
+SW7,3943,Long term,Furnished,0.0,1.0,0.3,3,SW,Studio
+SW7,3943,Long term,Furnished,1.0,1.0,0.4,3,SW,Flat
+SW7,3944,Long term,Furnished,0.0,1.0,0.3,3,SW,Studio
+SW5,3995,Short term,Furnished,3.0,2.0,0.3,3,SW,Flat
+W14,3995,Long term,"Furnished or unfurnished, landlord is flexible",1.0,1.0,0.4,3,W,Flat
+Unknown,4000,Long term,Furnished,2.0,2.0,0.4,3,Unknown,Flat
+W14,4000,Long term,Furnished,2.0,2.0,0.4,3,W,Flat
+SW5,4000,Long term,Furnished,1.0,1.0,0.3,3,SW,Flat
+W8,4000,Long term,Furnished,1.0,1.0,0.4,3,W,Flat
+SW7,4000,Long term,Unfurnished,2.0,3.0,0.5,3,SW,Flat
+W14,4000,Long term,Furnished,2.0,2.0,0.4,3,W,Flat
+Unknown,4000,Long term,Furnished,3.0,2.0,0.4,3,Unknown,Flat
+Unknown,4000,Long term,Unfurnished,2.0,2.0,0.3,3,Unknown,Flat
+W14,4000,Short term,Furnished,2.0,1.0,0.4,3,W,Flat
+SW5,4000,Long term,"Furnished or unfurnished, landlord is flexible",2.0,2.0,0.3,3,SW,Flat
+W8,4000,Long term,"Furnished or unfurnished, landlord is flexible",2.0,2.0,0.3,3,W,Flat
+W14,4000,Short term,Furnished,2.0,1.0,0.4,3,W,Flat
+SW7,4008,Long term,Furnished,2.0,2.0,0.4,3,SW,Flat
+W14,4008,Long term,"Furnished or unfurnished, landlord is flexible",1.0,1.0,0.4,3,W,Flat
+W8,4009,Long term,Unfurnished,2.0,1.0,0.4,3,W,Flat
+Unknown,4020,Long term,Furnished,1.0,1.0,0.5,3,Unknown,Flat
+SW7,4025,Long term,"Furnished or unfurnished, landlord is flexible",2.0,2.0,0.4,3,SW,Flat
+SW7,4047,Long term,Furnished,1.0,1.0,0.3,3,SW,Flat
+SW7,4047,Long term,Furnished,1.0,1.0,0.3,3,SW,Flat
+SW7,4047,Long term,Unknown,1.0,1.0,0.3,3,SW,Flat
+Unknown,4047,Long term,Furnished,1.0,1.0,0.3,3,Unknown,Flat
+SW7,4048,Long term,Furnished,1.0,1.0,0.3,3,SW,Flat
+SW7,4052,Long term,Furnished,2.0,2.0,0.3,3,SW,Flat
+SW7,4095,Long term,Furnished,1.0,1.0,0.3,3,SW,Flat
+SW7,4095,Long term,Furnished,1.0,1.0,0.3,3,SW,House
+SW7,4095,Short term,Furnished,1.0,1.0,0.3,3,SW,Flat
+SW7,4095,Long term,Furnished,1.0,1.0,0.4,3,SW,Flat
+SW7,4095,Long term,Part furnished,1.0,1.0,0.3,3,SW,Flat
+Unknown,4116,Long term,Unknown,2.0,2.0,0.5,3,Unknown,Flat
+W8,4116,Long term,Furnished,2.0,1.0,0.4,3,W,Flat
+SW7,4117,Long term,Furnished,1.0,2.0,0.4,3,SW,Flat
+Unknown,4117,Long term,"Furnished or unfurnished, landlord is flexible",2.0,1.0,0.4,3,Unknown,Flat
+W8,4117,Long term,Furnished,2.0,1.0,0.4,3,W,Flat
+Unknown,4117,Long term,Furnished,2.0,1.0,0.4,3,Unknown,Flat
+W8,4117,Short term,Furnished,1.0,1.0,0.3,3,W,Flat
+SW1X,4117,Long term,Furnished,2.0,2.0,0.4,3,SW,Flat
+SW5,4117,Long term,Furnished,3.0,3.0,0.4,3,SW,Flat
+Unknown,4117,Long term,Furnished,2.0,1.0,0.4,3,Unknown,Flat
+W8,4117,Short term,Furnished,1.0,1.0,0.4,3,W,Flat
+W8,4117,Short term,Furnished,1.0,1.0,0.4,3,W,Flat
+W8,4117,Long term,"Furnished or unfurnished, landlord is flexible",2.0,1.0,0.4,3,W,Flat
+W8,4117,Long term,Unknown,2.0,1.0,0.4,3,W,Flat
+SW5,4117,Long term,Furnished,2.0,1.0,0.3,3,SW,Flat
+Unknown,4117,Long term,Furnished,2.0,1.0,0.4,3,Unknown,Flat
+SW7,4117,Long term,Furnished,2.0,2.0,0.4,3,SW,Flat
+SW5,4117,Long term,Unfurnished,3.0,2.0,0.3,3,SW,Flat
+W8,4117,Short term,Furnished,1.0,1.0,0.4,3,W,Flat
+SW5,4117,Long term,"Furnished or unfurnished, landlord is flexible",2.0,2.0,0.3,3,SW,Flat
+W8,4117,Long term,"Furnished or unfurnished, landlord is flexible",2.0,2.0,0.5,3,W,Flat
+W8,4117,Long term,Furnished,2.0,1.0,0.4,3,W,Flat
+W8,4117,Long term,"Furnished or unfurnished, landlord is flexible",2.0,1.0,0.4,3,W,Flat
+W8,4117,Long term,"Furnished or unfurnished, landlord is flexible",2.0,1.0,0.4,3,W,Flat
+W8,4117,Long term,"Furnished or unfurnished, landlord is flexible",2.0,1.0,0.4,3,W,Flat
+SW7,4117,Long term,Furnished,2.0,2.0,0.4,3,SW,Flat
+W8,4117,Long term,"Furnished or unfurnished, landlord is flexible",2.0,1.0,0.4,3,W,Flat
+W8,4160,Long term,Furnished,2.0,2.0,0.4,3,W,Flat
+Unknown,4160,Long term,Furnished,2.0,2.0,0.4,3,Unknown,Flat
+W8,4160,Long term,"Furnished or unfurnished, landlord is flexible",2.0,2.0,0.4,3,W,Flat
+W8,4160,Long term,"Furnished or unfurnished, landlord is flexible",2.0,1.0,0.4,3,W,Flat
+W8,4160,Long term,Furnished,2.0,2.0,0.4,3,W,Flat
+Unknown,4160,Long term,Furnished,2.0,1.0,0.4,3,Unknown,Flat
+W8,4160,Long term,"Furnished or unfurnished, landlord is flexible",2.0,2.0,0.4,3,W,Flat
+W8,4160,Long term,"Furnished or unfurnished, landlord is flexible",2.0,1.0,0.4,3,W,Flat
+W8,4160,Long term,Furnished,2.0,1.0,0.4,3,W,House
+W8,4160,Long term,Unknown,2.0,2.0,0.3,3,W,Flat
+W8,4160,Long term,Unknown,2.0,2.0,0.4,3,W,Flat
+W8,4160,Long term,"Furnished or unfurnished, landlord is flexible",2.0,2.0,0.4,3,W,Flat
+W8 6,4160,Long term,Unknown,2.0,2.0,0.4,3,W,Flat
+W8,4160,Long term,Furnished,2.0,2.0,0.4,3,W,Flat
+W8,4160,Long term,"Furnished or unfurnished, landlord is flexible",2.0,1.0,0.4,3,W,Flat
+W8,4160,Long term,"Furnished or unfurnished, landlord is flexible",2.0,2.0,0.4,3,W,Flat
+W8,4160,Long term,Furnished,2.0,2.0,0.4,3,W,Flat
+Unknown,4160,Long term,"Furnished or unfurnished, landlord is flexible",2.0,1.0,0.4,3,Unknown,Flat
+W8,4160,Long term,Unknown,2.0,1.0,0.4,3,W,Flat
+W8,4160,Long term,"Furnished or unfurnished, landlord is flexible",2.0,1.0,0.4,3,W,Flat
+Unknown,4160,Long term,Furnished,2.0,2.0,0.4,3,Unknown,Flat
+W8,4160,Long term,Furnished,2.0,2.0,0.4,3,W,Flat
+W8,4160,Long term,Furnished,2.0,1.0,0.4,3,W,Flat
+W8,4160,Long term,Furnished,2.0,2.0,0.4,3,W,Flat
+W8,4160,Long term,Furnished,2.0,2.0,0.4,3,W,Flat
+SW7,4199,Long term,Unfurnished,2.0,2.0,0.4,3,SW,Flat
+SW7,4200,Long term,Unfurnished,2.0,2.0,0.4,3,SW,Flat
+SW5,4225,Long term,Unfurnished,2.0,2.0,0.4,3,SW,Flat
+SW7,4225,Long term,"Furnished or unfurnished, landlord is flexible",1.0,1.0,0.4,3,SW,Flat
+W14,4225,Long term,Furnished,2.0,2.0,0.4,3,W,Flat
+SW7,4225,Long term,Furnished,1.0,1.0,0.4,3,SW,Flat
+SW7,4225,Long term,Furnished,1.0,1.0,0.4,3,SW,Flat
+W8,4225,Long term,"Furnished or unfurnished, landlord is flexible",2.0,1.0,0.4,3,W,Flat
+SW7,4225,Long term,Furnished,1.0,1.0,0.5,3,SW,Flat
+Unknown,4225,Long term,"Furnished or unfurnished, landlord is flexible",2.0,2.0,0.3,3,Unknown,Flat
+SW7,4247,Long term,Furnished,2.0,1.0,0.3,3,SW,Flat
+SW7,8000,Long term,Part furnished,2.0,2.0,0.5,3,SW,Flat
+SW7,4250,Long term,Furnished,2.0,2.0,0.4,3,SW,Flat
+SW5,4250,Long term,Furnished,3.0,2.0,0.3,3,SW,Flat
+SW7,4250,Long term,Part furnished,2.0,1.0,0.3,3,SW,Flat
+SW7,4250,Long term,Unfurnished,2.0,2.0,0.3,3,SW,Flat
+SW7,4250,Long term,Unfurnished,3.0,1.0,0.4,3,SW,Flat
+SW7,4251,Long term,Unfurnished,2.0,2.0,0.3,3,SW,Flat
+SW7,4275,Long term,Furnished,2.0,2.0,0.6,3,SW,Flat
+SW7,4299,Long term,Furnished,3.0,2.0,0.4,3,SW,Flat
+W14,4299,Long term,Furnished,2.0,2.0,0.4,3,W,Flat
+W14,4300,Long term,Unknown,2.0,2.0,0.4,3,W,Flat
+SW7,4300,Long term,Furnished,3.0,3.0,0.4,3,SW,Flat
+W14,4312,Long term,Furnished,2.0,2.0,0.4,3,W,Flat
+W8,4312,Long term,Furnished,2.0,2.0,0.5,3,W,Flat
+SW7,4312,Long term,Furnished,1.0,1.0,0.5,3,SW,Flat
+SW3,4312,Long term,Furnished,2.0,1.0,0.4,3,SW,Flat
+SW7,4312,Long term,Furnished,2.0,2.0,0.4,3,SW,Flat
+SW5,4312,Long term,Furnished,2.0,2.0,0.3,3,SW,Flat
+W8,4312,Long term,Furnished,2.0,2.0,0.5,3,W,Flat
+W8,4312,Short term,Unknown,1.0,1.0,0.3,3,W,Flat
+W8,4333,Long term,Furnished,2.0,1.0,0.3,3,W,Flat
+W14,4333,Long term,Unknown,2.0,2.0,0.4,3,W,Flat
+Unknown,4333,Long term,Furnished,2.0,1.0,0.4,3,Unknown,Flat
+W14,4333,Short term,Furnished,1.0,1.0,0.4,3,W,Flat

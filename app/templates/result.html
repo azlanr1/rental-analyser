@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Rent analysis</h2>
+<div class="verdict {{ css }}">{{ verdict }}</div>
+
+<table>
+  <tr><td>Estimated market rent</td><td><strong>{{ predicted }}</strong> per month</td></tr>
+  <tr><td>Your current rent</td><td>{{ current }} per month</td></tr>
+  <tr><td>Difference</td><td>{{ difference }}</td></tr>
+</table>
+
+<p>Fair band: within ±{{ fair_band }}% of the estimate. The model's typical error is about
+16–29%, so treat this as guidance, not a formal valuation.</p>
+
+{% for w in warnings %}<div class="warning">⚠ {{ w }}</div>{% endfor %}
+
+<h3>Property details</h3>
+<table>
+  {% for k, v in details.items() %}<tr><td>{{ k }}</td><td>{{ v }}</td></tr>{% endfor %}
+</table>
+
+<a href="{{ url_for('predict') }}"><button type="button">Check another property</button></a>
+{% endblock %}

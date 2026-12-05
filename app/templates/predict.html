@@ -1,0 +1,44 @@
+{% extends "base.html" %}
+{% block content %}
+{% macro dropdown(name) %}
+  <select name="{{ name }}">
+    {% for o in options[name] %}
+      <option value="{{ o }}" {% if form.get(name) == o %}selected{% endif %}>{{ o }}</option>
+    {% endfor %}
+  </select>
+{% endmacro %}
+
+<h2>Check a property's rent</h2>
+<p>Enter the property details and the rent you currently charge.</p>
+{% for e in errors %}<div class="error">{{ e }}</div>{% endfor %}
+
+<form method="post">
+  <label>Property type</label>
+  {{ dropdown('property_group') }}
+
+  <label>Postcode area (e.g. SW, N, UB)</label>
+  {{ dropdown('postcode_area') }}
+
+  <label>Bedrooms (0 for a studio)</label>
+  <input name="bedrooms" type="number" min="0" max="7" step="1" value="{{ form.get('bedrooms', '') }}" required>
+
+  <label>Bathrooms</label>
+  <input name="bathrooms" type="number" min="1" max="5" step="1" value="{{ form.get('bathrooms', '') }}" required>
+
+  <label>Distance to nearest station (miles)</label>
+  <input name="avg_distance_to_nearest_station" type="number" min="0" max="10" step="0.1"
+         value="{{ form.get('avg_distance_to_nearest_station', '') }}" required>
+
+  <label>Furnishing</label>
+  {{ dropdown('furnish_type') }}
+
+  <label>Let type</label>
+  {{ dropdown('let_type') }}
+
+  <label>Current monthly rent (£)</label>
+  <input name="current_rent" type="number" min="100" max="20000" step="1"
+         value="{{ form.get('current_rent', '') }}" required>
+
+  <button type="submit">Analyse rent</button>
+</form>
+{% endblock %}

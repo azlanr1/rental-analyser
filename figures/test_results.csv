@@ -1,0 +1,4 @@
+Model,MAE (£),MSE,RMSE (£),R²,Train RMSE (£)
+Gradient Boosting,542.3,757880.0,870.6,0.593,741.1
+Random Forest,545.2,788731.0,888.1,0.577,699.4
+Linear Regression (Ridge),622.4,953634.0,976.5,0.488,916.4
